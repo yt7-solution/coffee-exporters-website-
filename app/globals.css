@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-espresso: #1F130E;
+  --color-gold: #D4A24C;
+  --color-cream: #F7F1E8;
+
+  --font-serif: var(--font-dm-serif), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-manrope), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-ethiopic: var(--font-noto-ethiopic), var(--font-manrope), system-ui, sans-serif;
+  --font-arabic: var(--font-noto-arabic), var(--font-manrope), system-ui, sans-serif;
+  --font-cjk: system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+
+:root {
+  --espresso: #1F130E;
+  --gold: #D4A24C;
+  --cream: #F7F1E8;
+}
+
+html {
+  background-color: var(--espresso);
+  color: var(--espresso);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--espresso);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  text-wrap: balance;
+}
+
+.locale-am body {
+  font-family: var(--font-ethiopic);
+}
+
+.locale-am h1,
+.locale-am h2,
+.locale-am h3,
+.locale-am h4,
+.locale-am .font-display {
+  font-family: var(--font-serif), var(--font-ethiopic);
+}
+
+.locale-am .sa-section,
+.locale-am .sv-slider-root {
+  --sa-font-body: var(--font-ethiopic);
+  --sa-font-heading: var(--font-serif), var(--font-ethiopic);
+  --sv-font-body: var(--font-ethiopic);
+  --sv-font-heading: var(--font-serif), var(--font-ethiopic);
+}
+
+.locale-ar body {
+  font-family: var(--font-arabic);
+}
+
+.locale-ar h1,
+.locale-ar h2,
+.locale-ar h3,
+.locale-ar h4,
+.locale-ar .font-display {
+  font-family: var(--font-serif), var(--font-arabic);
+}
+
+.locale-ar .sa-section,
+.locale-ar .sv-slider-root {
+  --sa-font-body: var(--font-arabic);
+  --sa-font-heading: var(--font-serif), var(--font-arabic);
+  --sv-font-body: var(--font-arabic);
+  --sv-font-heading: var(--font-serif), var(--font-arabic);
+}
+
+.locale-zh body,
+.locale-zh h1,
+.locale-zh h2,
+.locale-zh h3,
+.locale-zh h4,
+.locale-zh .font-display {
+  font-family: var(--font-cjk);
+}
+
+.locale-zh .sa-section,
+.locale-zh .sv-slider-root {
+  --sa-font-body: var(--font-cjk);
+  --sa-font-heading: var(--font-cjk);
+  --sv-font-body: var(--font-cjk);
+  --sv-font-heading: var(--font-cjk);
+}
+
+.hero-scrim-side {
+  background: linear-gradient(to right, rgba(31, 19, 14, 0.72) 0%, transparent 62%);
+}
+
+[dir='rtl'] .hero-scrim-side {
+  background: linear-gradient(to left, rgba(31, 19, 14, 0.72) 0%, transparent 62%);
+}
+
+.hero-scrim-bottom {
+  background: linear-gradient(to top, rgba(31, 19, 14, 0.55) 0%, transparent 100%);
+}
+
+.hero-headline-shadow {
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35);
+}
+
+@media (min-width: 1024px) {
+  .hero-media-bright {
+    filter: brightness(1.12) saturate(1.08);
+  }
+}
+
+@keyframes trust-marquee-ltr {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes trust-marquee-rtl {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(50%, 0, 0);
+  }
+}
+
+.trust-marquee-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.trust-marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  will-change: transform;
+  animation: trust-marquee-ltr 30s linear infinite;
+}
+
+[dir='rtl'] .trust-marquee-track {
+  animation-name: trust-marquee-rtl;
+}
+
+.trust-marquee-viewport:hover .trust-marquee-track,
+.trust-marquee-viewport:focus-within .trust-marquee-track {
+  animation-play-state: paused;
+}
+
+.trust-marquee-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .trust-marquee-track {
+    animation: none !important;
+    transform: none !important;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0.75rem 1rem;
+  }
+
+  .trust-marquee-group {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 0.5rem;
+  }
+
+  .trust-marquee-clone {
+    display: none !important;
+  }
+
+  .trust-marquee-trailing-diamond {
+    display: none !important;
+  }
+}

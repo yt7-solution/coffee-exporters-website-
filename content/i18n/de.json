@@ -1,0 +1,2118 @@
+{
+  "_reviewNotice": "REVIEW — Sämtliche übersetzten Zeichenfolgen sind zur Prüfung durch Muttersprachler mit REVIEW markiert.",
+  "meta": {
+    "titleSuffix": "Buna Ridge Coffee Export",
+    "titleSuffix__review": "REVIEW",
+    "siteName": "Buna Ridge Coffee Export",
+    "siteName__review": "REVIEW",
+    "tagline": "Äthiopischer Rohkaffee aus dem Hochland, direkt exportiert an internationale Röstereien und Importeure.",
+    "tagline__review": "REVIEW",
+    "siteDescription": "Buna Ridge Coffee Export liefert rückverfolgbare gewaschene und natural aufbereitete Rohkaffee-Lots aus Addis Abeba weltweit.",
+    "siteDescription__review": "REVIEW",
+    "demoNotice": "Demokonzept – Beispieldaten",
+    "demoNotice__review": "REVIEW",
+    "address": "Addis Abeba, Äthiopien",
+    "address__review": "REVIEW",
+    "hoursValue": "Montag – Freitag: 08:30 – 17:30 EAT · Samstag: 09:00 – 13:00 EAT",
+    "hoursValue__review": "REVIEW"
+  },
+  "header": {
+    "skipToContent": "Zum Hauptinhalt springen",
+    "skipToContent__review": "REVIEW",
+    "primaryNavLabel": "Hauptnavigation",
+    "primaryNavLabel__review": "REVIEW",
+    "languageSwitcherLabel": "Sprachauswahl",
+    "languageSwitcherLabel__review": "REVIEW",
+    "openMenuLabel": "Navigationsmenü öffnen",
+    "openMenuLabel__review": "REVIEW",
+    "closeMenuLabel": "Navigationsmenü schließen",
+    "closeMenuLabel__review": "REVIEW",
+    "requestQuoteCta": "Angebot anfordern",
+    "requestQuoteCta__review": "REVIEW",
+    "logoAlt": "Buna Ridge Coffee Export – Logo des äthiopischen Kaffeeexporteurs",
+    "logoAlt__review": "REVIEW",
+    "nav": {
+      "home": "Startseite",
+      "home__review": "REVIEW",
+      "about": "Über uns",
+      "about__review": "REVIEW",
+      "products": "Produkte",
+      "products__review": "REVIEW",
+      "origins": "Herkunft",
+      "origins__review": "REVIEW",
+      "trust": "Qualität",
+      "trust__review": "REVIEW",
+      "blog": "Journal",
+      "blog__review": "REVIEW",
+      "contact": "Kontakt",
+      "contact__review": "REVIEW"
+    }
+  },
+  "footer": {
+    "companyColumnTitle": "Unternehmen",
+    "companyColumnTitle__review": "REVIEW",
+    "sourcingColumnTitle": "Kaffee & Logistik",
+    "sourcingColumnTitle__review": "REVIEW",
+    "complianceColumnTitle": "Qualität & Rechtliches",
+    "complianceColumnTitle__review": "REVIEW",
+    "contactHeading": "Exportbüro",
+    "contactHeading__review": "REVIEW",
+    "languagesHeading": "Sprachen",
+    "languagesHeading__review": "REVIEW",
+    "whatsappLabel": "WhatsApp-Exportbüro",
+    "whatsappLabel__review": "REVIEW",
+    "links": {
+      "home": "Startseite",
+      "home__review": "REVIEW",
+      "about": "Über Buna Ridge",
+      "about__review": "REVIEW",
+      "greenCoffee": "Rohkaffee-Lots",
+      "greenCoffee__review": "REVIEW",
+      "origins": "Äthiopische Herkunftsregionen",
+      "origins__review": "REVIEW",
+      "requestQuote": "Angebot anfordern",
+      "requestQuote__review": "REVIEW",
+      "sampleRequest": "Muster bestellen",
+      "sampleRequest__review": "REVIEW",
+      "trust": "Qualität & Rückverfolgbarkeit",
+      "trust__review": "REVIEW",
+      "eudr": "EUDR-Konformität",
+      "eudr__review": "REVIEW",
+      "shippingIncoterms": "Versand & Incoterms",
+      "shippingIncoterms__review": "REVIEW",
+      "faq": "FAQ für Importeure",
+      "faq__review": "REVIEW",
+      "blog": "Herkunftsjournal",
+      "blog__review": "REVIEW",
+      "contact": "Kontakt",
+      "contact__review": "REVIEW",
+      "privacy": "Datenschutz",
+      "privacy__review": "REVIEW",
+      "terms": "Handelsbedingungen",
+      "terms__review": "REVIEW"
+    },
+    "copyright": "Buna Ridge Coffee Export. Alle Rechte vorbehalten.",
+    "copyright__review": "REVIEW"
+  },
+  "common": {
+    "homeLabel": "Startseite",
+    "homeLabel__review": "REVIEW",
+    "breadcrumbLabel": "Brotkrümelnavigation",
+    "breadcrumbLabel__review": "REVIEW",
+    "requestQuoteCta": "Angebot anfordern",
+    "requestQuoteCta__review": "REVIEW",
+    "requestSampleCta": "Rohkaffee-Muster bestellen",
+    "requestSampleCta__review": "REVIEW",
+    "backToOrigins": "Alle Herkunftsregionen ansehen",
+    "backToOrigins__review": "REVIEW",
+    "backToBlog": "Zurück zum Journal",
+    "backToBlog__review": "REVIEW",
+    "relatedLinksHeading": "Weiterführende Seiten",
+    "relatedLinksHeading__review": "REVIEW",
+    "lastUpdatedLabel": "Zuletzt aktualisiert:",
+    "lastUpdatedLabel__review": "REVIEW",
+    "viewDetails": "Details ansehen",
+    "viewDetails__review": "REVIEW",
+    "readArticle": "Beitrag lesen",
+    "readArticle__review": "REVIEW",
+    "explorePrefix": "Entdecken:",
+    "explorePrefix__review": "REVIEW",
+    "orderSample": "Muster bestellen",
+    "orderSample__review": "REVIEW",
+    "quoteAction": "Angebot",
+    "quoteAction__review": "REVIEW",
+    "whatsappDesk": "WhatsApp-Büro",
+    "whatsappDesk__review": "REVIEW",
+    "requiredNotice": "Pflichtfelder sind mit * markiert",
+    "requiredNotice__review": "REVIEW",
+    "englishNotice": "Fachartikel des Journals erscheinen auf Englisch; Navigation und Regionaldaten werden in Ihrer gewählten Sprache angezeigt.",
+    "englishNotice__review": "REVIEW"
+  },
+  "home": {
+    "eyebrow": "ÄTHIOPISCHER ROHKAFFEE-EXPORT",
+    "eyebrow__review": "REVIEW",
+    "title": "Äthiopischer Kaffee, vom Ursprung bis zum Hafen verfolgt.",
+    "title__review": "REVIEW",
+    "subtitle": "Gewaschene und natural aufbereitete Lots aus Sidamo, Guji, Yirgacheffe und weiteren Regionen. Muster in Tagen, Versand nach vereinbarten Konditionen.",
+    "subtitle__review": "REVIEW",
+    "primaryCta": "Angebot anfordern",
+    "primaryCta__review": "REVIEW",
+    "secondaryCta": "Muster anfordern",
+    "secondaryCta__review": "REVIEW",
+    "seeLotsLink": "Aktuelle Lots ansehen",
+    "seeLotsLink__review": "REVIEW",
+    "posterAlt": "Ernte und Exportaufbereitung von äthiopischem Rohkaffee",
+    "posterAlt__review": "REVIEW",
+    "trustStripLabel": "Exportqualifikation und Handelskonditionen",
+    "trustStripLabel__review": "REVIEW",
+    "trustItems": {
+      "licensed": "Lizenzierter Exporteur (Muster)",
+      "licensed__review": "REVIEW",
+      "traceability": "Rückverfolgbarkeit je Lot",
+      "traceability__review": "REVIEW",
+      "samples": "Muster vor Vertragsabschluss",
+      "samples__review": "REVIEW",
+      "fobTerms": "FOB-Konditionen",
+      "fobTerms__review": "REVIEW",
+      "exportDocs": "Exportdokumente inklusive",
+      "exportDocs__review": "REVIEW",
+      "multiLanguage": "Support in 5 Sprachen",
+      "multiLanguage__review": "REVIEW"
+    },
+    "stackingAbout": {
+      "sectionAriaLabel": "Über Buna Ridge Coffee Export",
+      "sectionAriaLabel__review": "REVIEW",
+      "scrollPrompt": "Scrollen zum Entdecken",
+      "scrollPrompt__review": "REVIEW",
+      "navProgressAria": "Karten-Navigationsfortschritt",
+      "navProgressAria__review": "REVIEW",
+      "jumpToCardLabel": "Zu Karte springen",
+      "jumpToCardLabel__review": "REVIEW",
+      "intro": {
+        "eyebrow": "Über uns",
+        "eyebrow__review": "REVIEW",
+        "heading": "Vom äthiopischen Hochland in Ihre Rösterei: rückverfolgbar, geprüft, termingerecht.",
+        "heading__review": "REVIEW"
+      },
+      "cards": [
+        {
+          "_review": "REVIEW",
+          "eyebrow": "Wer wir sind",
+          "title": "Verwurzelt im äthiopischen Kaffee",
+          "text": "Als Exportunternehmen arbeiten wir mit Partnerfarmen und Waschstationen in allen Hauptanbaugebieten Äthiopiens zusammen und beliefern Importeure sowie Röstereien weltweit.",
+          "alt": "Topografische Höhenlinien für die Anbaulagen des äthiopischen Hochlands"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "Was wir tun",
+          "title": "Rohkaffee, Lot für Lot",
+          "text": "Gewaschene und natural aufbereitete Arabica-Sorten aus Sidamo, Guji, Yirgacheffe, Jimma und Limu – angeboten als Einzellots mit vollständigen Spezifikationen.",
+          "alt": "Strukturierte Rasterlinien für einzelne Rohkaffee-Lotspezifikationen"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "Unsere Arbeitsweise",
+          "title": "Muster vor Vertragsabschluss",
+          "text": "Jedes Lot wird vor dem Angebot verkostet und klassifiziert. Sie prüfen zunächst ein Muster, danach vereinbaren wir Konditionen und Verladetermin.",
+          "alt": "Konzentrische Ringe zur Darstellung von Verkostung und Qualitätsprüfung vor Verschiffung"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "Unser Versprechen",
+          "title": "Klar, pünktlich, dokumentiert",
+          "text": "Verlässliche Auskünfte, ehrliche Verfügbarkeiten und vollständige Exportpapiere, damit Ihr Container wie angekündigt eintrifft.",
+          "alt": "Geometrische Linien für den dokumentierten Containerversand aus Äthiopien"
+        }
+      ],
+      "outro": {
+        "heading": "Beschaffen wir gemeinsam Ihr nächstes Lot.",
+        "heading__review": "REVIEW",
+        "buttonLabel": "Angebot anfordern",
+        "buttonLabel__review": "REVIEW"
+      }
+    },
+    "servicesSlider": {
+      "sectionLabel": "Unser Angebot",
+      "sectionLabel__review": "REVIEW",
+      "previewAriaLabel": "Vorschau unserer Leistungen",
+      "previewAriaLabel__review": "REVIEW",
+      "prevAriaLabel": "Vorherige Leistung",
+      "prevAriaLabel__review": "REVIEW",
+      "nextAriaLabel": "Nächste Leistung",
+      "nextAriaLabel__review": "REVIEW",
+      "switchToPrefix": "Wechseln zu",
+      "switchToPrefix__review": "REVIEW",
+      "services": [
+        {
+          "_review": "REVIEW",
+          "eyebrow": "Leistung 01",
+          "title": "Rohkaffee-Export",
+          "text": "Gewaschene und natural aufbereitete Arabica-Lots in 60-kg-Jutesäcken, FOB.",
+          "buttonLabel": "Details ansehen",
+          "alt": "Äthiopische gewaschene und natural Rohkaffee-Lots in 60-kg-Jutesäcken"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "Leistung 02",
+          "title": "Spezialitäten-Mikrolots",
+          "text": "Kleine rückverfolgbare Lots mit Cupping-Profil für Spezialitätenröstereien.",
+          "buttonLabel": "Details ansehen",
+          "alt": "Rückverfolgbare äthiopische Spezialitäten-Mikrolots aus Hochlandregionen"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "Leistung 03",
+          "title": "Röstkaffee-Großhandel",
+          "text": "Gerösteter Bohnen- und Filterkaffee für Großhandel und Eigenmarken.",
+          "buttonLabel": "Details ansehen",
+          "alt": "Äthiopischer Röstkaffee für Großhandelskunden und Gastronomie"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "Leistung 04",
+          "title": "Verpackung & Versand",
+          "text": "Exportverpackung, Zolldokumente und Containerbeladung aus einer Hand.",
+          "buttonLabel": "Details ansehen",
+          "alt": "Kaffee-Exportverpackung, Versanddokumente und Containerverladung"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "Leistung 05",
+          "title": "Qualität & Rückverfolgbarkeit",
+          "text": "Cupping, Siebung und nachvollziehbare Lot-Dokumentation.",
+          "buttonLabel": "Details ansehen",
+          "alt": "Rohkaffee-Verkostung, Defektprüfung und rückverfolgbare Lot-Protokolle"
+        }
+      ]
+    },
+    "processHeadingBand": {
+      "eyebrow": "UNSER PROZESS",
+      "eyebrow__review": "REVIEW",
+      "heading": "Jeder Sack, begleitet vom Ursprung bis zum Hafen.",
+      "heading__review": "REVIEW",
+      "subtitle": "Beschaffung, Siebung, Verpackung und Versand – in jedem Schritt dokumentiert.",
+      "subtitle__review": "REVIEW"
+    },
+    "videoBand": {
+      "ariaLabel": "Vom Hochland bis zu Ihrem Hafen",
+      "ariaLabel__review": "REVIEW",
+      "posterAlt": "Äthiopische Kaffeeaufbereitung und Transportkorridor zum Hafen",
+      "posterAlt__review": "REVIEW",
+      "headline": "Vom Hochland bis zu Ihrem Hafen.",
+      "headline__review": "REVIEW",
+      "ctaLabel": "So funktioniert eine Bestellung",
+      "ctaLabel__review": "REVIEW"
+    },
+    "originsExplorer": {
+      "eyebrow": "Anbaugebiete",
+      "eyebrow__review": "REVIEW",
+      "heading": "Äthiopische Herkunftsregionen im Angebot",
+      "heading__review": "REVIEW",
+      "allProfilesLink": "Alle Herkunftsprofile",
+      "allProfilesLink__review": "REVIEW",
+      "viewOriginCta": "Herkunft ansehen",
+      "viewOriginCta__review": "REVIEW",
+      "prevOriginAria": "Vorherige Herkunft",
+      "prevOriginAria__review": "REVIEW",
+      "nextOriginAria": "Nächste Herkunft",
+      "nextOriginAria__review": "REVIEW",
+      "ringAriaLabel": "Interaktiver 3D-Ring äthiopischer Kaffeeherkünfte",
+      "ringAriaLabel__review": "REVIEW",
+      "mapAriaLabel": "Karte der äthiopischen Kaffeeanbauregionen",
+      "mapAriaLabel__review": "REVIEW",
+      "focusOriginPrefix": "Fokussieren:",
+      "focusOriginPrefix__review": "REVIEW",
+      "pauseRotationAria": "Rotation pausieren",
+      "pauseRotationAria__review": "REVIEW",
+      "playRotationAria": "Rotation fortsetzen",
+      "playRotationAria__review": "REVIEW",
+      "dragHint": "Ziehen, Kartenpunkt wählen oder Pfeiltasten nutzen",
+      "dragHint__review": "REVIEW",
+      "regionNames": {
+        "_review": "REVIEW",
+        "sidamo": "Sidamo",
+        "guji": "Guji",
+        "yirgacheffe": "Yirgacheffe",
+        "jimma": "Jimma",
+        "limu": "Limu",
+        "harrar": "Harrar",
+        "kaffa": "Kaffa",
+        "nekemte": "Nekemte"
+      }
+    },
+    "currentLots": {
+      "eyebrow": "Spot- & Terminverfügbarkeit",
+      "eyebrow__review": "REVIEW",
+      "heading": "Aktuelle Lots",
+      "heading__review": "REVIEW",
+      "sampleNotice": "Beispieldaten zu Demonstrationszwecken.",
+      "sampleNotice__review": "REVIEW",
+      "originLabel": "Herkunft",
+      "originLabel__review": "REVIEW",
+      "allOriginsOption": "Alle Herkünfte",
+      "allOriginsOption__review": "REVIEW",
+      "processLabel": "Aufbereitung",
+      "processLabel__review": "REVIEW",
+      "filterGroupAria": "Lots nach Aufbereitung filtern",
+      "filterGroupAria__review": "REVIEW",
+      "processAll": "Alle Verfahren",
+      "processAll__review": "REVIEW",
+      "processWashed": "Gewaschen",
+      "processWashed__review": "REVIEW",
+      "processNatural": "Natural",
+      "processNatural__review": "REVIEW",
+      "resetFilters": "Filter zurücksetzen",
+      "resetFilters__review": "REVIEW",
+      "emptyState": "Keine Muster-Lots entsprechen den ausgewählten Filtern.",
+      "emptyState__review": "REVIEW",
+      "showAllLots": "Alle Lots anzeigen",
+      "showAllLots__review": "REVIEW",
+      "moqDefault": "1 x 20-Fuß-Container (ca. 19,2 t, 320 x 60-kg-Säcke)",
+      "moqDefault__review": "REVIEW",
+      "columns": {
+        "origin": "Herkunft",
+        "origin__review": "REVIEW",
+        "process": "Aufbereitung",
+        "process__review": "REVIEW",
+        "grade": "Güteklasse",
+        "grade__review": "REVIEW",
+        "cropYear": "Erntejahr",
+        "cropYear__review": "REVIEW",
+        "cupScore": "Cupping-Score",
+        "cupScore__review": "REVIEW",
+        "moq": "Mindestmenge (MOQ)",
+        "moq__review": "REVIEW",
+        "status": "Status",
+        "status__review": "REVIEW",
+        "actions": "Aktionen",
+        "actions__review": "REVIEW"
+      },
+      "statusLabels": {
+        "available": "Verfügbar",
+        "available__review": "REVIEW",
+        "limited": "Begrenzt",
+        "limited__review": "REVIEW",
+        "sold_out": "Ausverkauft",
+        "sold_out__review": "REVIEW"
+      },
+      "processLabels": {
+        "Washed": "Gewaschen",
+        "Washed__review": "REVIEW",
+        "Natural": "Natural",
+        "Natural__review": "REVIEW"
+      },
+      "requestSample": "Muster anfordern",
+      "requestSample__review": "REVIEW",
+      "getQuote": "Angebot anfragen",
+      "getQuote__review": "REVIEW"
+    },
+    "processSection": {
+      "eyebrow": "Exportablauf",
+      "eyebrow__review": "REVIEW",
+      "heading": "So funktioniert eine Bestellung",
+      "heading__review": "REVIEW",
+      "intro": "Richtzeitplan siehe unten; tatsächliche Termine hängen von Erntefenster, Trockenmühlenkapazität und Schiffsraum in Dschibuti ab.",
+      "intro__review": "REVIEW",
+      "steps": [
+        {
+          "_review": "REVIEW",
+          "number": "01",
+          "title": "Anfrage",
+          "description": "Teilen Sie uns Zielregion, Aufbereitung, Graduierung, Containerzahl und Zielhafen mit.",
+          "timing": "Tag 1 (Richtwert)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "02",
+          "title": "Musterversand",
+          "description": "Unser Labor in Addis Abeba versendet vakuumversiegelte 300-g-Rohkaffeemuster per Kurier.",
+          "timing": "Tage 2 – 5 (Richtwert)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "03",
+          "title": "Freigabe",
+          "description": "Ihre Rösterei verkostet das Angebotsmuster und bestätigt die Lot-Zuteilung.",
+          "timing": "Tage 6 – 10 (Richtwert)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "04",
+          "title": "Vertrag & Konditionen",
+          "description": "Festlegung von Preis, FOB Dschibuti oder CIF, Verpackung sowie Zahlungsbedingungen.",
+          "timing": "Tage 11 – 14 (Richtwert)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "05",
+          "title": "Verpackung & Dokumente",
+          "description": "Aufbereitung in der Trockenmühle, Farbsortierung, 60-kg-Abfüllung und Exportabfertigung.",
+          "timing": "Wochen 3 – 4 (Richtwert)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "06",
+          "title": "Verschiffung & Tracking",
+          "description": "Verladung im Hafen Dschibuti; Konnossement und Sendungsverfolgung gehen umgehend zu.",
+          "timing": "Ab Woche 5 (Richtwert)"
+        }
+      ]
+    },
+    "trustCompliance": {
+      "eyebrow": "Prüfung & Dokumente",
+      "eyebrow__review": "REVIEW",
+      "heading": "Qualitätssicherung & Exportdokumente",
+      "heading__review": "REVIEW",
+      "intro": "Beispielhafte Dokumentvorlagen zur Veranschaulichung unserer standardmäßigen Versandunterlagen. Alle Vorschauen sind Platzhalter.",
+      "intro__review": "REVIEW",
+      "sampleWatermark": "MUSTER",
+      "sampleWatermark__review": "REVIEW",
+      "eudrEyebrow": "Rückverfolgbarkeit (Beispiel)",
+      "eudrEyebrow__review": "REVIEW",
+      "eudrHeading": "Vorbereitung auf EU-Entwaldungsregeln",
+      "eudrHeading__review": "REVIEW",
+      "eudrText": "Lotbezogene Herkunftsnachweise und Geokoordinaten stehen auf Anfrage zur Unterstützung Ihrer internen Sorgfaltspflicht zur Verfügung. Reine Beispieldarstellung; konkrete Datensätze werden je Kontrakt bestätigt.",
+      "eudrText__review": "REVIEW",
+      "eudrCta": "Geodaten-Details ansehen",
+      "eudrCta__review": "REVIEW",
+      "docs": [
+        {
+          "_review": "REVIEW",
+          "title": "Exportlizenz",
+          "docCode": "VORLAGE-01",
+          "summary": "Vorschau einer gewerblichen Exportregistrierung zu Demonstrationszwecken.",
+          "lines": [
+            "Exporteur: Buna Ridge Coffee Export",
+            "Ware: Rohkaffee Arabica",
+            "Status: Musterdatensatz"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "Qualitätszertifikat",
+          "docCode": "VORLAGE-02",
+          "summary": "Güteklasse, Siebgrößenverteilung und Defektübersicht zu Exportangeboten.",
+          "lines": [
+            "Lot-Referenz: Muster-Lot",
+            "Feuchtigkeitsprüfung: Erfasst",
+            "Cupping-Bogen: Beigefügt"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "Bio-Zertifikat",
+          "docCode": "VORLAGE-03",
+          "summary": "Beispielhafter Nachweis auf Lot-Ebene für qualifizierte Kleinbauernstationen.",
+          "lines": [
+            "Bereich: Partner-Waschstation",
+            "Ernte: Aktuelle Saison",
+            "Nachweis: Musterkopie"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "Nachhaltigkeitsnachweis",
+          "docCode": "VORLAGE-04",
+          "summary": "Musterlayout für Kooperativen-Beschaffung und Stationsrückverfolgung.",
+          "lines": [
+            "Region: Hochland-Kleinbauern",
+            "Rückverfolgung: Getrennte Lots",
+            "Dokumenttyp: Muster"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "Betriebsregistrierung",
+          "docCode": "VORLAGE-05",
+          "summary": "Platzhalter für die Registrierung von Trockenmühle und Exportlager.",
+          "lines": [
+            "Standort: Mühle Addis Abeba",
+            "Lagerung: Hermetische Säcke",
+            "Inspektion: Musteransicht"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "Qualitätslaborbericht",
+          "docCode": "VORLAGE-06",
+          "summary": "Mustervorlage für Cupping-Punktzahl, Feuchtegehalt und Defektzählung.",
+          "lines": [
+            "Siebprofil: 14 – 16",
+            "Defektzählung: Protokolliert",
+            "Rösttest: Musternotizen"
+          ]
+        }
+      ]
+    },
+    "marketsSection": {
+      "eyebrow": "Zielmärkte",
+      "eyebrow__review": "REVIEW",
+      "heading": "Unsere Exportmärkte",
+      "heading__review": "REVIEW",
+      "requestQuoteLabel": "Angebot anfordern",
+      "requestQuoteLabel__review": "REVIEW",
+      "items": [
+        {
+          "_review": "REVIEW",
+          "queryName": "Germany",
+          "name": "Deutschland",
+          "summary": "Rückverfolgbare gewaschene und natural Spezialitäten-Lots mit EU-fähigen Geodatensätzen."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Saudi Arabia",
+          "name": "Saudi-Arabien",
+          "summary": "Volumenstarke Harrar-, Sidamo- und Jimma-Lots für traditionelle und Spezialitätenröster."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "China",
+          "name": "China",
+          "summary": "Fruchtige Guji- und Yirgacheffe-Profile in hermetischen Innensäcken für den Seetransport."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "UAE",
+          "name": "Vereinigte Arabische Emirate",
+          "summary": "Direktverschiffung über das Rote Meer nach Dschabal Ali für regionale Händler und Röstereien."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "USA",
+          "name": "USA",
+          "summary": "Vollcontainer-Lots der Klassen 1 und 2, quotiert FOB Dschibuti oder CIF Zielhafen."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Belgium",
+          "name": "Belgien",
+          "summary": "Ankünfte in Antwerpen, abgestimmt auf europäische Rohkaffee-Importeure und Konsolidierer."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Japan",
+          "name": "Japan",
+          "summary": "Siebsortierte, fehlerarme Hochlandlots für präzise Filterröstungen."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "South Korea",
+          "name": "Südkorea",
+          "summary": "Klare blumige gewaschene Yirgacheffe- und süße Guji-Natural-Lots für Café-Gruppen."
+        }
+      ]
+    },
+    "buyerFaq": {
+      "eyebrow": "Einkaufsreferenz",
+      "eyebrow__review": "REVIEW",
+      "heading": "Häufige Käuferfragen",
+      "heading__review": "REVIEW"
+    },
+    "insights": {
+      "eyebrow": "Herkunftsjournal",
+      "eyebrow__review": "REVIEW",
+      "heading": "Einblicke für Rohkaffee-Einkäufer",
+      "heading__review": "REVIEW",
+      "allArticlesLink": "Alle Beiträge",
+      "allArticlesLink__review": "REVIEW",
+      "readArticle": "Beitrag lesen",
+      "readArticle__review": "REVIEW"
+    },
+    "contactSection": {
+      "eyebrow": "Direktes Exportbüro",
+      "eyebrow__review": "REVIEW",
+      "heading": "Teilen Sie uns Ihren Bedarf mit.",
+      "heading__review": "REVIEW",
+      "intro": "Nennen Sie gewünschte Regionen, Containerzahl und Lieferfenster. Unser Team in Addis Abeba antwortet mit aktuellen Lot-Listen und Musteroptionen.",
+      "intro__review": "REVIEW",
+      "officeLabel": "Büro",
+      "officeLabel__review": "REVIEW",
+      "telephoneLabel": "Telefon",
+      "telephoneLabel__review": "REVIEW",
+      "emailLabel": "E-Mail",
+      "emailLabel__review": "REVIEW",
+      "whatsappCta": "Per WhatsApp schreiben",
+      "whatsappCta__review": "REVIEW"
+    }
+  },
+  "forms": {
+    "rfq": {
+      "heading": "Angebotsanfrage (RFQ)",
+      "heading__review": "REVIEW",
+      "stepPrefix": "Schritt",
+      "stepPrefix__review": "REVIEW",
+      "stepOf": "von 3",
+      "stepOf__review": "REVIEW",
+      "steps": ["1. Kontakt", "2. Bedarf", "3. Nachricht"],
+      "steps__review": "REVIEW",
+      "nameLabel": "Vollständiger Name *",
+      "nameLabel__review": "REVIEW",
+      "companyLabel": "Unternehmen / Rösterei *",
+      "companyLabel__review": "REVIEW",
+      "emailLabel": "Geschäftliche E-Mail *",
+      "emailLabel__review": "REVIEW",
+      "phoneLabel": "Telefon / WhatsApp (optional)",
+      "phoneLabel__review": "REVIEW",
+      "countryLabel": "Zielland *",
+      "countryLabel__review": "REVIEW",
+      "originLabel": "Zielherkunft *",
+      "originLabel__review": "REVIEW",
+      "mixedOriginOption": "Gemischt / Mehrere Herkünfte",
+      "mixedOriginOption__review": "REVIEW",
+      "processLabel": "Gewünschte Aufbereitung *",
+      "processLabel__review": "REVIEW",
+      "processOptions": {
+        "washed": "Gewaschen",
+        "washed__review": "REVIEW",
+        "natural": "Natural",
+        "natural__review": "REVIEW",
+        "both": "Gewaschen & Natural",
+        "both__review": "REVIEW",
+        "roasted": "Röstkaffee-Großhandel",
+        "roasted__review": "REVIEW"
+      },
+      "volumeLabel": "Geschätztes Volumen *",
+      "volumeLabel__review": "REVIEW",
+      "volumeOptions": {
+        "oneContainer": "1 x 20-Fuß-Container (ca. 19,2 t)",
+        "oneContainer__review": "REVIEW",
+        "twoToFive": "2 – 5 x 20-Fuß-Container",
+        "twoToFive__review": "REVIEW",
+        "sixPlus": "6+ Container / Jahresprogramm",
+        "sixPlus__review": "REVIEW",
+        "sampleFirst": "Zuerst Musterbewertung",
+        "sampleFirst__review": "REVIEW"
+      },
+      "shipmentLabel": "Gewünschtes Lieferfenster *",
+      "shipmentLabel__review": "REVIEW",
+      "shipmentOptions": {
+        "spot": "Sofort / Spot-Angebot",
+        "spot__review": "REVIEW",
+        "next30_60": "Nächste 30 – 60 Tage",
+        "next30_60__review": "REVIEW",
+        "q1_q2": "Kommende neue Ernte (Q1 – Q2)",
+        "q1_q2__review": "REVIEW",
+        "q3_q4": "Terminkontrakt (Q3 – Q4)",
+        "q3_q4__review": "REVIEW"
+      },
+      "messageLabel": "Lotspezifikationen, Incoterms oder Hinweise (optional)",
+      "messageLabel__review": "REVIEW",
+      "messagePlaceholder": "Gewünschte Güteklasse, Siebgröße, FOB Dschibuti oder CIF Zielhafen, GrainPro-Präferenz...",
+      "messagePlaceholder__review": "REVIEW",
+      "consentLabel": "Ich stimme zu, dass Buna Ridge Coffee Export diese Kontaktdaten zur Bearbeitung meiner Angebotsanfrage speichert und verwendet.",
+      "consentLabel__review": "REVIEW",
+      "backBtn": "Zurück",
+      "backBtn__review": "REVIEW",
+      "continueBtn": "Weiter",
+      "continueBtn__review": "REVIEW",
+      "submitBtn": "Anfrage senden",
+      "submitBtn__review": "REVIEW",
+      "submittingBtn": "Wird gesendet...",
+      "submittingBtn__review": "REVIEW",
+      "submittedHeading": "Anfrage eingegangen",
+      "submittedHeading__review": "REVIEW",
+      "submittedPrefix": "Vielen Dank,",
+      "submittedPrefix__review": "REVIEW",
+      "submittedMiddle": "Ihre Anfrage für",
+      "submittedMiddle__review": "REVIEW",
+      "submittedSuffix": "wurde an unser Exportbüro in Addis Abeba übermittelt.",
+      "submittedSuffix__review": "REVIEW",
+      "submitAnotherBtn": "Weitere Anfrage senden",
+      "submitAnotherBtn__review": "REVIEW",
+      "errors": {
+        "name": "Bitte geben Sie Ihren vollständigen Namen ein.",
+        "name__review": "REVIEW",
+        "company": "Bitte geben Sie den Namen Ihres Unternehmens oder Ihrer Rösterei an.",
+        "company__review": "REVIEW",
+        "email": "Bitte geben Sie eine gültige geschäftliche E-Mail-Adresse ein.",
+        "email__review": "REVIEW",
+        "country": "Bitte geben Sie Ihr Zielland an.",
+        "country__review": "REVIEW",
+        "origin": "Bitte wählen Sie eine Herkunft.",
+        "origin__review": "REVIEW",
+        "process": "Bitte wählen Sie ein Aufbereitungsverfahren.",
+        "process__review": "REVIEW",
+        "volume": "Bitte wählen Sie ein geschätztes Volumen.",
+        "volume__review": "REVIEW",
+        "targetShipment": "Bitte wählen Sie ein Lieferfenster.",
+        "targetShipment__review": "REVIEW",
+        "message": "Die Nachricht darf höchstens 2.000 Zeichen umfassen.",
+        "message__review": "REVIEW",
+        "consent": "Bitte bestätigen Sie Ihr Einverständnis, damit unser Exportbüro antworten kann.",
+        "consent__review": "REVIEW",
+        "submitFailed": "Anfrage konnte nicht übermittelt werden. Bitte prüfen Sie Ihre Eingaben.",
+        "submitFailed__review": "REVIEW",
+        "networkError": "Netzwerkfehler beim Senden. Bitte erneut versuchen oder per WhatsApp kontaktieren.",
+        "networkError__review": "REVIEW"
+      }
+    },
+    "sample": {
+      "heading": "Rohkaffee-Musterbestellung",
+      "heading__review": "REVIEW",
+      "subtitle": "Vakuumversiegelte 250 g bis 1 kg Prüfpäckchen direkt aus Addis Abeba.",
+      "subtitle__review": "REVIEW",
+      "lotLabel": "Lot oder äthiopische Herkunft *",
+      "lotLabel__review": "REVIEW",
+      "freshOfferSuffix": "Frisches Angebotsmuster",
+      "freshOfferSuffix__review": "REVIEW",
+      "multipleLotsLabel": "Mehrere Lots / Musterpaket (unten angeben)",
+      "multipleLotsLabel__review": "REVIEW",
+      "quantityLabel": "Mustermenge (250 g – 1 kg) *",
+      "quantityLabel__review": "REVIEW",
+      "quantities": [
+        { "_review": "REVIEW", "value": "250g", "label": "250 g (kleiner Probenröster)" },
+        { "_review": "REVIEW", "value": "300g", "label": "300 g (Standard-Vakuumbeutel)" },
+        { "_review": "REVIEW", "value": "500g", "label": "500 g (erweiterte Cupping-Runden)" },
+        { "_review": "REVIEW", "value": "1kg", "label": "1 kg (Trommelröster-Test)" }
+      ],
+      "courierLabel": "Bevorzugter Kurierdienst *",
+      "courierLabel__review": "REVIEW",
+      "couriers": [
+        "DHL Express (Versand ab Büro Äthiopien)",
+        "FedEx International Priority",
+        "Eigene DHL- / FedEx-Kundennummer des Käufers"
+      ],
+      "couriers__review": "REVIEW",
+      "nameLabel": "Vollständiger Name *",
+      "nameLabel__review": "REVIEW",
+      "companyLabel": "Unternehmen / Rösterei *",
+      "companyLabel__review": "REVIEW",
+      "emailLabel": "Geschäftliche E-Mail *",
+      "emailLabel__review": "REVIEW",
+      "phoneLabel": "Telefon / WhatsApp (optional)",
+      "phoneLabel__review": "REVIEW",
+      "countryLabel": "Zielland (optional)",
+      "countryLabel__review": "REVIEW",
+      "addressLabel": "Lieferadresse & Empfängerdaten für Kurier *",
+      "addressLabel__review": "REVIEW",
+      "addressPlaceholder": "Straße, Postleitzahl, Stadt, Land und Telefonnummer des Empfängers für die Zollabfertigung",
+      "addressPlaceholder__review": "REVIEW",
+      "notesLabel": "Kurierkonto oder weitere Lots (optional)",
+      "notesLabel__review": "REVIEW",
+      "notesPlaceholder": "Optionale DHL-/FedEx-Kontonummer oder weitere gewünschte Regionen",
+      "notesPlaceholder__review": "REVIEW",
+      "consentLabel": "Ich bestätige, dass diese Angaben der gewerblichen Musterprüfung dienen, und bin einverstanden, dass Buna Ridge mich zum Versand kontaktiert.",
+      "consentLabel__review": "REVIEW",
+      "submitBtn": "Musterversand anfordern",
+      "submitBtn__review": "REVIEW",
+      "submittingBtn": "Wird gesendet...",
+      "submittingBtn__review": "REVIEW",
+      "submittedHeading": "Musteranfrage erhalten",
+      "submittedHeading__review": "REVIEW",
+      "submittedPrefix": "Vielen Dank,",
+      "submittedPrefix__review": "REVIEW",
+      "submittedMiddle": "Musteranfrage für",
+      "submittedMiddle__review": "REVIEW",
+      "submittedVia": "über",
+      "submittedVia__review": "REVIEW",
+      "submittedSuffix": "wurde für unser Cupping-Labor registriert.",
+      "submittedSuffix__review": "REVIEW",
+      "submitAnotherBtn": "Weiteres Muster anfordern",
+      "submitAnotherBtn__review": "REVIEW",
+      "errors": {
+        "lot": "Bitte wählen Sie ein Lot oder eine Herkunft aus.",
+        "lot__review": "REVIEW",
+        "quantity": "Bitte wählen Sie eine Mustermenge zwischen 250 g und 1 kg.",
+        "quantity__review": "REVIEW",
+        "courier": "Bitte wählen Sie eine Versandart.",
+        "courier__review": "REVIEW",
+        "name": "Bitte geben Sie Ihren vollständigen Namen ein.",
+        "name__review": "REVIEW",
+        "company": "Bitte geben Sie Ihren Firmen- oder Röstereinamen ein.",
+        "company__review": "REVIEW",
+        "email": "Bitte geben Sie eine gültige geschäftliche E-Mail-Adresse ein.",
+        "email__review": "REVIEW",
+        "address": "Bitte geben Sie Ihre vollständige Lieferadresse für den Kurier ein.",
+        "address__review": "REVIEW",
+        "consent": "Bitte bestätigen Sie Ihr Einverständnis für die Versandabstimmung.",
+        "consent__review": "REVIEW",
+        "submitFailed": "Musteranfrage konnte nicht gesendet werden. Bitte prüfen Sie Ihre Angaben.",
+        "submitFailed__review": "REVIEW",
+        "networkError": "Netzwerkfehler beim Senden. Bitte erneut versuchen oder per WhatsApp melden.",
+        "networkError__review": "REVIEW"
+      }
+    }
+  },
+  "origins": {
+    "specLabels": {
+      "specColumn": "Spezifikation",
+      "specColumn__review": "REVIEW",
+      "valueColumn": "Standard-Exportprofil",
+      "valueColumn__review": "REVIEW",
+      "altitude": "Anbauhöhe",
+      "altitude__review": "REVIEW",
+      "process": "Aufbereitung",
+      "process__review": "REVIEW",
+      "typicalGrade": "Typische Güteklasse",
+      "typicalGrade__review": "REVIEW",
+      "screenSize": "Siebgröße",
+      "screenSize__review": "REVIEW",
+      "moisture": "Feuchtegehalt",
+      "moisture__review": "REVIEW",
+      "harvestSeason": "Erntezeit",
+      "harvestSeason__review": "REVIEW",
+      "packaging": "Verpackung",
+      "packaging__review": "REVIEW"
+    },
+    "items": {
+      "sidamo": {
+        "_review": "REVIEW",
+        "name": "Sidamo",
+        "region": "Region Sidama, Südliches Hochland",
+        "oneLineFlavor": "Reife Beeren, gewürzter Kakao und klare Zitronensäure.",
+        "altitude": "1.750 – 2.200 m",
+        "process": "Gewaschen & Natural",
+        "lastUpdatedLabel": "1. Dezember 2026",
+        "summary": "Auf fruchtbaren Vulkanböden im Süden Äthiopiens gewachsen, bietet Sidamo ausgewogene Süße und lebendige Beerennoten für Filterröstungen wie Espressomischungen. Kleinbauern-Lots aus Bensa, Dale und Aleta Wondo werden an Partnerstationen getrennt aufbereitet.",
+        "specs": {
+          "altitude": "1.750 – 2.200 m",
+          "process": "Gewaschen & Natural",
+          "typicalGrade": "Grade 1, Grade 2 (Gewaschen); Grade 1, Grade 3, Grade 4 (Natural)",
+          "screenSize": "Sieb 14 – 16",
+          "moisture": "10,5 % – 11,5 %",
+          "harvestSeason": "November – Januar",
+          "packaging": "60-kg-Jutesäcke mit GrainPro- oder Ecotact-Innensack"
+        },
+        "flavorNotes": ["Brombeermarmelade", "Süße Zitrone", "Vollmilchschokolade", "Rohrzucker", "Schwarztee"],
+        "faqs": [
+          {
+            "question": "Welche Teilgebiete in Sidamo liefern die höchstbewerteten gewaschenen Lots?",
+            "answer": "Hochgelegene Stationen in Bensa und Bona Zuria erzielen dank kühler Nächte über 2.000 Metern regelmäßig klare, zitrusbetonte Grade-1-Lots."
+          },
+          {
+            "question": "Sind Sidamo-Natural-Lots sowohl in Grade 1 als auch Grade 4 verfügbar?",
+            "answer": "Ja. Wir liefern handverlesene Grade-1-Naturals für Single-Origin-Programme ebenso wie sortierte Grade-4-Lots für Espressoblends."
+          },
+          {
+            "question": "Wann verlassen erste Sidamo-Container der neuen Ernte Dschibuti?",
+            "answer": "Frühe gewaschene Lots schließen die Trockenmühle Ende Januar ab; erste FOB-Dschibuti-Verladungen starten ab Februar."
+          }
+        ]
+      },
+      "guji": {
+        "_review": "REVIEW",
+        "name": "Guji",
+        "region": "Zone Guji, Region Oromia",
+        "oneLineFlavor": "Steinfrucht, Jasminblüte und sirupartige Bergamotte.",
+        "altitude": "1.900 – 2.280 m",
+        "process": "Gewaschen, Natural & Anaerob",
+        "lastUpdatedLabel": "1. Dezember 2026",
+        "summary": "Guji grenzt an Sidama und Yirgacheffe, hebt sich jedoch durch dichten Waldschatten, rote Lehmböden und spät reifende Kirschen ab. Lots aus Hambela, Uraga und Shakiso schätzen Röster für vielschichtige Pfirsich- und Blütenaromen.",
+        "specs": {
+          "altitude": "1.900 – 2.280 m",
+          "process": "Gewaschen, Natural & Experimentell",
+          "typicalGrade": "Grade 1, Grade 2",
+          "screenSize": "Sieb 14 – 16",
+          "moisture": "10,4 % – 11,3 %",
+          "harvestSeason": "November – Februar",
+          "packaging": "60-kg-Jutesäcke mit hermetischem Innensack (30-kg-Vakuumkartons für Mikrolots)"
+        },
+        "flavorNotes": ["Weißer Pfirsich", "Jasmin", "Bergamotte", "Honigwabe", "Clementine"],
+        "faqs": [
+          {
+            "question": "Wie lange trocknen Guji-Natural-Kirschen auf Hochbeeten?",
+            "answer": "In Höhenlagen über 2.000 Metern in Hambela und Uraga trocknen ganze Kirschen meist 18 bis 24 Tage unter regelmäßigem Wenden."
+          },
+          {
+            "question": "Können Guji-Lots als einzelne Stations-Mikrolots gebucht werden?",
+            "answer": "Ja. Einzelne Tages-Lots aus Partnerstationen in Shakiso und Kercha lassen sich im 20-Fuß-Container mit Flaggschiff-Lots konsolidieren."
+          },
+          {
+            "question": "Wie unterscheiden sich gewaschene und natural Guji-Tassenprofile?",
+            "answer": "Gewaschener Guji betont Bergamotte, Jasmin und helle Steinfrucht, während Natural Guji Mango, Erdbeere und dichteren Kakaokörper hervorhebt."
+          }
+        ]
+      },
+      "yirgacheffe": {
+        "_review": "REVIEW",
+        "name": "Yirgacheffe",
+        "region": "Zone Gedeo, Südäthiopien",
+        "oneLineFlavor": "Weiße Blüten, Bergamotte-Tee und spritzige Zitrone.",
+        "altitude": "1.850 – 2.220 m",
+        "process": "Gewaschen & Natural",
+        "lastUpdatedLabel": "1. Dezember 2026",
+        "summary": "Yirgacheffe gilt als Referenzregion für gewaschenen äthiopischen Kaffee mit feinem Jasminduft und teeartiger Klarheit. Unter einheimischen Schattenbäumen in Gedeb, Kochere und Wenago gewachsen, wird jedes Lot nach Dichte streng selektiert.",
+        "specs": {
+          "altitude": "1.850 – 2.220 m",
+          "process": "Gewaschen & Natural",
+          "typicalGrade": "Grade 1, Grade 2",
+          "screenSize": "Sieb 14 – 15",
+          "moisture": "10,5 % – 11,4 %",
+          "harvestSeason": "Oktober – Januar",
+          "packaging": "60-kg-Jutesäcke mit hermetischem Innensack"
+        },
+        "flavorNotes": ["Jasminblüte", "Bergamotte", "Meyer-Zitrone", "Aprikose", "Oolong-Tee"],
+        "faqs": [
+          {
+            "question": "Warum sind Yirgacheffe-Bohnen oft etwas kleiner als Limu oder Jimma?",
+            "answer": "Heirloom-Varietäten im dichten Schatten von Gedeo bilden kompakte, sehr dichte Bohnen der Siebgröße 14–15 mit konzentriertem Aroma."
+          },
+          {
+            "question": "Bieten Sie Kochere und Gedeb getrennt voneinander an?",
+            "answer": "Ja. Bei Termin- oder Spotbuchungen der Güteklasse 1 weisen wir Woreda und Waschstation auf Angebotsmuster und Dokumenten aus."
+          },
+          {
+            "question": "Wird die Wasseraktivität vor dem Yirgacheffe-Versand gemessen?",
+            "answer": "Jedes Grade-1-Lot wird vor der hermetischen Verpackung auf Feuchtigkeit unter 11,5 % und Wasseraktivität geprüft."
+          }
+        ]
+      },
+      "jimma": {
+        "_review": "REVIEW",
+        "name": "Jimma",
+        "region": "Zone Jimma, Südwestäthiopien",
+        "oneLineFlavor": "Geröstete Mandel, dunkle Schokolade und milde getrocknete Feige.",
+        "altitude": "1.500 – 1.950 m",
+        "process": "Natural & Gewaschen",
+        "lastUpdatedLabel": "1. Dezember 2026",
+        "summary": "Jimma ist Äthiopiens größter westlicher Waldkaffee-Gürtel mit verlässlichen, vollmundigen Qualitäten. Sonnentrockene Naturals aus Gera und Gomma liefern milde Säure und tiefen Schokoladenkörper für Espressoblends.",
+        "specs": {
+          "altitude": "1.500 – 1.950 m",
+          "process": "Natural (primär) & Gewaschen",
+          "typicalGrade": "Grade 4, Grade 5 (Natural); Grade 2 (Gewaschen)",
+          "screenSize": "Sieb 14 – 17",
+          "moisture": "10,8 % – 11,8 %",
+          "harvestSeason": "Oktober – Dezember",
+          "packaging": "60-kg-Jutesäcke (hermetischer Innensack optional)"
+        },
+        "flavorNotes": ["Zartbitterschokolade", "Geröstete Mandel", "Trockenfeige", "Karamell", "Milde Würze"],
+        "faqs": [
+          {
+            "question": "Warum sind Jimma Grade 4 und 5 bei Großröstern so beliebt?",
+            "answer": "Jimma überzeugt durch konstante Verfügbarkeit, runden Körper und nussige Süße bei wettbewerbsfähigem FOB-Preis."
+          },
+          {
+            "question": "Werden in Jimma auch gewaschene Lots produziert?",
+            "answer": "Ja. Stationen in Gomma und Gera bereiten saubere gewaschene Lots mit weicher Steinfruchtsäure auf."
+          },
+          {
+            "question": "Welche Defekttoleranz gilt für exportierten Grade 4 Jimma?",
+            "answer": "Grade-4-Lots werden in unserer Trockenmühle in Addis Abeba maschinell gereinigt und farbsortiert."
+          }
+        ]
+      },
+      "limu": {
+        "_review": "REVIEW",
+        "name": "Limu",
+        "region": "Limu Kossa & Enaria, Oromia",
+        "oneLineFlavor": "Süße Gewürze, rote Traube und runde Kakaobalance.",
+        "altitude": "1.550 – 1.980 m",
+        "process": "Gewaschen",
+        "lastUpdatedLabel": "1. Dezember 2026",
+        "summary": "In Halbschatten-Waldbeständen im Südwesten gewachsen, wird Limu überwiegend nass aufbereitet. Seine ausgewogene Süße und mittlere Fülle verbinden florale südliche Qualitäten mit kräftigeren westlichen Profilen.",
+        "specs": {
+          "altitude": "1.550 – 1.980 m",
+          "process": "Gewaschen",
+          "typicalGrade": "Grade 1, Grade 2",
+          "screenSize": "Sieb 15 – 17",
+          "moisture": "10,5 % – 11,5 %",
+          "harvestSeason": "November – Januar",
+          "packaging": "60-kg-Jutesäcke mit GrainPro- oder Ecotact-Innensack"
+        },
+        "flavorNotes": ["Rote Traube", "Kardamom", "Vollmilchschokolade", "Orangenschale", "Brauner Zucker"],
+        "faqs": [
+          {
+            "question": "Warum wird Limu überwiegend gewaschen exportiert?",
+            "answer": "Wasserreiche Gebirgsflüsse in Limu Kossa unterstützen klassische Nassfermentation und sorgen für einheitliches Rohbohnenbild."
+          },
+          {
+            "question": "Wie eignet sich Limu Grade 2 für Single-Origin-Espresso?",
+            "answer": "Dank mittleren bis vollen Körpers und ausgewogener Trauben-Kakao-Süße extrahiert gewaschener Limu sehr harmonisch."
+          },
+          {
+            "question": "Lässt sich Limu mit Yirgacheffe im Mischcontainer kombinieren?",
+            "answer": "Ja. Beide Regionen durchlaufen Addis Abeba zeitgleich und eignen sich bestens für gemischte 20-Fuß-Container."
+          }
+        ]
+      },
+      "harrar": {
+        "_review": "REVIEW",
+        "name": "Harrar",
+        "region": "Östliches Hochland, Hararghe",
+        "oneLineFlavor": "Wilde Blaubeere, dunkler Kakao und warmer Kardamom.",
+        "altitude": "1.500 – 2.100 m",
+        "process": "Natural",
+        "lastUpdatedLabel": "1. Dezember 2026",
+        "summary": "Auf trockenen Bergterrassen im Osten Äthiopiens gewachsen, zählt Harrar zu den ältesten sonnengetrockneten Kaffeetraditionen der Welt. Longberry- und Shortberry-Bohnen entwickeln intensive Waldbeerenaromen und samtigen Mokka-Körper.",
+        "specs": {
+          "altitude": "1.500 – 2.100 m",
+          "process": "Natural (Sonnengetrocknet)",
+          "typicalGrade": "Grade 3, Grade 4, Grade 1 Spezialität",
+          "screenSize": "Sieb 14 – 18 (Longberry & Shortberry)",
+          "moisture": "10,0 % – 11,2 %",
+          "harvestSeason": "Oktober – Januar",
+          "packaging": "60-kg-Jutesäcke mit hermetischem Innensack"
+        },
+        "flavorNotes": ["Wilde Blaubeere", "Dunkler Kakao", "Kardamom", "Dattel", "Rotwein"],
+        "faqs": [
+          {
+            "question": "Worin unterscheiden sich Harrar Longberry und Shortberry?",
+            "answer": "Longberry bezeichnet längliche Großbohnen, während Shortberry aus kleineren, dichten Bohnen mit besonders konzentrierter Frucht besteht."
+          },
+          {
+            "question": "Warum hat Harrar-Rohkaffee oft eine gold-gelbliche Tönung?",
+            "answer": "Die trockene Höhensonne im Osten Äthiopiens verleiht Natural-Harrar seine charakteristische warme Bernsteinfarbe."
+          },
+          {
+            "question": "Wie stellen Sie die Sortierung bei Natural-Harrar sicher?",
+            "answer": "Alle Harrar-Lots durchlaufen Gravitationstische, optische Farbsortierer und Handverlesung in Addis Abeba."
+          }
+        ]
+      },
+      "kaffa": {
+        "_review": "REVIEW",
+        "name": "Kaffa",
+        "region": "Biosphärenreservat Kaffa, Südwest-Region",
+        "oneLineFlavor": "Waldhonig, Tamarinde und dunkle Pflaumensüße.",
+        "altitude": "1.650 – 2.100 m",
+        "process": "Natural & Gewaschen",
+        "lastUpdatedLabel": "1. Dezember 2026",
+        "summary": "Als botanischer Ursprung von Coffea arabica beherbergen Kaffas schattige Bergregenwälder wilde und halbforstliche Urvarietäten. Partnerkooperativen in Bonga und Gimbo ernten reife Kirschen selektiv für ausdrucksstarke Pflaumen- und Honignoten.",
+        "specs": {
+          "altitude": "1.650 – 2.100 m",
+          "process": "Natural & Gewaschen",
+          "typicalGrade": "Grade 1, Grade 2 (Gewaschen); Grade 1, Grade 3 (Natural)",
+          "screenSize": "Sieb 14 – 16",
+          "moisture": "10,6 % – 11,5 %",
+          "harvestSeason": "November – Januar",
+          "packaging": "60-kg-Jutesäcke mit GrainPro- oder Ecotact-Innensack"
+        },
+        "flavorNotes": ["Wildblütenhonig", "Dunkle Pflaume", "Tamarinde", "Kakaonibs", "Kräuternote"],
+        "faqs": [
+          {
+            "question": "Stammen Kaffa-Lots von wilden Waldkaffeebäumen?",
+            "answer": "Die meisten Lots wachsen in halbforstlichen Parzellen und Kleinbauern-Waldkulturen rund um das Biosphärenreservat."
+          },
+          {
+            "question": "Welche Unterlagen liegen Kaffa-Waldkaffee für EU-Käufer bei?",
+            "answer": "Wir bündeln GPS-Polygondaten der Erzeugergruppen und Anlieferungsbelege der Kooperativen für Ihre EU-Sorgfaltsprüfung."
+          },
+          {
+            "question": "Welches Röstprofil passt am besten zu Kaffa-Natural-Mikrolots?",
+            "answer": "Eine mittelhelle bis mittlere Entwicklung bewahrt die Pflaumen- und Waldhonigsüße und rundet feine Kräuternoten ab."
+          }
+        ]
+      },
+      "nekemte": {
+        "_review": "REVIEW",
+        "name": "Nekemte",
+        "region": "Zone Ost-Wollega, West-Oromia",
+        "oneLineFlavor": "Geröstete Haselnuss, Mandarinenschale und klarer Kakao.",
+        "altitude": "1.600 – 2.050 m",
+        "process": "Natural & Gewaschen",
+        "lastUpdatedLabel": "1. Dezember 2026",
+        "summary": "Aus dem Hügelland von Wollega im Westen Äthiopiens verbindet Nekemte fruchtige Hochlandfrische mit stabiler Schokoladenstruktur. Kräftige, längliche Bohnen mit Mandarinennoten eignen sich für Filterkaffee und Milchgetränke.",
+        "specs": {
+          "altitude": "1.600 – 2.050 m",
+          "process": "Natural & Gewaschen",
+          "typicalGrade": "Grade 1, Grade 3, Grade 4 (Natural); Grade 2 (Gewaschen)",
+          "screenSize": "Sieb 15 – 18",
+          "moisture": "10,5 % – 11,5 %",
+          "harvestSeason": "November – Februar",
+          "packaging": "60-kg-Jutesäcke mit optionalem hermetischem Innensack"
+        },
+        "flavorNotes": ["Mandarinenschale", "Geröstete Haselnuss", "Kakao", "Reife Aprikose", "Melasse"],
+        "faqs": [
+          {
+            "question": "Wie unterscheidet sich Natural-Nekemte von Harrar?",
+            "answer": "Beide liefern große, längliche Bohnen; Nekemte zeigt meist hellere Zitrus-Haselnuss-Balance statt Harrars schwererer Beerenwürze."
+          },
+          {
+            "question": "Gibt es großbohnige Nekemte-Siebgrößen für Trommelröster?",
+            "answer": "Ja. Wollega-Varietäten fallen häufig auf Sieb 15–18 und übertragen Wärme in klassischen Gusseisentrommeln sehr gleichmäßig."
+          },
+          {
+            "question": "Ab wann sind neue Nekemte-Angebotsmuster verfügbar?",
+            "answer": "Frischerntige Nekemte-Muster treffen in der Regel ab Mitte Januar in unserem Labor in Addis Abeba ein."
+          }
+        ]
+      }
+    }
+  },
+  "faqItems": [
+    {
+      "_review": "REVIEW",
+      "topic": "Mindestmenge",
+      "question": "Wie hoch ist die Mindestbestellmenge für Rohkaffee-Exporte?",
+      "answer": "Unsere reguläre Mindestabnahme beträgt einen 20-Fuß-Trockencontainer, entsprechend rund 19,2 metrischen Tonnen (320 Säcke à 60 kg). Mehrere Qualitäten oder Herkünfte mit überschneidendem Erntefenster können auf Wunsch konsolidiert werden."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Muster",
+      "question": "Wie funktionieren Angebots- und Vorverschiffungsmuster?",
+      "answer": "Wir versenden vakuumversiegelte 300-g-Angebotsmuster per Luftkurier aus Addis Abeba vor Vertragsunterzeichnung. Nach der Trockenmühlenaufbereitung wird aus dem verpackten Lot ein Vorverschiffungsmuster zur finalen Freigabe gezogen."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Zahlung",
+      "question": "Welche Zahlungsbedingungen bieten Sie für Exportkontrakte?",
+      "answer": "Übliche Zahlungsweisen sind unwiderrufliches Akkreditiv (L/C bei Sicht), Kasse gegen Dokumente (CAD) für Bestandskunden oder vereinbarte Anzahlung mit Restbetrag gegen Kopie der Versandpapiere."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Incoterms",
+      "question": "Welche Incoterms unterstützen Sie für äthiopische Lieferungen?",
+      "answer": "Wir liefern überwiegend FOB Dschibuti inklusive Inlandtransport, Zollabfertigung und Schiffsverladung. Auf Wunsch quotieren wir ebenfalls CIF zu wichtigen Zielhäfen weltweit."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Lieferzeit",
+      "question": "Wie lang ist die typische Vorlaufzeit von Freigabe bis Verschiffung?",
+      "answer": "Nach Musterfreigabe und Kontraktabschluss beanspruchen Aufbereitung, Farbsortierung, Exportzoll und Überlandtransit nach Dschibuti meist 2 bis 4 Wochen vor Auslaufen."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Dokumente",
+      "question": "Welche Exportdokumente begleiten jede Sendung?",
+      "answer": "Jeder Satz umfasst Handelsrechnung, Packliste, Konnossement, Ursprungszeugnis, Pflanzengesundheitszeugnis, Gewichts- und Qualitätszertifikat sowie auf Wunsch Rückverfolgungsdaten."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Verpackung",
+      "question": "Wie werden Rohkaffee-Lots für den Seetransport verpackt?",
+      "answer": "Standardmäßig erfolgt die Abfüllung in lebensmittelechte 60-kg-Jutesäcke mit optionalen hermetischen Innensäcken (GrainPro oder Ecotact). Spezialitäten-Mikrolots sind auch im 30-kg-Vakuumkarton erhältlich."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Reklamationen",
+      "question": "Wie werden Gewichtsdifferenzen oder Qualitätsbeanstandungen geregelt?",
+      "answer": "Alle Sendungen basieren auf freigegebenen Vorverschiffungsmustern und unabhängiger Hafenverwiegung. Abweichungen melden Käufer innerhalb von 14 Tagen nach Löschung mit Gutachten und Ziehmustern zur gemeinsamen Klärung."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Mischcontainer",
+      "question": "Können wir verschiedene Regionen oder Grade in einem 20-Fuß-Container mischen?",
+      "answer": "Ja. Häufig kombinieren Käufer 2 bis 4 Lot-Markierungen in einem Container, sofern Mahl- und Verladetermine zusammenpassen. Jede Partie wird separat signiert und gelistet."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Erntekalender",
+      "question": "Wann ist frischerntiger äthiopischer Kaffee zur Buchung verfügbar?",
+      "answer": "Die Haupternte läuft von Oktober bis Januar. Erste gewaschene Muster erscheinen im Januar, Naturals folgen ab Februar; Hauptverladungen erstrecken sich von Februar bis August."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Mustergewicht",
+      "question": "Welche Mustergewichte können wir für Cupping und Rösttests bestellen?",
+      "answer": "Unsere Labormuster liegen je nach Probenröster zwischen 250 g und 1 kg je Lot. Die Kurierlaufzeit ab Addis Abeba beträgt in der Regel 3 bis 5 Werktage."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Feuchtigkeit",
+      "question": "Welchen Feuchtigkeitsbereich streben Sie vor dem Einsacken an?",
+      "answer": "Exportlots werden auf 10,5 % bis 11,5 % Restfeuchte aufbereitet und vor dem Abfüllen in unserem Labor in Addis Abeba kalibriert geprüft."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "EU-Entwaldungsdaten",
+      "question": "Welche Geodaten stellen Sie EU-Importeuren zur Verfügung?",
+      "answer": "Sofern Stationskartierungen vorliegen, stellen wir auf Anfrage Lot-Liefernachweise inklusive Koordinaten- oder Polygon-Dateien für Ihre interne Sorgfaltsakte bereit."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Röstkaffee",
+      "question": "Exportieren Sie neben Rohkaffee auch gerösteten Kaffee?",
+      "answer": "Ja. Für Großhandel und Eigenmarken koordinieren wir Lohnröstung, Aromaventilbeutel sowie Luft- oder Sammel-Seefracht nach vereinbarten Mindestmengen."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "Terminkontrakte",
+      "question": "Können Röstereien Mengen bereits vor der Trockenmühle reservieren?",
+      "answer": "Ja. Frühe Kontingente von Waschstationen können vorab reserviert werden, vorbehaltlich der späteren Freigabe des Vorverschiffungsmusters."
+    }
+  ],
+  "pages": {
+    "home": {
+      "metaTitle": "Äthiopischer Rohkaffee-Exporteur | Buna Ridge",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Äthiopischer Rohkaffee-Exporteur vom Hochland bis zum Hafen Dschibuti. Angebotsmuster sowie FOB- oder CIF-Containerpreise anfordern.",
+      "metaDescription__review": "REVIEW"
+    },
+    "about": {
+      "eyebrow": "Unternehmensprofil",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "Über unser Exporthaus",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Buna Ridge Coffee Export in Addis Abeba: Rückverfolgbare Hochlandbeschaffung, Trockenmühle, Labor-Cupping und Hafenabwicklung.",
+      "metaDescription__review": "REVIEW",
+      "title": "Äthiopische Hochlandbeschaffung, präzise Trockenaufbereitung und klare Exportabwicklung.",
+      "title__review": "REVIEW",
+      "intro": "Buna Ridge Coffee Export verbindet Waschstationen im Süden und Westen Äthiopiens mit internationalen Röstereien und Rohkaffee-Importeuren. Von Addis Abeba aus steuert unser Team Qualitätsprüfung, hermetische Verpackung und Containerverladung nach Dschibuti.",
+      "intro__review": "REVIEW",
+      "storyEyebrow": "Unsere Geschichte",
+      "storyEyebrow__review": "REVIEW",
+      "storyHeading": "Durchgängige Rückverfolgbarkeit bis zum Hafen Dschibuti",
+      "storyHeading__review": "REVIEW",
+      "storyParagraphs": [
+        "In jeder Erntesaison von Oktober bis Januar arbeiten wir direkt mit Partner-Waschstationen und Kleinbauerngenossenschaften in Sidamo, Guji, Yirgacheffe, Limu, Kaffa, Jimma, Harrar und Nekemte zusammen.",
+        "In unserer Trockenmühle mit angeschlossenem Cupping-Labor in Addis Abeba wird jedes Lot per Schwerkraft gereinigt, optisch farbsortiert und auf Feuchtigkeit sowie Tassenqualität geprüft. Käufer bewerten zuerst vakuumierte Angebotsmuster und erhalten vor Verschiffung ein passendes Ausfallmuster.",
+        "Ob ein gemischter 20-Fuß-Container für eine unabhängige Rösterei oder mehrteilige Terminprogramme für Importeure – unser Exportbüro steht für ehrliche Siebgrößen, saubere Versandpapiere und verlässliche Kommunikation."
+      ],
+      "storyParagraphs__review": "REVIEW",
+      "asideEyebrow": "Export-Überblick (Beispiel)",
+      "asideEyebrow__review": "REVIEW",
+      "asideHeading": "Betriebliche Eckpfeiler",
+      "asideHeading__review": "REVIEW",
+      "pillars": [
+        {
+          "_review": "REVIEW",
+          "label": "Hauptexportkorridor",
+          "value": "Trockenmühle Addis Abeba zum Hafen Dschibuti (Schiene und Lkw)"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "Kaffeesortiment",
+          "value": "Gewaschene & Natural Arabica Grade 1–5 sowie Röstkaffee-Großhandel"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "Musterpolitik",
+          "value": "Angebotsmuster (250 g – 1 kg) vor Kontrakt; Ausfallmuster vor Beladung"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "Standard-MOQ",
+          "value": "1 x 20-Fuß-Container (ca. 19,2 t / 320 Säcke à 60 kg), Mischpartien möglich"
+        }
+      ],
+      "teamEyebrow": "Exportteam (Platzhalter)",
+      "teamEyebrow__review": "REVIEW",
+      "teamHeading": "Zentrale Ansprechpartner",
+      "teamHeading__review": "REVIEW",
+      "teamIntro": "Beispielhafte Aufgabenverteilung unseres Demo-Exporthauses für Beschaffung, Qualitätskontrolle und Logistik.",
+      "teamIntro__review": "REVIEW",
+      "teamMembers": [
+        {
+          "_review": "REVIEW",
+          "initials": "DA",
+          "name": "Dawit Abebe (Muster)",
+          "role": "Geschäftsführung Export",
+          "focus": "Leitet Lieferantenverträge, Mühlenplanung in Addis Abeba und Käuferzuteilungen."
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "MS",
+          "name": "Mekdes Solomon (Muster)",
+          "role": "Leitung Qualität & Cupping-Labor",
+          "focus": "Verantwortet Rohkaffee-Defektprüfung, Feuchtemessung und Vorverschiffungs-Cuppings."
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "TB",
+          "name": "Tadesse Bekele (Muster)",
+          "role": "Leitung Herkunftsbeschaffung",
+          "focus": "Koordiniert Kirschen-Trennung und Trockenbetten an den Partnerstationen."
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "HG",
+          "name": "Hanna Girma (Muster)",
+          "role": "Logistik & Exportdokumentation",
+          "focus": "Steuert Hafenbuchung in Dschibuti, Zollabwicklung, Pflanzengesundheitszeugnisse und EUDR-Akten."
+        }
+      ],
+      "bottomHeading": "Herkunft, Güteklassen und Dokumente entdecken",
+      "bottomHeading__review": "REVIEW",
+      "bottomBody": "Prüfen Sie regionale Geschmacksprofile, sichten Sie Musterdokumente oder fordern Sie direkt ein Exportangebot an.",
+      "bottomBody__review": "REVIEW",
+      "originsLink": "Äthiopische Herkünfte",
+      "originsLink__review": "REVIEW",
+      "trustLink": "Qualität & Dokumente",
+      "trustLink__review": "REVIEW"
+    },
+    "greenCoffee": {
+      "eyebrow": "Exportportfolio",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "Äthiopische Rohkaffee-Klassen",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Gewaschene Güteklassen 1–2 und Natural Grade 1–5 aus Äthiopien, GrainPro-Verpackung sowie Röstkaffee-Großhandel.",
+      "metaDescription__review": "REVIEW",
+      "title": "Äthiopische Rohkaffee-Güteklassen und Großhandelsröstungen.",
+      "title__review": "REVIEW",
+      "intro": "Wir exportieren gewaschene Grade-1–2-Lots sowie sonnengetrocknete Natural-Lots der Klassen 1–5 aus Äthiopiens wichtigsten Anbauzonen. Ergänzend zu Rohkaffee-Containern liefern wir geröstete Bohnen- und Mahlkaffeeprogramme für Großhandel und Eigenmarken.",
+      "intro__review": "REVIEW",
+      "matrixEyebrow": "Güteklassen-Übersicht (Muster)",
+      "matrixEyebrow__review": "REVIEW",
+      "matrixHeading": "Gewaschene & Natural Arabica-Exportklassen",
+      "matrixHeading__review": "REVIEW",
+      "matrixIntro": "Jedes Lot durchläuft Vorreiniger, Entsteiner, Dichtetische und optische Farbsortierung vor der finalen Feuchtemessung und Musterziehung.",
+      "matrixIntro__review": "REVIEW",
+      "matrixCols": {
+        "grade": "Klasse & Typ",
+        "grade__review": "REVIEW",
+        "process": "Aufbereitung",
+        "process__review": "REVIEW",
+        "defects": "Defekt-Richtwert",
+        "defects__review": "REVIEW",
+        "screen": "Sieb",
+        "screen__review": "REVIEW",
+        "moisture": "Feuchte",
+        "moisture__review": "REVIEW",
+        "application": "Typische Verwendung",
+        "application__review": "REVIEW"
+      },
+      "gradeRows": [
+        {
+          "_review": "REVIEW",
+          "grade": "Grade 1 (Gewaschen)",
+          "process": "Nass fermentiert, gewaschen, Hochbeettrocknung",
+          "defects": "0 – 3 Defekte pro 300 g (Beispielrichtwert)",
+          "screen": "14 – 16",
+          "moisture": "10,5 % – 11,4 %",
+          "application": "Single-Origin-Filter & blumiger Espresso"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "Grade 1 (Natural)",
+          "process": "Ganze Kirsche 18 – 24 Tage auf Hochbeeten getrocknet",
+          "defects": "0 – 3 Defekte pro 300 g (Beispielrichtwert)",
+          "screen": "14 – 16",
+          "moisture": "10,4 % – 11,3 %",
+          "application": "Fruchtiger Spezialitäten-Filterkaffee"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "Grade 2 (Gewaschen)",
+          "process": "Nass fermentiert & im Waschkanal gewaschen",
+          "defects": "4 – 12 Defekte pro 300 g (Beispielrichtwert)",
+          "screen": "14 – 17",
+          "moisture": "10,5 % – 11,5 %",
+          "application": "Alltags-Single-Origin & klare Espressoblends"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "Grade 3 & 4 (Natural)",
+          "process": "Sonnengetrocknete Kirsche, farbsortiert & gereinigt",
+          "defects": "13 – 45 Defekte pro 300 g (Beispielrichtwert)",
+          "screen": "14 – 18",
+          "moisture": "10,5 % – 11,8 %",
+          "application": "Kommerzielle Röstungen, Mokka & Espressobasis"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "Grade 5 (Natural)",
+          "process": "Sonnengetrocknete Regionalpartien",
+          "defects": "46+ Defekte gereinigt gemäß Kontrakttoleranz",
+          "screen": "14+",
+          "moisture": "Unter 12,0 %",
+          "application": "Volumenröstungen & dunkle Espressoblends"
+        }
+      ],
+      "packagingEyebrow": "Verpackungsoptionen",
+      "packagingEyebrow__review": "REVIEW",
+      "packagingHeading": "Exportsäcke & Innensäcke für Rohkaffee",
+      "packagingHeading__review": "REVIEW",
+      "packagingItems": [
+        {
+          "_review": "REVIEW",
+          "title": "60-kg-Jutesäcke (lebensmittelecht):",
+          "text": "Standardverpackung (320 Säcke / ca. 19,2 t je 20-Fuß-Container)."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "GrainPro- oder Ecotact-Innensäcke:",
+          "text": "Empfohlen für alle Grade-1- und Grade-2-Lots zum Schutz von Restfeuchte und Frische auf See."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "30-kg-Vakuumkartons:",
+          "text": "Auf Anfrage für hochwertige Mikrolots und geteilte Containerpartien."
+        }
+      ],
+      "packagingLink": "Containergrößen & Incoterms ansehen",
+      "packagingLink__review": "REVIEW",
+      "roastedEyebrow": "Röst- & Mahlkaffee-Großhandel",
+      "roastedEyebrow__review": "REVIEW",
+      "roastedHeading": "Ursprungsröstung für Eigenmarken & Gastronomie",
+      "roastedHeading__review": "REVIEW",
+      "roastedIntro": "Zusätzlich zu Rohkaffee-Containern liefert unsere Rösterei in Addis Abeba frisch geröstete ganze Bohnen und gemahlenen Kaffee für Hotellerie, Einzelhandel und Eigenmarken.",
+      "roastedIntro__review": "REVIEW",
+      "roastedBullets": [
+        "Helle, mittlere oder dunkle Röstkurven abgestimmt auf Käufervorgaben.",
+        "Aromaschutzbeutel mit Einwegventil in 250-g-, 500-g- und 1-kg-Formaten.",
+        "Luftfracht für maximale Frische oder Sammel-Seefracht."
+      ],
+      "roastedBullets__review": "REVIEW",
+      "roastedCta": "Großhandelspreise anfragen",
+      "roastedCta__review": "REVIEW",
+      "activeLotsEyebrow": "Aktuelle Angebotsliste (Muster)",
+      "activeLotsEyebrow__review": "REVIEW",
+      "activeLotsHeading": "Muster-Lots zur Verkostung bereit",
+      "activeLotsHeading__review": "REVIEW",
+      "browseAllOrigins": "Alle 8 äthiopischen Regionen ansehen",
+      "browseAllOrigins__review": "REVIEW",
+      "cropPrefix": "Ernte",
+      "cropPrefix__review": "REVIEW",
+      "cupPrefix": "Score",
+      "cupPrefix__review": "REVIEW"
+    },
+    "origins": {
+      "eyebrow": "Anbaugebiete",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "Äthiopische Kaffee-Herkunftsregionen",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Vergleich aller acht äthiopischen Kaffeeregionen von Yirgacheffe und Guji bis Harrar und Kaffa nach Höhe, Aufbereitung und Profil.",
+      "metaDescription__review": "REVIEW",
+      "title": "Äthiopische Kaffeeregionen, die wir beschaffen und exportieren.",
+      "title__review": "REVIEW",
+      "intro": "Wir liefern rückverfolgbaren gewaschenen und natural Arabica aus acht zentralen Anbaugebieten Äthiopiens. Vergleichen Sie nachfolgend Höhenlagen, Erntezeiten und Tassenprofile oder öffnen Sie einzelne Herkunftsblätter.",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "1. Dezember 2026",
+      "lastUpdatedLabel__review": "REVIEW",
+      "directoryEyebrow": "Regionalverzeichnis",
+      "directoryEyebrow__review": "REVIEW",
+      "directoryHeading": "Alle acht Anbauzonen entdecken",
+      "directoryHeading__review": "REVIEW",
+      "tableEyebrow": "Vergleichstabelle (Beispielspezifikationen)",
+      "tableEyebrow__review": "REVIEW",
+      "tableHeading": "Höhenlage, Siebgröße & Erntekalender",
+      "tableHeading__review": "REVIEW",
+      "tableCols": {
+        "origin": "Herkunft",
+        "origin__review": "REVIEW",
+        "altitude": "Anbauhöhe",
+        "altitude__review": "REVIEW",
+        "process": "Aufbereitung",
+        "process__review": "REVIEW",
+        "screen": "Siebgröße",
+        "screen__review": "REVIEW",
+        "harvest": "Erntefenster",
+        "harvest__review": "REVIEW",
+        "profile": "Profil",
+        "profile__review": "REVIEW"
+      },
+      "viewSpecSheet": "Datenblatt öffnen",
+      "viewSpecSheet__review": "REVIEW",
+      "compareGradesCta": "Güteklassen 1–5 vergleichen",
+      "compareGradesCta__review": "REVIEW",
+      "readJournalCta": "Herkunftsjournal lesen",
+      "readJournalCta__review": "REVIEW"
+    },
+    "originDetail": {
+      "eyebrow": "Herkunftsprofil",
+      "eyebrow__review": "REVIEW",
+      "metaTitleFallback": "Regionales Herkunftsprofil",
+      "metaTitleFallback__review": "REVIEW",
+      "metaDescriptionFallback": "Detaillierter Erntekalender, Varietäten und Exportbereitschaft für äthiopischen Rohkaffee.",
+      "metaDescriptionFallback__review": "REVIEW",
+      "titleSuffix": "Rohkaffee",
+      "titleSuffix__review": "REVIEW",
+      "requestSampleBtn": "Muster anfordern",
+      "requestSampleBtn__review": "REVIEW",
+      "specSheetHeading": "Spezifikationsblatt",
+      "specSheetHeading__review": "REVIEW",
+      "flavorNotesHeading": "Aromaprofil",
+      "flavorNotesHeading__review": "REVIEW",
+      "flavorNotesIntroPrefix": "Typische Geschmacksnoten gut sortierter",
+      "flavorNotesIntroPrefix__review": "REVIEW",
+      "flavorNotesIntroSuffix": "Export-Lots:",
+      "flavorNotesIntroSuffix__review": "REVIEW",
+      "faqHeadingSuffix": "Einkaufs-FAQ",
+      "faqHeadingSuffix__review": "REVIEW",
+      "relatedOriginsHeading": "Verwandte Herkunftsregionen",
+      "relatedOriginsHeading__review": "REVIEW",
+      "relatedNotesHeading": "Passende Fachartikel",
+      "relatedNotesHeading__review": "REVIEW"
+    },
+    "requestQuote": {
+      "eyebrow": "Handelsanfrage",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "Exportangebot anfordern",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "FOB Dschibuti oder CIF Exportangebote für gewaschene und natural äthiopische Rohkaffee-Lots sowie Mischcontainer anfordern.",
+      "metaDescription__review": "REVIEW",
+      "title": "FOB- oder CIF-Exportangebot für Rohkaffee anfordern.",
+      "title__review": "REVIEW",
+      "intro": "Geben Sie gewünschte Herkunft, Aufbereitung, geschätzte Containerzahl und Zielhafen an. Unser Büro in Addis Abeba sendet Ihnen aktuelle Angebotslisten und Liefertermine.",
+      "intro__review": "REVIEW",
+      "secondaryCta": "Erst ein Muster? Rohkaffee-Muster bestellen",
+      "secondaryCta__review": "REVIEW",
+      "checklistEyebrow": "Checkliste für das Exportbüro",
+      "checklistEyebrow__review": "REVIEW",
+      "checklistHeading": "So erstellen wir Ihr Angebot schneller",
+      "checklistHeading__review": "REVIEW",
+      "checklistItems": [
+        {
+          "_review": "REVIEW",
+          "title": "Gewünschte Incoterms:",
+          "text": "Geben Sie FOB Dschibuti oder CIF bis zu Ihrem Entladehafen an."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "Verpackungsangabe:",
+          "text": "Standard 60-kg-Jutesäcke, GrainPro/Ecotact-Innensäcke oder 30-kg-Vakuumkartons."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "Mischcontainer-Partien:",
+          "text": "Vermerken Sie, wenn 2 bis 4 Qualitäten in einem 20-Fuß-Container kombiniert werden sollen."
+        }
+      ],
+      "directContactsHeading": "Direktkontakte Export",
+      "directContactsHeading__review": "REVIEW",
+      "incotermsGuide": "Incoterms-Leitfaden",
+      "incotermsGuide__review": "REVIEW",
+      "lotInquiryTemplate": "Lot-Anfrage zu {lotId} ({origin} {process}, {grade}, Ernte {cropYear}). Bitte senden Sie ein FOB-Dschibuti-Angebot.",
+      "lotInquiryTemplate__review": "REVIEW",
+      "lotRefInquiryTemplate": "Anfrage zu Lot-Referenz {lotRef}.",
+      "lotRefInquiryTemplate__review": "REVIEW",
+      "originMarketInquiryTemplate": "Anfrage für {originName}-Rohkaffee mit Zielmarkt {market}.",
+      "originMarketInquiryTemplate__review": "REVIEW"
+    },
+    "sampleRequest": {
+      "eyebrow": "Vorab-Bewertung",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "Rohkaffee-Muster bestellen",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Bestellen Sie vakuumierte 250-g- bis 1-kg-Angebotsmuster per DHL oder FedEx aus unserem Cupping-Labor in Addis Abeba.",
+      "metaDescription__review": "REVIEW",
+      "title": "Rohkaffee-Angebotsmuster vor Vertragsabschluss bestellen.",
+      "title__review": "REVIEW",
+      "intro": "Unser Qualitätslabor versendet vakuumierte 250-g- bis 1-kg-Muster per Expresskurier zur Prüfung von Feuchtigkeit, Siebung und Tassenprofil. Vorverschiffungsmuster folgen nach Aufbereitung des gebuchten Lots.",
+      "intro__review": "REVIEW",
+      "cta": "Bereit für Containerpreise? Angebot anfordern",
+      "cta__review": "REVIEW",
+      "howItWorksEyebrow": "Ablauf des Musterversands",
+      "howItWorksEyebrow__review": "REVIEW",
+      "howItWorksHeading": "Konditionen für Angebots- & Ausfallmuster",
+      "howItWorksHeading__review": "REVIEW",
+      "terms": [
+        {
+          "_review": "REVIEW",
+          "title": "Standard-Beutelgrößen (250 g – 1 kg)",
+          "text": "Wählen Sie 250 g oder 300 g für Laborröster bzw. 500 g bis 1 kg für erweiterte Cuppings und Trommeltests."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "Express-Kurierversand",
+          "text": "Versand ab Addis Abeba per DHL Express oder FedEx Priority (3–5 Werktage Richtlaufzeit); eigenes Kurierkonto ebenfalls nutzbar."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "Lot-Reservierungsfenster",
+          "text": "Während das Muster unterwegs ist, informieren wir Sie laufend über verfügbare Restmengen des Lots."
+        }
+      ],
+      "compareGradesLink": "Güteklassen & Defektspezifikationen vergleichen",
+      "compareGradesLink__review": "REVIEW",
+      "exploreOriginsLink": "Äthiopische Herkünfte & Erntezeiten ansehen",
+      "exploreOriginsLink__review": "REVIEW"
+    },
+    "trust": {
+      "eyebrow": "Prüfung & Qualität",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "Qualitätskontrolle & Papiere",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Mustervorlagen äthiopischer Exportdokumente, Feuchtemessungen, Vorverschiffungs-Cupping und vierstufige Qualitätsprüfung einsehen.",
+      "metaDescription__review": "REVIEW",
+      "title": "Qualitätskontrolle, Rückverfolgbarkeit und Musterpapiere.",
+      "title__review": "REVIEW",
+      "intro": "Jede Exportladung stützt sich neben sauberer Tassenqualität auf überprüfbare Papiere. Unten sehen Sie allgemeine Musterlayouts unserer Dokumente sowie die vier Prüfschritte vor Abfahrt.",
+      "intro__review": "REVIEW",
+      "primaryCta": "EU-Entwaldungsbereitschaft prüfen",
+      "primaryCta__review": "REVIEW",
+      "templatesEyebrow": "Mustervorlagen",
+      "templatesEyebrow__review": "REVIEW",
+      "templatesHeading": "Vorschau typischer Exportdokumente",
+      "templatesHeading__review": "REVIEW",
+      "templatesIntro": "Symbolische Dokumentkarten zu Demonstrationszwecken. Kontraktierte Lieferungen erhalten auftragsbezogene Zertifikate.",
+      "templatesIntro__review": "REVIEW",
+      "verificationEyebrow": "Qualitätsprüfung",
+      "verificationEyebrow__review": "REVIEW",
+      "verificationHeading": "Wie jede Lieferung geprüft wird",
+      "verificationHeading__review": "REVIEW",
+      "verificationSteps": [
+        {
+          "_review": "REVIEW",
+          "number": "01",
+          "title": "Lot-Erfassung am Ursprung",
+          "description": "Pergament- und Kirschenpartien werden vor Transport nach Addis Abeba nach Waschstation, Erntewoche und Trockenbett erfasst."
+        },
+        {
+          "_review": "REVIEW",
+          "number": "02",
+          "title": "Physische Mühlenprüfung",
+          "description": "Feuchtemessungen (10,5 % – 11,5 %), Siebung und optische Sortierung werden gemäß Kontraktgrad dokumentiert."
+        },
+        {
+          "_review": "REVIEW",
+          "number": "03",
+          "title": "Zweistufige Musterfreigabe",
+          "description": "Käufer bewerten erst ein Angebotsmuster und anschließend ein versiegeltes Ausfallmuster aus abgesackter Ware."
+        },
+        {
+          "_review": "REVIEW",
+          "number": "04",
+          "title": "Dokumentenprüfung vor Auslaufen",
+          "description": "Handelsrechnung, Packliste, Ursprungszeugnis, Pflanzengesundheitszeugnis und Hafengewicht werden vor Freigabe kontrolliert."
+        }
+      ],
+      "shippingLink": "Versand- & Dokumenten-Checkliste",
+      "shippingLink__review": "REVIEW",
+      "eudrLink": "EU-Entwaldungsregeln (EUDR)",
+      "eudrLink__review": "REVIEW"
+    },
+    "eudr": {
+      "eyebrow": "Regulatorische Vorbereitung",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "EU-Entwaldungsregeln (EUDR)",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Überblick zu EU-Entwaldungsregeln für Kaffeeimporte und welche Rückverfolgungs- sowie Geodaten Buna Ridge bereitstellt.",
+      "metaDescription__review": "REVIEW",
+      "breadcrumbLabel": "EUDR-Bereitschaft",
+      "breadcrumbLabel__review": "REVIEW",
+      "title": "EU-Entwaldungsregeln: Anforderungen und welche Daten wir liefern können.",
+      "title__review": "REVIEW",
+      "intro": "Die EU-Entwaldungsverordnung verlangt von Importeuren strukturierte Sorgfaltsakten zur Rückverfolgung bis zu den Erzeugerparzellen. Buna Ridge Coffee Export bereitet auf Anfrage geordnete Herkunfts- und Geokoordinaten für Importeure vor.",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "1. Dezember 2026",
+      "lastUpdatedLabel__review": "REVIEW",
+      "primaryCta": "Lot-Rückverfolgbarkeit anfragen",
+      "primaryCta__review": "REVIEW",
+      "secondaryCta": "Musterdokumente ansehen",
+      "secondaryCta__review": "REVIEW",
+      "overviewEyebrow": "Sachlicher Überblick",
+      "overviewEyebrow__review": "REVIEW",
+      "overviewHeading": "Anforderungen an Importdokumente verstehen",
+      "overviewHeading__review": "REVIEW",
+      "overviewParagraphs": [
+        "Bei Einfuhren in die Europäische Union müssen Importeure typischerweise Produktionsland, Geokoordinaten bzw. Polygone (bei Flächen über vier Hektar) sowie Erntezeiträume vorlegen.",
+        "In Äthiopien stammt der Kaffee überwiegend von Millionen Kleinbauern, die an regionale Waschstationen liefern. Der Erfassungsgrad unterscheidet sich nach Bezirk, Kooperative und Erntejahr.",
+        "Um pauschale Aussagen zu vermeiden, vermerken wir auf jedem Angebot transparent, welche Lots kartierte Geodateien enthalten und welche ausschließlich Stationsnachweise führen. Die rechtliche Sorgfaltspflicht bleibt beim Importeur."
+      ],
+      "overviewParagraphs__review": "REVIEW",
+      "asideEyebrow": "Hinweis zum Musterumfang",
+      "asideEyebrow__review": "REVIEW",
+      "asideHeading": "Wichtiger Kontext",
+      "asideHeading__review": "REVIEW",
+      "asideBullets": [
+        "Alle Angaben auf dieser Seite beschreiben illustrative Demo-Arbeitsabläufe.",
+        "Buna Ridge Coffee Export erteilt keine Rechtsberatung oder amtlichen Zertifizierungen.",
+        "Verfügbare Koordinatendateien werden gemeinsam mit konkreten Lot-Angeboten vor Vertragsabschluss geteilt."
+      ],
+      "asideBullets__review": "REVIEW",
+      "tableHeading": "Spezifikation der Rückverfolgungsdaten",
+      "tableHeading__review": "REVIEW",
+      "tableCols": {
+        "element": "Datenelement",
+        "element__review": "REVIEW",
+        "format": "Datenformat",
+        "format__review": "REVIEW",
+        "availability": "Verfügbarkeit",
+        "availability__review": "REVIEW"
+      },
+      "dataRows": [
+        {
+          "_review": "REVIEW",
+          "field": "Herkunfts- & Stationsübersicht",
+          "format": "Strukturiertes Angebotsblatt + Rechnungsmarke",
+          "availability": "Standard bei exportierten Lots"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "Geokoordinaten-Datensätze",
+          "format": "WGS84-Punktkoordinaten oder Parzellenpolygone",
+          "availability": "Auf Anfrage, sofern Stationskartierung vorliegt"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "Getrennte Lot-Führung",
+          "format": "Anlieferungsprotokolle & Mühlenchargennummern",
+          "availability": "Standard für separierte Spezialitätenlots"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "Käufer-Sorgfaltspaket",
+          "format": "Gebündelte Versand-Rückverfolgungsdatei",
+          "availability": "Auf Anfrage je Exportkontrakt erstellt"
+        }
+      ],
+      "browseOriginsLink": "Äthiopische Herkünfte ansehen",
+      "browseOriginsLink__review": "REVIEW",
+      "readJournalLink": "Herkunftsjournal lesen",
+      "readJournalLink__review": "REVIEW"
+    },
+    "shippingIncoterms": {
+      "eyebrow": "Exportlogistik",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "Versand & Incoterms Leitfaden",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Leitfaden zu FOB Dschibuti und CIF, 20-Fuß-Containerkapazitäten, 60-kg-Jutesäcken, GrainPro und Exportpapieren.",
+      "metaDescription__review": "REVIEW",
+      "title": "FOB Dschibuti, CIF-Konditionen, Containerladungen und Exportpapiere.",
+      "title__review": "REVIEW",
+      "intro": "Da Äthiopien ein Binnenland ist, erfolgen nahezu alle Containerexporte über den Hafen von Dschibuti. Wir kontrahieren überwiegend FOB Dschibuti oder CIF Zielhafen inklusive Inlandstransport und vollständiger Dokumentation.",
+      "intro__review": "REVIEW",
+      "fobEyebrow": "Standard-Incoterm",
+      "fobEyebrow__review": "REVIEW",
+      "fobHeading": "FOB Dschibuti",
+      "fobHeading__review": "REVIEW",
+      "fobBody": "Buna Ridge trägt Kosten für Trockenmühle, Verpackung, Zollabfertigung in Addis Abeba, Inlandtransport bis Dschibuti und Schiffsverladung. Seefracht und Transportversicherung übernimmt der Käufer.",
+      "fobBody__review": "REVIEW",
+      "cifEyebrow": "Alternativer Incoterm",
+      "cifEyebrow__review": "REVIEW",
+      "cifHeading": "CIF Zielhafen",
+      "cifHeading__review": "REVIEW",
+      "cifBody": "Auf Wunsch bucht unsere Logistikabteilung Seefracht und Seeversicherung bis zu europäischen, nahöstlichen, asiatischen oder nordamerikanischen Zielhäfen mit einem kombinierten Angebot.",
+      "cifBody__review": "REVIEW",
+      "containersHeading": "Containergrößen & Sackarten",
+      "containersHeading__review": "REVIEW",
+      "containerCols": {
+        "format": "Format",
+        "format__review": "REVIEW",
+        "notes": "Kapazität / Hinweise",
+        "notes__review": "REVIEW"
+      },
+      "containerRows": [
+        {
+          "_review": "REVIEW",
+          "format": "20-Fuß-Trockencontainer (FCL)",
+          "notes": "Standardcontainer: 320 Säcke à 60 kg (ca. 19,2 t)"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "40-Fuß-Trockencontainer",
+          "notes": "Abhängig von Straßengewichtsgrenzen; üblich sind zwei 20-Fuß-Einheiten"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "60 kg Jute + Innensack",
+          "notes": "Lebensmittelechter Jutesack mit optionalem GrainPro- oder Ecotact-Barriereschutz"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "30-kg-Vakuumkartons",
+          "notes": "Zwei 15-kg-Vakuumblöcke im stabilen Umkarton für Mikrolots"
+        }
+      ],
+      "docsHeading": "Standard-Exportdokumentensatz",
+      "docsHeading__review": "REVIEW",
+      "docsIntro": "Scans gehen bei Abfahrt per E-Mail zu, gefolgt vom Kurierversand der Originale oder Bankvorlage gemäß L/C bzw. CAD:",
+      "docsIntro__review": "REVIEW",
+      "exportDocs": [
+        "Handelsrechnung & Proforma-Kontrakt",
+        "Detaillierte Packliste (nach Lot-Markierung und Sackzahl)",
+        "Reines Bordkonnossement (Bill of Lading oder Sea Waybill)",
+        "Ursprungszeugnis",
+        "Pflanzengesundheitszeugnis vor Auslaufen des Schiffs",
+        "Gewichts- und Qualitätszertifikat aus Dschibuti / Vorab-Inspektion",
+        "Lot-Rückverfolgungsübersicht und optionale Geodaten auf Anfrage"
+      ],
+      "exportDocs__review": "REVIEW",
+      "timelineHeading": "Richtzeitplan je Sendung",
+      "timelineHeading__review": "REVIEW",
+      "timelineIntro": "Tatsächliche Laufzeiten hängen von Erntemengen, Mühlenbelegung und Fahrplänen im Roten Meer ab.",
+      "timelineIntro__review": "REVIEW",
+      "timelineCols": {
+        "milestone": "Meilenstein",
+        "milestone__review": "REVIEW",
+        "window": "Richtzeitraum",
+        "window__review": "REVIEW",
+        "notes": "Betriebliche Hinweise",
+        "notes__review": "REVIEW"
+      },
+      "timelineRows": [
+        {
+          "_review": "REVIEW",
+          "stage": "Muster-Cupping & Käuferfreigabe",
+          "duration": "Tage 1 – 10 (Richtwert)",
+          "notes": "Abhängig von Kurierlaufzeit und Cupping-Termin der Rösterei."
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "Kontrakt & Zahlungsabwicklung",
+          "duration": "Tage 11 – 15 (Richtwert)",
+          "notes": "Akkreditiveröffnung oder bestätigte Anzahlung."
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "Trockenmühle, Sortierung & Verpackung",
+          "duration": "7 – 12 Tage (Richtwert)",
+          "notes": "Vorverschiffungsmuster nach Stempelung und Versiegelung."
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "Zoll & Inlandtransport nach Dschibuti",
+          "duration": "5 – 8 Tage (Richtwert)",
+          "notes": "Exportinspektion in Addis Abeba sowie Bahn-/Lkw-Fahrt."
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "Verladung & Dokumentenversand",
+          "duration": "3 – 5 Tage nach Anlieferung (Richtwert)",
+          "notes": "Seefrachtdauer variiert nach Zielhafen und Reederei."
+        }
+      ],
+      "primaryCta": "Fracht- & Kaffeeangebot anfordern",
+      "primaryCta__review": "REVIEW",
+      "docsLink": "Musterdokumente ansehen",
+      "docsLink__review": "REVIEW",
+      "faqLink": "Käufer-FAQ lesen",
+      "faqLink__review": "REVIEW"
+    },
+    "faq": {
+      "eyebrow": "Einkaufsreferenz",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "FAQ für Importeure & Röster",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "15 Antworten auf Einkaufsfragen zu MOQ, Mischcontainern, Angebotsmustern, FOB Dschibuti, Exportpapieren und Feuchtigkeitszielen.",
+      "metaDescription__review": "REVIEW",
+      "title": "Häufig gestellte Fragen von Importeuren und Röstereien.",
+      "title__review": "REVIEW",
+      "intro": "Hier finden Sie 15 praxisnahe Antworten zu Mindestbestellmengen, gemischten Containern und dem Versand von Rohkaffeemustern. Außerdem erläutern wir Incoterms, Exportpapiere, Feuchtewerte und Reklamationen.",
+      "intro__review": "REVIEW",
+      "contactBtn": "Büro Addis Abeba kontaktieren",
+      "contactBtn__review": "REVIEW",
+      "shippingLink": "Versand & Incoterms",
+      "shippingLink__review": "REVIEW",
+      "eudrLink": "EU-Entwaldungsbereitschaft",
+      "eudrLink__review": "REVIEW"
+    },
+    "blog": {
+      "eyebrow": "Herkunftsjournal",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "Praxisberichte & Kaffeejournal",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Fachberichte zur äthiopischen Kaffeeklassifizierung, gewaschener vs. natural Aufbereitung und direktem Containereinkauf.",
+      "metaDescription__review": "REVIEW",
+      "title": "Praxisberichte, Graduierung und Einkaufsleitfäden.",
+      "title__review": "REVIEW",
+      "intro": "Technische Berichte aus unserem Labor und Exportbüro in Addis Abeba über Defektsortierung, Aufbereitungsverfahren und Erntefenster.",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "1. Dezember 2026",
+      "lastUpdatedLabel__review": "REVIEW",
+      "latestHeading": "Aktuelle Einkaufsberichte",
+      "latestHeading__review": "REVIEW",
+      "featuredOriginsHeading": "Ausgewählte äthiopische Regionen",
+      "featuredOriginsHeading__review": "REVIEW"
+    },
+    "blogDetail": {
+      "eyebrow": "Fachbeitrag",
+      "eyebrow__review": "REVIEW",
+      "metaTitleFallback": "Exportbericht",
+      "metaTitleFallback__review": "REVIEW",
+      "metaDescriptionFallback": "Praxishinweise und Beschaffungswissen aus unserem Exportbüro in Addis Abeba.",
+      "metaDescriptionFallback__review": "REVIEW",
+      "relatedNotesHeading": "Weitere Praxisberichte",
+      "relatedNotesHeading__review": "REVIEW",
+      "relatedOriginsHeading": "Verwandte Herkunftsregionen",
+      "relatedOriginsHeading__review": "REVIEW",
+      "readBriefing": "Bericht lesen",
+      "readBriefing__review": "REVIEW"
+    },
+    "contact": {
+      "eyebrow": "Büro Addis Abeba",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "Exportbüro kontaktieren",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Kontaktieren Sie Buna Ridge Coffee Export in Addis Abeba per Telefon, E-Mail oder WhatsApp für Erntekontingente, Muster und Preise.",
+      "metaDescription__review": "REVIEW",
+      "title": "Sprechen Sie direkt mit unserem Exportbüro in Addis Abeba.",
+      "title__review": "REVIEW",
+      "intro": "Kontaktieren Sie unser Handelsteam für neue Erntekontingente, Kuriermuster oder Verladefenster über Dschibuti. Unser Büro antwortet zeitnah per E-Mail, Telefon und WhatsApp.",
+      "intro__review": "REVIEW",
+      "secondaryCta": "Versand & Incoterms",
+      "secondaryCta__review": "REVIEW",
+      "hqEyebrow": "Hauptsitz Addis Abeba (Demo)",
+      "hqEyebrow__review": "REVIEW",
+      "hqHeading": "Direkte Kontaktwege",
+      "hqHeading__review": "REVIEW",
+      "officeLabel": "Exportbüro & Cupping-Labor",
+      "officeLabel__review": "REVIEW",
+      "officePrefix": "Bole Sub-City,",
+      "officePrefix__review": "REVIEW",
+      "phoneLabel": "Telefon",
+      "phoneLabel__review": "REVIEW",
+      "emailLabel": "E-Mail Handelsabteilung",
+      "emailLabel__review": "REVIEW",
+      "hoursLabel": "Bürozeiten (EAT / UTC+3)",
+      "hoursLabel__review": "REVIEW",
+      "whatsappBtn": "Per WhatsApp schreiben",
+      "whatsappBtn__review": "REVIEW",
+      "faqLink": "Käufer-FAQ",
+      "faqLink__review": "REVIEW"
+    },
+    "privacy": {
+      "eyebrow": "Rechtlicher Hinweis",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "Datenschutzerklärung",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Datenschutzhinweise zur Verarbeitung von Angebots- und Musteranfragen bei Buna Ridge Coffee Export.",
+      "metaDescription__review": "REVIEW",
+      "title": "Datenschutz für Handels- und Musteranfragen.",
+      "title__review": "REVIEW",
+      "intro": "Buna Ridge Coffee Export wahrt die Vertraulichkeit der Kontaktdaten von Importeuren und Röstereien. Diese Übersicht erläutert den Umgang mit Formulardaten auf dieser Demonstrationswebsite.",
+      "intro__review": "REVIEW",
+      "cta": "Exportbüro kontaktieren",
+      "cta__review": "REVIEW",
+      "sections": [
+        {
+          "_review": "REVIEW",
+          "heading": "1. Übermittelte Angaben",
+          "body": "Bei einer Angebots- oder Musteranfrage übermitteln Sie geschäftliche Kontaktdaten wie Name, Unternehmen, geschäftliche E-Mail-Adresse, Zielland, Lieferanschrift und Lot-Wünsche."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "2. Verwendung der Anfragedaten",
+          "body": "Die übermittelten Daten dienen ausschließlich der Angebotserstellung, dem Versand von Rohkaffeemustern ab Addis Abeba sowie der geschäftlichen Korrespondenz."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "3. Hinweis zur Demo-Umgebung",
+          "body": "Buna Ridge Coffee Export wird hier als fiktive Demonstrationswebsite mit Beispiel-Lots zu Evaluierungszwecken präsentiert."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "4. Auskunft und Löschung",
+          "body": "Importeure und Partner können jederzeit eine Aktualisierung oder Löschung ihrer Anfragedaten über info@bunaridge.example anfordern."
+        }
+      ],
+      "termsLink": "Handelsbedingungen",
+      "termsLink__review": "REVIEW"
+    },
+    "terms": {
+      "eyebrow": "Rechtlicher Hinweis",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "Handels- & Nutzungsbedingungen",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Unverbindliche Lot-Übersichten, Vorrang von Ausfallmustern sowie allgemeine Handelsbedingungen für Rohkaffeeangebote.",
+      "metaDescription__review": "REVIEW",
+      "title": "Handelsbedingungen und Nutzung der Demonstrationswebsite.",
+      "title__review": "REVIEW",
+      "intro": "Alle Kaffeebeschreibungen, Lot-Tabellen und Zeitpläne auf dieser Website dienen der unverbindlichen Vorinformation. Für jede physische Lieferung gelten ausschließlich gezeichnete Kaufverträge.",
+      "intro__review": "REVIEW",
+      "cta": "Versand & Incoterms ansehen",
+      "cta__review": "REVIEW",
+      "sections": [
+        {
+          "_review": "REVIEW",
+          "heading": "1. Unverbindliche Angebote",
+          "body": "Aktuelle Lot-Übersichten und Erntepläne zeigen repräsentative Saisonware. Das Absenden einer Online-Anfrage begründet noch keine verbindliche Reservierung ohne gegengezeichneten Kontrakt."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "2. Muster und Vertragsvorrang",
+          "body": "Angebotsmuster dienen der Auswahl; Vorverschiffungsmuster nach der Trockenmühle bilden die verbindliche Qualitätsgrundlage vor Verladung."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "3. Zeitpläne und Logistik",
+          "body": "Alle genannten Bearbeitungs- und Transitzeiten sind Richtwerte und abhängig von Zoll, Landtransport und Reedereiplänen in Dschibuti."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "4. Demo-Markenhinweis",
+          "body": "Buna Ridge Coffee Export ist eine fiktive Beispielmarke zu Demonstrationszwecken. Dokumentenvorschauen stellen keine amtlichen Lizenzen dar."
+        }
+      ],
+      "privacyLink": "Datenschutz",
+      "privacyLink__review": "REVIEW",
+      "contactLink": "Kontakt",
+      "contactLink__review": "REVIEW"
+    },
+    "notFound": {
+      "title": "Seite nicht gefunden",
+      "title__review": "REVIEW",
+      "description": "Die angeforderte Seite wurde auf diesem Exportportal nicht gefunden.",
+      "description__review": "REVIEW",
+      "returnHome": "Zurück zur Startseite",
+      "returnHome__review": "REVIEW"
+    }
+  },
+  "about": {
+    "sectionAriaLabel": "Über Buna Ridge Coffee Export",
+    "sectionAriaLabel__review": "REVIEW",
+    "intro": {
+      "eyebrow": "Über uns",
+      "eyebrow__review": "REVIEW",
+      "heading": "Aus dem äthiopischen Hochland in Ihre Rösterei: rückverfolgbar, geprüft, termingerecht.",
+      "heading__review": "REVIEW",
+      "scrollPrompt": "Scrollen zum Entdecken",
+      "scrollPrompt__review": "REVIEW"
+    },
+    "cards": [
+      {
+        "_review": "REVIEW",
+        "eyebrow": "Wer wir sind",
+        "title": "Verwurzelt im äthiopischen Kaffee",
+        "text": "Partnerfarmen und Waschstationen in Äthiopiens besten Kaffeeanbauregionen.",
+        "alt": "Hochbeete einer äthiopischen Kaffee-Waschstation im Hochland"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "Was wir tun",
+        "title": "Rohkaffee, Lot für Lot",
+        "text": "Gewaschene und Natural-Arabicas als einzelne Lots mit vollständigen Spezifikationen.",
+        "alt": "Sortierte äthiopische Rohkaffeebohnen in der Einzellot-Prüfung"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "Wie wir arbeiten",
+        "title": "Muster vor Vertragsabschluss",
+        "text": "Jedes Lot wird gecuppt und gradiert. Sie geben zuerst ein Muster frei.",
+        "alt": "Probenröstung und Cupping-Löffel zur Freigabe vor Vertragsunterzeichnung"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "Unser Versprechen",
+        "title": "Klar, dokumentiert, pünktlich",
+        "text": "Direkte Antworten, vollständige Exportpapiere und Lieferungen zum vereinbarten Termin.",
+        "alt": "Gepackte 60-kg-Jutesäcke mit Rohkaffee bereit für die Schiffsverladung"
+      }
+    ],
+    "navProgressAria": "Fortschritt der Karten",
+    "navProgressAria__review": "REVIEW",
+    "jumpToCardLabel": "Zur Karte springen",
+    "jumpToCardLabel__review": "REVIEW",
+    "outro": {
+      "heading": "Sichern Sie sich Ihr nächstes Lot.",
+      "heading__review": "REVIEW",
+      "buttonLabel": "Angebot anfordern",
+      "buttonLabel__review": "REVIEW"
+    }
+  },
+  "services": {
+    "sectionLabel": "Unser Angebot",
+    "sectionLabel__review": "REVIEW",
+    "previewAriaLabel": "Weitere Leistungen",
+    "previewAriaLabel__review": "REVIEW",
+    "prevAriaLabel": "Vorherige Leistung",
+    "prevAriaLabel__review": "REVIEW",
+    "nextAriaLabel": "Nächste Leistung",
+    "nextAriaLabel__review": "REVIEW",
+    "progressAriaLabel": "Zeit bis zur nächsten Leistung",
+    "progressAriaLabel__review": "REVIEW",
+    "switchToPrefix": "Wechseln zu",
+    "switchToPrefix__review": "REVIEW",
+    "services": [
+      {
+        "_review": "REVIEW",
+        "eyebrow": "Leistung 01",
+        "title": "Rohkaffee-Export",
+        "text": "Gewaschene und natural aufbereitete Arabica-Lots in 60-kg-Jutesäcken, FOB.",
+        "buttonLabel": "Details ansehen",
+        "alt": "Äthiopische gewaschene und natural Rohkaffee-Lots in 60-kg-Jutesäcken"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "Leistung 02",
+        "title": "Spezialitäten-Mikrolots",
+        "text": "Kleine rückverfolgbare Lots mit Cupping-Profil für Spezialitätenröstereien.",
+        "buttonLabel": "Details ansehen",
+        "alt": "Rückverfolgbare äthiopische Spezialitäten-Mikrolots aus Hochlandregionen"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "Leistung 03",
+        "title": "Röstkaffee-Großhandel",
+        "text": "Gerösteter Bohnen- und Filterkaffee für Großhandel und Eigenmarken.",
+        "buttonLabel": "Details ansehen",
+        "alt": "Äthiopischer Röstkaffee für Großhandelskunden und Gastronomie"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "Leistung 04",
+        "title": "Eigenmarke & Verpackung",
+        "text": "Ihre Marke, unsere Verpackung: maßgeschneiderte Beutel, Liner und Etikettierung.",
+        "buttonLabel": "Details ansehen",
+        "alt": "Individuelle Kaffeeverpackung, Beutel, Liner und Eigenmarken-Etikettierung"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "Leistung 05",
+        "title": "Versand & Exportdokumente",
+        "text": "Containerbeladung, Exportdokumente und Sendungsverfolgung aus einer Hand.",
+        "buttonLabel": "Details ansehen",
+        "alt": "Containerverladung, Exportdokumente und Versandverfolgung für Kaffee"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "Leistung 06",
+        "title": "Qualität & Rückverfolgbarkeit",
+        "text": "Cupping, Siebung und nachvollziehbare Lot-Dokumentation.",
+        "buttonLabel": "Details ansehen",
+        "alt": "Rohkaffee-Verkostung, Defektprüfung und rückverfolgbare Lot-Protokolle"
+      }
+    ]
+  }
+}

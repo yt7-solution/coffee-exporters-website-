@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 44" width="232" height="44" role="img" aria-label="Buna Ridge Coffee Export">
+  <g fill="none" stroke="none">
+    <rect x="1" y="4" width="36" height="36" rx="4" stroke="#D4A24C" stroke-width="1.75" />
+    <path d="M7 31 L16.5 16 L22.5 24 L27.5 19 L33 31 Z" fill="#D4A24C" />
+    <circle cx="26.5" cy="12.5" r="2.5" fill="#F7F1E8" />
+    <text x="48" y="21" fill="#F7F1E8" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="1.8">BUNA RIDGE</text>
+    <text x="49" y="34" fill="#D4A24C" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.4">COFFEE EXPORT</text>
+  </g>
+</svg>

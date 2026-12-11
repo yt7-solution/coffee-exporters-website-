@@ -1,0 +1,1524 @@
+{
+  "meta": {
+    "titleSuffix": "Buna Ridge Coffee Export",
+    "siteName": "Buna Ridge Coffee Export",
+    "tagline": "Ethiopian highland green coffee exported directly to international roasters and importers.",
+    "siteDescription": "Buna Ridge Coffee Export supplies traceable washed and natural Ethiopian green coffee lots from Addis Ababa to global importers and roasters.",
+    "demoNotice": "Demo concept - sample content",
+    "address": "Addis Ababa, Ethiopia",
+    "hoursValue": "Monday - Friday: 08:30 - 17:30 EAT · Saturday: 09:00 - 13:00 EAT"
+  },
+  "header": {
+    "skipToContent": "Skip to main content",
+    "primaryNavLabel": "Primary navigation",
+    "languageSwitcherLabel": "Language selector",
+    "openMenuLabel": "Open navigation menu",
+    "closeMenuLabel": "Close navigation menu",
+    "requestQuoteCta": "Request a Quote",
+    "logoAlt": "Buna Ridge Coffee Export — Ethiopian coffee exporter logo",
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "products": "Products",
+      "origins": "Origins",
+      "trust": "Trust",
+      "blog": "Blog",
+      "contact": "Contact"
+    }
+  },
+  "footer": {
+    "companyColumnTitle": "Company",
+    "sourcingColumnTitle": "Coffee & Logistics",
+    "complianceColumnTitle": "Trust & Legal",
+    "contactHeading": "Export Desk",
+    "languagesHeading": "Languages",
+    "whatsappLabel": "WhatsApp Export Desk",
+    "links": {
+      "home": "Home",
+      "about": "About Buna Ridge",
+      "greenCoffee": "Green Coffee Lots",
+      "origins": "Ethiopian Origins",
+      "requestQuote": "Request a Quote",
+      "sampleRequest": "Order Green Samples",
+      "trust": "Quality & Traceability",
+      "eudr": "EUDR Compliance",
+      "shippingIncoterms": "Shipping & Incoterms",
+      "faq": "Importer FAQ",
+      "blog": "Origin Journal",
+      "contact": "Contact Us",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Trade"
+    },
+    "copyright": "Buna Ridge Coffee Export. All rights reserved."
+  },
+  "common": {
+    "homeLabel": "Home",
+    "breadcrumbLabel": "Breadcrumb",
+    "requestQuoteCta": "Request a Quote",
+    "requestSampleCta": "Order Green Samples",
+    "backToOrigins": "View All Origins",
+    "backToBlog": "Back to Origin Journal",
+    "relatedLinksHeading": "Explore Related Pages",
+    "lastUpdatedLabel": "Last updated:",
+    "viewDetails": "View details",
+    "readArticle": "Read article",
+    "explorePrefix": "Explore",
+    "orderSample": "Order Sample",
+    "quoteAction": "Quote",
+    "whatsappDesk": "WhatsApp Desk",
+    "requiredNotice": "Required fields marked *",
+    "englishNotice": "Journal articles are published in English; navigation and regional summaries appear in your chosen language."
+  },
+  "home": {
+    "eyebrow": "ETHIOPIAN GREEN COFFEE EXPORT",
+    "title": "Ethiopian coffee, traced from farm to port.",
+    "subtitle": "Washed and natural lots from Sidamo, Guji, Yirgacheffe and more. Samples in days, shipped on agreed terms.",
+    "primaryCta": "Request a Quote",
+    "secondaryCta": "Request a Sample",
+    "seeLotsLink": "See current lots",
+    "posterAlt": "Ethiopian green coffee harvest and export preparation",
+    "trustStripLabel": "Exporter credentials and trade terms",
+    "trustItems": {
+      "licensed": "Licensed exporter (sample)",
+      "traceability": "Lot-level traceability",
+      "samples": "Samples before contracts",
+      "fobTerms": "FOB terms",
+      "exportDocs": "Export documents included",
+      "multiLanguage": "5-language support"
+    },
+    "stackingAbout": {
+      "sectionAriaLabel": "About Buna Ridge Coffee Export",
+      "scrollPrompt": "Scroll to explore",
+      "navProgressAria": "Card navigation progress",
+      "jumpToCardLabel": "Jump to card",
+      "intro": {
+        "eyebrow": "About Us",
+        "heading": "From Ethiopian highlands to your roastery: traceable, tested, on time."
+      },
+      "cards": [
+        {
+          "eyebrow": "Who We Are",
+          "title": "Rooted in Ethiopian Coffee",
+          "text": "We are an export house working with partner farms and washing stations across Ethiopia's main coffee regions, supplying importers and roasters worldwide.",
+          "alt": "Topographic contour lines representing Ethiopian coffee highland elevations"
+        },
+        {
+          "eyebrow": "What We Do",
+          "title": "Green Coffee, Lot by Lot",
+          "text": "Washed and natural Arabica from Sidamo, Guji, Yirgacheffe, Jimma and Limu, offered as individual lots with full spec sheets.",
+          "alt": "Structured grid lines representing individual Ethiopian green coffee lot specifications"
+        },
+        {
+          "eyebrow": "How We Work",
+          "title": "Samples Before Contracts",
+          "text": "Every lot is cupped and graded before it is offered. You approve a sample first, then we agree terms and schedule shipment.",
+          "alt": "Concentric evaluation rings illustrating pre-shipment cupping and quality grading"
+        },
+        {
+          "eyebrow": "Our Promise",
+          "title": "Clear, On-Time, Documented",
+          "text": "Straight answers, honest availability and complete export documents, so your container arrives when we said it would.",
+          "alt": "Diagonal transit geometry representing documented container shipping from Ethiopia"
+        }
+      ],
+      "outro": {
+        "heading": "Let's source your next lot.",
+        "buttonLabel": "Request a Quote"
+      }
+    },
+    "servicesSlider": {
+      "sectionLabel": "What We Supply",
+      "previewAriaLabel": "Service offerings preview",
+      "prevAriaLabel": "Previous service",
+      "nextAriaLabel": "Next service",
+      "switchToPrefix": "Switch to",
+      "services": [
+        {
+          "eyebrow": "Service 01",
+          "title": "Green Coffee Export",
+          "text": "Washed and natural Arabica lots, packed in 60 kg jute bags, FOB.",
+          "buttonLabel": "View details",
+          "alt": "Ethiopian washed and natural green coffee export lots packed in 60 kg jute bags"
+        },
+        {
+          "eyebrow": "Service 02",
+          "title": "Specialty Micro-Lots",
+          "text": "Small traceable lots with cupping notes for specialty roasters.",
+          "buttonLabel": "View details",
+          "alt": "Traceable Ethiopian specialty coffee micro-lots from highland origins"
+        },
+        {
+          "eyebrow": "Service 03",
+          "title": "Roasted & Ground Supply",
+          "text": "Roasted and ground coffee for wholesale and private label.",
+          "buttonLabel": "View details",
+          "alt": "Ethiopian roasted and ground coffee supply for wholesale buyers"
+        },
+        {
+          "eyebrow": "Service 04",
+          "title": "Packaging & Shipping",
+          "text": "Export packing, documents and container loading, handled for you.",
+          "buttonLabel": "View details",
+          "alt": "Coffee export packaging, shipping documentation, and container loading"
+        },
+        {
+          "eyebrow": "Service 05",
+          "title": "Quality & Traceability",
+          "text": "Cupping, grading and lot records you can verify.",
+          "buttonLabel": "View details",
+          "alt": "Green coffee cupping, physical grading, and verifiable lot records"
+        }
+      ]
+    },
+    "processHeadingBand": {
+      "eyebrow": "OUR PROCESS",
+      "heading": "Every bag, followed from farm to port.",
+      "subtitle": "Sourcing, grading, packing and shipping, documented at every step."
+    },
+    "videoBand": {
+      "ariaLabel": "From the highlands to your port",
+      "posterAlt": "Ethiopian coffee processing and port logistics corridor",
+      "headline": "From the highlands to your port.",
+      "ctaLabel": "See how an order works"
+    },
+    "originsExplorer": {
+      "eyebrow": "Growing Regions",
+      "heading": "Ethiopian origins we supply",
+      "allProfilesLink": "All origin profiles",
+      "viewOriginCta": "View origin",
+      "prevOriginAria": "Previous origin",
+      "nextOriginAria": "Next origin",
+      "ringAriaLabel": "Ethiopian coffee origins 3D ring",
+      "mapAriaLabel": "Map of Ethiopian coffee growing regions",
+      "focusOriginPrefix": "Focus",
+      "pauseRotationAria": "Pause rotation",
+      "playRotationAria": "Play rotation",
+      "dragHint": "Drag, click a map pin, or use arrow keys",
+      "regionNames": {
+        "sidamo": "Sidamo",
+        "guji": "Guji",
+        "yirgacheffe": "Yirgacheffe",
+        "jimma": "Jimma",
+        "limu": "Limu",
+        "harrar": "Harrar",
+        "kaffa": "Kaffa",
+        "nekemte": "Nekemte"
+      }
+    },
+    "currentLots": {
+      "eyebrow": "Spot & Forward Availability",
+      "heading": "Current lots",
+      "sampleNotice": "Sample data for demonstration.",
+      "originLabel": "Origin",
+      "allOriginsOption": "All origins",
+      "processLabel": "Process",
+      "filterGroupAria": "Filter lots by process",
+      "processAll": "All processes",
+      "processWashed": "Washed",
+      "processNatural": "Natural",
+      "resetFilters": "Reset filters",
+      "emptyState": "No sample lots match the selected origin and process filter.",
+      "showAllLots": "Show all lots",
+      "moqDefault": "1 x 20ft container (about 19.2 t, 320 x 60 kg bags)",
+      "columns": {
+        "origin": "Origin",
+        "process": "Process",
+        "grade": "Grade",
+        "cropYear": "Crop Year",
+        "cupScore": "Cup Score",
+        "moq": "MOQ",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "statusLabels": {
+        "available": "Available",
+        "limited": "Limited",
+        "sold_out": "Sold out"
+      },
+      "processLabels": {
+        "Washed": "Washed",
+        "Natural": "Natural"
+      },
+      "requestSample": "Request sample",
+      "getQuote": "Get a quote"
+    },
+    "processSection": {
+      "eyebrow": "Export Workflow",
+      "heading": "How an order works",
+      "intro": "Indicative timeline shown below; actual schedules depend on harvest timing, dry-mill queue, and vessel space at Djibouti port.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Inquiry",
+          "description": "Share your target Ethiopian origins, processing method, grade, container count, and destination port.",
+          "timing": "Day 1 (indicative)"
+        },
+        {
+          "number": "02",
+          "title": "Sample",
+          "description": "We dispatch vacuum-sealed 300 g green offer samples from our Addis Ababa cupping lab via express courier.",
+          "timing": "Days 2 - 5 (indicative)"
+        },
+        {
+          "number": "03",
+          "title": "Approval",
+          "description": "Your roastery cups and grades the offer sample, then confirms lot allocation before milling begins.",
+          "timing": "Days 6 - 10 (indicative)"
+        },
+        {
+          "number": "04",
+          "title": "Contract & terms",
+          "description": "Both parties finalize pricing, FOB Djibouti or CIF Incoterms, bag type, and payment method.",
+          "timing": "Days 11 - 14 (indicative)"
+        },
+        {
+          "number": "05",
+          "title": "Packing & documents",
+          "description": "Lots are dry-milled, color-sorted, packed in 60 kg bags, and cleared with export certificates.",
+          "timing": "Weeks 3 - 4 (indicative)"
+        },
+        {
+          "number": "06",
+          "title": "Shipment & tracking",
+          "description": "Containers load at Djibouti port; original bills of lading and tracking updates are sent immediately.",
+          "timing": "Week 5+ transit (indicative)"
+        }
+      ]
+    },
+    "trustCompliance": {
+      "eyebrow": "Verification & Paperwork",
+      "heading": "Trust & compliance documentation",
+      "intro": "Illustrative document templates showing the standard paperwork structure prepared for export shipments. All previews below are sample placeholders.",
+      "sampleWatermark": "SAMPLE",
+      "eudrEyebrow": "Traceability Readiness (Sample)",
+      "eudrHeading": "EU deforestation rules readiness",
+      "eudrText": "Lot-level traceability records and geolocation data available on request for importers evaluating origin mapping workflows. Sample documentation structure only; specific lot data is confirmed per shipment agreement.",
+      "eudrCta": "Review geolocation details",
+      "docs": [
+        {
+          "title": "Export License",
+          "docCode": "TEMPLATE-01",
+          "summary": "Commercial exporter registration preview issued for sample demonstration.",
+          "lines": [
+            "Exporter Name: Buna Ridge Coffee Export",
+            "Commodity: Green Arabica Coffee",
+            "Status: Sample Record"
+          ]
+        },
+        {
+          "title": "Quality Certificate",
+          "docCode": "TEMPLATE-02",
+          "summary": "Lot grade, screen distribution, and defect summary accompanying export offers.",
+          "lines": [
+            "Lot Reference: Sample Lot",
+            "Moisture Check: Recorded",
+            "Cupping Sheet: Attached"
+          ]
+        },
+        {
+          "title": "Organic Certificate",
+          "docCode": "TEMPLATE-03",
+          "summary": "Illustrative lot-level organic scope record for qualifying smallholder stations.",
+          "lines": [
+            "Scope: Partner Washing Station",
+            "Harvest Crop: Current Season",
+            "Verification: Sample Copy"
+          ]
+        },
+        {
+          "title": "Sustainability Certificate",
+          "docCode": "TEMPLATE-04",
+          "summary": "Generic cooperative sourcing and station traceability summary layout.",
+          "lines": [
+            "Region: Highland Smallholders",
+            "Traceability: Lot Separated",
+            "Document Type: Sample"
+          ]
+        },
+        {
+          "title": "Facility Registration",
+          "docCode": "TEMPLATE-05",
+          "summary": "Dry-milling and export warehouse facility record placeholder for buyer files.",
+          "lines": [
+            "Facility: Addis Ababa Mill",
+            "Storage: Hermetic Bagging",
+            "Inspection: Sample Preview"
+          ]
+        },
+        {
+          "title": "Quality Lab Report",
+          "docCode": "TEMPLATE-06",
+          "summary": "Sample cupping score, moisture percentage, and defect tally template.",
+          "lines": [
+            "Screen Profile: 14 - 16",
+            "Defect Tally: Logged",
+            "Roast Trial: Sample Notes"
+          ]
+        }
+      ]
+    },
+    "marketsSection": {
+      "eyebrow": "Destination Corridors",
+      "heading": "Markets we serve",
+      "requestQuoteLabel": "Request quote",
+      "items": [
+        {
+          "queryName": "Germany",
+          "name": "Germany",
+          "summary": "Traceable washed and natural specialty lots with EU-ready geolocation files."
+        },
+        {
+          "queryName": "Saudi Arabia",
+          "name": "Saudi Arabia",
+          "summary": "High-volume Harrar, Sidamo, and Jimma lots suited to traditional and specialty roasters."
+        },
+        {
+          "queryName": "China",
+          "name": "China",
+          "summary": "Fruity Guji and Yirgacheffe profiles packed in hermetic liners for ocean transit."
+        },
+        {
+          "queryName": "UAE",
+          "name": "UAE",
+          "summary": "Direct Red Sea shipments to Jebel Ali for regional distributors and boutique roasteries."
+        },
+        {
+          "queryName": "USA",
+          "name": "USA",
+          "summary": "Full-container Grade 1 and Grade 2 lots quoted FOB Djibouti or CIF destination port."
+        },
+        {
+          "queryName": "Belgium",
+          "name": "Belgium",
+          "summary": "Antwerp arrivals coordinated for European green coffee importers and consolidators."
+        },
+        {
+          "queryName": "Japan",
+          "name": "Japan",
+          "summary": "Screen-sorted, low-defect highland lots prepared for precision filter roasting."
+        },
+        {
+          "queryName": "South Korea",
+          "name": "South Korea",
+          "summary": "Clean floral washed Yirgacheffe and sweet Guji naturals for specialty cafe groups."
+        }
+      ]
+    },
+    "buyerFaq": {
+      "eyebrow": "Importer Reference",
+      "heading": "Buyer FAQ"
+    },
+    "insights": {
+      "eyebrow": "Origin Journal",
+      "heading": "Insights for green coffee buyers",
+      "allArticlesLink": "All articles",
+      "readArticle": "Read article"
+    },
+    "contactSection": {
+      "eyebrow": "Direct Export Desk",
+      "heading": "Tell us what you need.",
+      "intro": "Share your target origins, container count, and shipping window. Our Addis Ababa export desk responds with current lot sheets and sample dispatch options.",
+      "officeLabel": "Office",
+      "telephoneLabel": "Telephone",
+      "emailLabel": "Email",
+      "whatsappCta": "Chat on WhatsApp"
+    }
+  },
+  "forms": {
+    "rfq": {
+      "heading": "Request for Quotation (RFQ)",
+      "stepPrefix": "Step",
+      "stepOf": "of 3",
+      "steps": ["1. Contact", "2. Needs", "3. Message"],
+      "nameLabel": "Full name *",
+      "companyLabel": "Company / Roastery *",
+      "emailLabel": "Business email *",
+      "phoneLabel": "Telephone / WhatsApp (optional)",
+      "countryLabel": "Destination country *",
+      "originLabel": "Target origin *",
+      "mixedOriginOption": "Mixed / Multiple Origins",
+      "processLabel": "Process preference *",
+      "processOptions": {
+        "washed": "Washed",
+        "natural": "Natural",
+        "both": "Both Washed & Natural",
+        "roasted": "Roasted & Ground Wholesale"
+      },
+      "volumeLabel": "Estimated volume *",
+      "volumeOptions": {
+        "oneContainer": "1 x 20ft container (about 19.2 t)",
+        "twoToFive": "2 - 5 x 20ft containers",
+        "sixPlus": "6+ containers / Forward program",
+        "sampleFirst": "Sample evaluation first"
+      },
+      "shipmentLabel": "Target shipment window *",
+      "shipmentOptions": {
+        "spot": "Immediate / Spot offer",
+        "next30_60": "Next 30 - 60 days",
+        "q1_q2": "Upcoming new crop (Q1 - Q2)",
+        "q3_q4": "Forward schedule (Q3 - Q4)"
+      },
+      "messageLabel": "Lot specs, Incoterms, or notes (optional)",
+      "messagePlaceholder": "Preferred grade, screen size, FOB Djibouti or CIF port, GrainPro liner preference...",
+      "consentLabel": "I agree that Buna Ridge Coffee Export may store and use these contact details to respond to this quotation inquiry.",
+      "backBtn": "Back",
+      "continueBtn": "Continue",
+      "submitBtn": "Submit RFQ",
+      "submittingBtn": "Sending inquiry...",
+      "submittedHeading": "Inquiry received",
+      "submittedPrefix": "Thank you,",
+      "submittedMiddle": "Your request for",
+      "submittedSuffix": "has been sent to our Addis Ababa export desk.",
+      "submitAnotherBtn": "Submit another inquiry",
+      "errors": {
+        "name": "Please enter your full name.",
+        "company": "Please enter your company or roastery name.",
+        "email": "Please enter a valid business email address.",
+        "country": "Please enter your destination country.",
+        "origin": "Please select an origin.",
+        "process": "Please select a process.",
+        "volume": "Please select an estimated volume.",
+        "targetShipment": "Please select a target shipment window.",
+        "message": "Message must be under 2,000 characters.",
+        "consent": "Please confirm consent so our export desk can respond.",
+        "submitFailed": "Unable to submit inquiry. Please verify your entries.",
+        "networkError": "Network error while sending inquiry. Please try again or contact us on WhatsApp."
+      }
+    },
+    "sample": {
+      "heading": "Green Coffee Sample Order",
+      "subtitle": "Vacuum-sealed 250 g to 1 kg evaluation pouches dispatched from Addis Ababa.",
+      "lotLabel": "Lot or Ethiopian origin *",
+      "freshOfferSuffix": "Fresh Offer Sample",
+      "multipleLotsLabel": "Multiple lots / Roast blend pack (list below)",
+      "quantityLabel": "Sample quantity (250g - 1kg) *",
+      "quantities": [
+        { "value": "250g", "label": "250 g (small lab roaster)" },
+        { "value": "300g", "label": "300 g (standard vacuum pouch)" },
+        { "value": "500g", "label": "500 g (extended cupping & roast curve)" },
+        { "value": "1kg", "label": "1 kg (drum roaster trial)" }
+      ],
+      "courierLabel": "Preferred courier *",
+      "couriers": [
+        "DHL Express (Ethiopia desk dispatch)",
+        "FedEx International Priority",
+        "Buyer DHL / FedEx account number"
+      ],
+      "nameLabel": "Full name *",
+      "companyLabel": "Company / Roastery *",
+      "emailLabel": "Business email *",
+      "phoneLabel": "Telephone / WhatsApp (optional)",
+      "countryLabel": "Destination country (optional)",
+      "addressLabel": "Courier delivery address & receiver details *",
+      "addressPlaceholder": "Street address, postal code, city, country, and receiver phone number for courier customs",
+      "notesLabel": "Courier account or additional lots (optional)",
+      "notesPlaceholder": "Optional DHL/FedEx account number or additional origins to pack",
+      "consentLabel": "I confirm these details are for commercial sample evaluation and agree that Buna Ridge Coffee Export may contact me regarding dispatch.",
+      "submitBtn": "Request Sample Dispatch",
+      "submittingBtn": "Submitting request...",
+      "submittedHeading": "Sample request received",
+      "submittedPrefix": "Thank you,",
+      "submittedMiddle": "sample request for",
+      "submittedVia": "via",
+      "submittedSuffix": "has been logged for our cupping lab team.",
+      "submitAnotherBtn": "Request another sample",
+      "errors": {
+        "lot": "Please select a lot or origin for your sample.",
+        "quantity": "Please choose a sample weight between 250g and 1kg.",
+        "courier": "Please select a courier method.",
+        "name": "Please enter your full name.",
+        "company": "Please enter your roastery or company name.",
+        "email": "Please enter a valid business email address.",
+        "address": "Please enter your full shipping address for courier dispatch.",
+        "consent": "Please confirm consent so our cupping lab can coordinate dispatch.",
+        "submitFailed": "Unable to send sample request. Please check your entries.",
+        "networkError": "Network error while submitting request. Please try again or reach us on WhatsApp."
+      }
+    }
+  },
+  "origins": {
+    "specLabels": {
+      "specColumn": "Specification",
+      "valueColumn": "Standard Export Profile",
+      "altitude": "Altitude",
+      "process": "Process",
+      "typicalGrade": "Typical grade",
+      "screenSize": "Screen size",
+      "moisture": "Moisture",
+      "harvestSeason": "Harvest season",
+      "packaging": "Packaging"
+    },
+    "items": {
+      "sidamo": {
+        "name": "Sidamo",
+        "region": "Sidama Region, Southern Highlands",
+        "oneLineFlavor": "Ripe berry, spiced cocoa, and bright lemon acidity.",
+        "altitude": "1,750 - 2,200 m",
+        "process": "Washed & Natural",
+        "lastUpdatedLabel": "December 1, 2026",
+        "summary": "Grown across fertile volcanic soils in southern Ethiopia, Sidamo delivers balanced sweetness and vibrant berry character suited to both filter roasts and espresso blends. Smallholder lots from Bensa, Dale, and Aleta Wondo are separated at partner stations for consistent screen size and cup clarity.",
+        "specs": {
+          "altitude": "1,750 - 2,200 m",
+          "process": "Washed & Natural",
+          "typicalGrade": "Grade 1, Grade 2 (Washed); Grade 1, Grade 3, Grade 4 (Natural)",
+          "screenSize": "Screen 14 - 16",
+          "moisture": "10.5% - 11.5%",
+          "harvestSeason": "November - January",
+          "packaging": "60 kg jute bags with GrainPro or Ecotact liner"
+        },
+        "flavorNotes": ["Blackberry jam", "Sweet lemon", "Milk chocolate", "Cane sugar", "Black tea"],
+        "faqs": [
+          {
+            "question": "Which Sidamo sub-districts produce the highest-scoring washed lots?",
+            "answer": "High-elevation stations in Bensa and Bona Zuria consistently yield clean, citrus-driven Grade 1 washed lots due to cool nighttime temperatures above 2,000 meters."
+          },
+          {
+            "question": "Are Sidamo natural lots available in both Grade 1 and commercial Grade 4?",
+            "answer": "Yes. We offer hand-sorted Grade 1 natural lots for single-origin programs alongside cleaned Grade 4 naturals used widely in European and Middle Eastern espresso blends."
+          },
+          {
+            "question": "When do first-crop Sidamo containers typically leave Djibouti?",
+            "answer": "Early washed lots complete dry milling in late January, with first FOB Djibouti departures scheduled from February onward."
+          }
+        ]
+      },
+      "guji": {
+        "name": "Guji",
+        "region": "Guji Zone, Oromia Region",
+        "oneLineFlavor": "Stone fruit, jasmine blossom, and syrupy bergamot.",
+        "altitude": "1,900 - 2,280 m",
+        "process": "Washed, Natural & Anaerobic",
+        "lastUpdatedLabel": "December 1, 2026",
+        "summary": "Guji borders Sidama and Yirgacheffe yet stands apart with dense forest shade, red clay-loam soils, and late-maturing heirloom cherries. Lots from Hambela, Uraga, and Shakiso are prized by specialty roasters for layered peach, floral aroma, and clean residual sweetness.",
+        "specs": {
+          "altitude": "1,900 - 2,280 m",
+          "process": "Washed, Natural & Experimental",
+          "typicalGrade": "Grade 1, Grade 2",
+          "screenSize": "Screen 14 - 16",
+          "moisture": "10.4% - 11.3%",
+          "harvestSeason": "November - February",
+          "packaging": "60 kg jute bags with hermetic inner liner (30 kg vacuum cartons on micro-lots)"
+        },
+        "flavorNotes": ["White peach", "Jasmine", "Bergamot", "Honeycomb", "Clementine"],
+        "faqs": [
+          {
+            "question": "How long are Guji natural cherries dried on raised beds?",
+            "answer": "At elevations above 2,000 meters in Hambela and Uraga, whole cherries typically dry for 18 to 24 days on mesh tables with regular hand turning to protect cup cleanliness."
+          },
+          {
+            "question": "Can Guji lots be booked as single-washing-station micro-lots?",
+            "answer": "Yes. Individual day-lots from partner stations in Shakiso and Kercha can be consolidated inside a 20ft container alongside flagship Guji blends."
+          },
+          {
+            "question": "How do washed and natural Guji cup profiles differ?",
+            "answer": "Washed Guji highlights bergamot, jasmine, and crisp stone fruit, whereas natural Guji amplifies ripe mango, strawberry, and heavier cocoa body."
+          }
+        ]
+      },
+      "yirgacheffe": {
+        "name": "Yirgacheffe",
+        "region": "Gedeo Zone, Southern Ethiopia",
+        "oneLineFlavor": "White floral, bergamot tea, and crisp Meyer lemon.",
+        "altitude": "1,850 - 2,220 m",
+        "process": "Washed & Natural",
+        "lastUpdatedLabel": "December 1, 2026",
+        "summary": "Yirgacheffe is Ethiopia's benchmark washed coffee district, celebrated globally for delicate jasmine aromatics and tea-like structure. Grown under false-banana and indigenous shade trees across Gedeb, Kochere, and Wenago, every lot undergoes strict density table separation before export.",
+        "specs": {
+          "altitude": "1,850 - 2,220 m",
+          "process": "Washed & Natural",
+          "typicalGrade": "Grade 1, Grade 2",
+          "screenSize": "Screen 14 - 15",
+          "moisture": "10.5% - 11.4%",
+          "harvestSeason": "October - January",
+          "packaging": "60 kg jute bags with hermetic liner"
+        },
+        "flavorNotes": ["Jasmine blossom", "Bergamot", "Meyer lemon", "Apricot", "Oolong tea"],
+        "faqs": [
+          {
+            "question": "Why are Yirgacheffe bean sizes often slightly smaller than Limu or Jimma?",
+            "answer": "Highland heirloom cultivars grown under dense canopy in Gedeo naturally produce compact, dense Screen 14-15 beans that retain concentrated aromatics during roasting."
+          },
+          {
+            "question": "Do you offer both Kochere and Gedeb origins separately?",
+            "answer": "Yes. When booking forward or spot Grade 1 lots, we identify the specific woreda and washing station on both the offer sample and bill of lading."
+          },
+          {
+            "question": "Is water-activity testing performed before Yirgacheffe shipment?",
+            "answer": "Every Grade 1 lot is checked for moisture (under 11.5%) and water activity prior to hermetic bagging to preserve floral aromatics through ocean transit."
+          }
+        ]
+      },
+      "jimma": {
+        "name": "Jimma",
+        "region": "Jimma Zone, Southwestern Ethiopia",
+        "oneLineFlavor": "Roasted almond, dark chocolate, and mild dried fig.",
+        "altitude": "1,500 - 1,950 m",
+        "process": "Natural & Washed",
+        "lastUpdatedLabel": "December 1, 2026",
+        "summary": "Jimma represents Ethiopia's largest western forest-coffee belt, supplying dependable, full-bodied commercial and high-commercial lots. Sun-dried naturals from Gera and Gomma offer low-acidity chocolate depth prized in espresso blends and traditional dark roasts.",
+        "specs": {
+          "altitude": "1,500 - 1,950 m",
+          "process": "Natural (primary) & Washed",
+          "typicalGrade": "Grade 4, Grade 5 (Natural); Grade 2 (Washed)",
+          "screenSize": "Screen 14 - 17",
+          "moisture": "10.8% - 11.8%",
+          "harvestSeason": "October - December",
+          "packaging": "60 kg standard jute bags (hermetic liner optional on request)"
+        },
+        "flavorNotes": ["Dark chocolate", "Roasted almond", "Dried fig", "Caramel", "Mild spice"],
+        "faqs": [
+          {
+            "question": "What makes Jimma Grade 4 and Grade 5 popular for commercial roasters?",
+            "answer": "Jimma delivers consistent volume, round body, and sweet nutty notes at competitive FOB pricing, making it a reliable base component in espresso blends."
+          },
+          {
+            "question": "Are washed lots also milled in the Jimma region?",
+            "answer": "Yes. Stations in Gomma and Gera produce clean washed lots that exhibit softer stone-fruit acidity and cocoa sweetness."
+          },
+          {
+            "question": "What is the typical defect tolerance on export Grade 4 Jimma?",
+            "answer": "Grade 4 lots are machine-cleaned and color-sorted at our dry mill in Addis Ababa to meet standard export physical tolerances with zero primary taint."
+          }
+        ]
+      },
+      "limu": {
+        "name": "Limu",
+        "region": "Limu Kossa & Enaria, Oromia",
+        "oneLineFlavor": "Sweet spice, red grape, and rounded cocoa balance.",
+        "altitude": "1,550 - 1,980 m",
+        "process": "Washed",
+        "lastUpdatedLabel": "December 1, 2026",
+        "summary": "Cultivated across semi-forest estates in southwestern Ethiopia, Limu is predominantly wet-processed for clean acidity and winey stone-fruit complexity. Its balanced sweetness and medium body bridge bright southern washed coffees and heavier western profiles.",
+        "specs": {
+          "altitude": "1,550 - 1,980 m",
+          "process": "Washed",
+          "typicalGrade": "Grade 1, Grade 2",
+          "screenSize": "Screen 15 - 17",
+          "moisture": "10.5% - 11.5%",
+          "harvestSeason": "November - January",
+          "packaging": "60 kg jute bags with GrainPro or Ecotact liner"
+        },
+        "flavorNotes": ["Red grape", "Cardamom spice", "Milk chocolate", "Orange zest", "Brown sugar"],
+        "faqs": [
+          {
+            "question": "Why is Limu predominantly exported as washed coffee?",
+            "answer": "Ample highland river access in Limu Kossa supports traditional wet fermentation and channel washing, yielding uniform green appearance and clean spiced sweetness."
+          },
+          {
+            "question": "How does Limu Grade 2 perform as a single-origin espresso?",
+            "answer": "Roasters favor washed Limu for single-origin espresso because its medium-high body and balanced grape-cocoa acidity extract smoothly without sharp astringency."
+          },
+          {
+            "question": "Can Limu be combined with Yirgacheffe in a mixed container?",
+            "answer": "Yes. Both regions mill through Addis Ababa on overlapping timelines, allowing mixed 20ft container consolidation."
+          }
+        ]
+      },
+      "harrar": {
+        "name": "Harrar",
+        "region": "Eastern Highlands, Hararghe",
+        "oneLineFlavor": "Wild blueberry, dark cacao, and warm cardamom.",
+        "altitude": "1,500 - 2,100 m",
+        "process": "Natural",
+        "lastUpdatedLabel": "December 1, 2026",
+        "summary": "Grown in arid mountain terraces across eastern Ethiopia, Harrar is one of the world's oldest dry-processed coffee traditions. Distinct longberry and shortberry heirloom beans dry under crisp desert sun to produce unmistakable wild berry aromatics and velvety mocha body.",
+        "specs": {
+          "altitude": "1,500 - 2,100 m",
+          "process": "Natural (Dry-Processed)",
+          "typicalGrade": "Grade 3, Grade 4, Grade 1 Specialty",
+          "screenSize": "Screen 14 - 18 (Longberry & Shortberry)",
+          "moisture": "10.0% - 11.2%",
+          "harvestSeason": "October - January",
+          "packaging": "60 kg jute bags with hermetic liner"
+        },
+        "flavorNotes": ["Wild blueberry", "Dark cacao", "Cardamom", "Dried date", "Red wine"],
+        "faqs": [
+          {
+            "question": "What is the difference between Harrar Longberry and Shortberry?",
+            "answer": "Longberry refers to elongated, larger-screen beans favored visually by traditional roasters, while Shortberry consists of smaller, dense beans that often cup with intense fruit concentration."
+          },
+          {
+            "question": "Why does Harrar green coffee often have a golden-yellowish tint?",
+            "answer": "Dry climate sun-drying in eastern Ethiopia gives natural Harrar beans a characteristic warm amber-green hue rather than the deep blue-green of washed coffees."
+          },
+          {
+            "question": "How do you manage defect sorting on dry-processed Harrar lots?",
+            "answer": "All Harrar export lots pass through gravity tables, electronic color sorters, and hand-picking belts in Addis Ababa before pre-shipment sample approval."
+          }
+        ]
+      },
+      "kaffa": {
+        "name": "Kaffa",
+        "region": "Kaffa Biosphere Reserve, South West Region",
+        "oneLineFlavor": "Forest honey, tamarind, and dark plum sweetness.",
+        "altitude": "1,650 - 2,100 m",
+        "process": "Natural & Washed",
+        "lastUpdatedLabel": "December 1, 2026",
+        "summary": "Recognized as the botanical birthplace of Coffea arabica, Kaffa's shaded cloud forests host wild and semi-forest heirloom trees with rich genetic diversity. Partner cooperatives in Bonga and Gimbo harvest ripe cherries selectively for expressive plum, honey, and herbal complexity.",
+        "specs": {
+          "altitude": "1,650 - 2,100 m",
+          "process": "Natural & Washed",
+          "typicalGrade": "Grade 1, Grade 2 (Washed); Grade 1, Grade 3 (Natural)",
+          "screenSize": "Screen 14 - 16",
+          "moisture": "10.6% - 11.5%",
+          "harvestSeason": "November - January",
+          "packaging": "60 kg jute bags with GrainPro or Ecotact liner"
+        },
+        "flavorNotes": ["Wildflower honey", "Dark plum", "Tamarind", "Cocoa nib", "Sweet herbal"],
+        "faqs": [
+          {
+            "question": "Are Kaffa lots harvested from wild forest coffee trees?",
+            "answer": "Most Kaffa lots come from semi-forest and garden smallholder plots within and around the Kaffa Biosphere zone, managed without synthetic inputs."
+          },
+          {
+            "question": "What documentation accompanies Kaffa forest-grown lots for EU buyers?",
+            "answer": "We assemble farm-group GPS polygon records and cooperative delivery receipts supporting European deforestation-free due diligence filings."
+          },
+          {
+            "question": "Which roast profile suits Kaffa natural micro-lots best?",
+            "answer": "A medium-light to medium development curve preserves Kaffa's plum and forest-honey sweetness while smoothing out wild botanical aromatics."
+          }
+        ]
+      },
+      "nekemte": {
+        "name": "Nekemte",
+        "region": "East Wollega Zone, Western Oromia",
+        "oneLineFlavor": "Toasted hazelnut, mandarin peel, and clean cocoa.",
+        "altitude": "1,600 - 2,050 m",
+        "process": "Natural & Washed",
+        "lastUpdatedLabel": "December 1, 2026",
+        "summary": "From the rolling hills of Wollega in western Ethiopia, Nekemte bridges fruity highland character with sturdy chocolate structure. Known for bold, elongated beans and vibrant citrus-fruit undertones, Nekemte excels in both single-origin filter offerings and balanced milk-beverage blends.",
+        "specs": {
+          "altitude": "1,600 - 2,050 m",
+          "process": "Natural & Washed",
+          "typicalGrade": "Grade 1, Grade 3, Grade 4 (Natural); Grade 2 (Washed)",
+          "screenSize": "Screen 15 - 18",
+          "moisture": "10.5% - 11.5%",
+          "harvestSeason": "November - February",
+          "packaging": "60 kg jute bags with optional hermetic inner liner"
+        },
+        "flavorNotes": ["Mandarin peel", "Toasted hazelnut", "Cacao", "Ripe apricot", "Molasses"],
+        "faqs": [
+          {
+            "question": "How does Nekemte compare to Harrar in natural processing?",
+            "answer": "Both produce bold, long-shaped natural beans, though Nekemte generally shows brighter citrus-stone-fruit lift and hazelnut smoothness compared to Harrar's heavier wild-berry spice."
+          },
+          {
+            "question": "Are large-screen Nekemte grades available for drum roasters?",
+            "answer": "Yes. Wollega cultivars naturally screen toward 15-18, giving uniform heat transfer in classic cast-iron drum roasters."
+          },
+          {
+            "question": "When can buyers request new-crop Nekemte offer samples?",
+            "answer": "Fresh-crop Nekemte offer samples typically become available from our Addis Ababa cupping lab starting in mid-January."
+          }
+        ]
+      }
+    }
+  },
+  "faqItems": [
+    {
+      "topic": "Minimum order",
+      "question": "What is the minimum order quantity for green coffee exports?",
+      "answer": "Our standard export minimum is one 20ft dry container, equivalent to about 19.2 metric tons (320 x 60 kg bags). Multiple grades or origins from overlapping harvest windows can be consolidated into a single container on request."
+    },
+    {
+      "topic": "Samples",
+      "question": "How do offer samples and pre-shipment samples work?",
+      "answer": "We dispatch vacuum-sealed 300 g green offer samples from Addis Ababa via express courier so your cupping team can evaluate lots before signing a contract. Once contracted lots finish dry milling, a pre-shipment sample is drawn from the packed lot for final sign-off."
+    },
+    {
+      "topic": "Payment terms",
+      "question": "What payment terms are available for export contracts?",
+      "answer": "Standard payment options include Irrevocable Letter of Credit (L/C at sight), Cash Against Documents (CAD) for established importers, or advance deposit plus balance against shipping document copies as agreed in the sales contract."
+    },
+    {
+      "topic": "Incoterms",
+      "question": "Which Incoterms do you support for Ethiopian shipments?",
+      "answer": "We primarily contract on FOB Djibouti terms, where we manage inland Ethiopian transport, customs clearance, and vessel loading in Djibouti. We also quote CIF to major destination ports in Europe, North America, East Asia, and the Middle East."
+    },
+    {
+      "topic": "Lead time",
+      "question": "What is the typical lead time from approval to shipment?",
+      "answer": "After sample approval and contract confirmation, dry milling, color sorting, export clearance, and overland transit to Djibouti typically take 2 to 4 weeks before vessel sailing, depending on seasonal port schedules."
+    },
+    {
+      "topic": "Documents",
+      "question": "Which export documents are provided with each shipment?",
+      "answer": "Every shipment set includes a Commercial Invoice, Packing List, Bill of Lading, Certificate of Origin, Phytosanitary Certificate, Weight and Quality Certificate, and lot-level traceability records when requested."
+    },
+    {
+      "topic": "Packaging",
+      "question": "How are green coffee lots packed for ocean transit?",
+      "answer": "Green coffee is packed in food-grade 60 kg jute bags, with optional hermetic inner liners (GrainPro or Ecotact) to protect moisture stability and aromatics. Specialty micro-lots can also be packed in 30 kg vacuum cartons."
+    },
+    {
+      "topic": "Quality claims",
+      "question": "How are arrival weight discrepancies or quality claims addressed?",
+      "answer": "All lots ship against approved pre-shipment samples and independent port weight tallies. Should an arrival discrepancy arise, buyers notify our export desk within 14 days of discharge with port survey reports and drawn samples for joint resolution."
+    },
+    {
+      "topic": "Mixed containers",
+      "question": "Can we mix different Ethiopian origins or grades in one 20ft container?",
+      "answer": "Yes. Buyers frequently combine 2 to 4 lot marks inside a single 20ft container, provided the lots share compatible milling and Djibouti dispatch dates. Each lot mark is bagged, stenciled, and listed separately on the Packing List."
+    },
+    {
+      "topic": "Crop calendar",
+      "question": "When does fresh-crop Ethiopian coffee become available for booking?",
+      "answer": "Main harvest picking runs from October through January. First washed new-crop offer samples typically arrive in January, with natural lots following in February and peak export loading continuing from February through August."
+    },
+    {
+      "topic": "Sample weights",
+      "question": "What sample weights can we order for cupping and roast trials?",
+      "answer": "Standard evaluation samples range from 250 g to 1 kg per lot depending on your sample roaster batch size. Express air courier dispatch from Addis Ababa normally reaches destination roasteries within 3 to 5 business days."
+    },
+    {
+      "topic": "Moisture & water activity",
+      "question": "What moisture range do you target before bagging export lots?",
+      "answer": "Export lots are milled and rested to sit between 10.5% and 11.5% moisture content, verified on calibrated moisture meters at our Addis Ababa lab before packing into lined or unlined jute bags."
+    },
+    {
+      "topic": "EU deforestation data",
+      "question": "What geolocation and traceability files can you supply for EU importers?",
+      "answer": "Where station-level mapping is recorded, we can prepare lot delivery summaries alongside coordinate or polygon reference files on request so European buyers can organize their internal due diligence records."
+    },
+    {
+      "topic": "Roasted supply",
+      "question": "Do you export roasted and ground Ethiopian coffee alongside green lots?",
+      "answer": "Yes. For wholesale and private-label partners requiring origin-roasted shipments, we coordinate batch roasting, degassing valve pouches, and air or consolidated sea dispatch against agreed minimum batch volumes."
+    },
+    {
+      "topic": "Forward contracts",
+      "question": "Can roasters lock in forward allocations ahead of dry milling?",
+      "answer": "Yes. Importers can reserve washing station allocations early in the harvest season subject to final approval of the pre-shipment sample once milling is completed in Addis Ababa."
+    }
+  ],
+  "pages": {
+    "home": {
+      "metaTitle": "Ethiopian Green Coffee Exporter | Buna Ridge",
+      "metaDescription": "Ethiopian washed and natural green coffee exporter from farm to Djibouti port. Request offer samples and FOB or CIF container quotes."
+    },
+    "about": {
+      "eyebrow": "Company Profile",
+      "metaTitle": "About Our Export House",
+      "metaDescription": "Meet Buna Ridge Coffee Export in Addis Ababa. Traceable highland sourcing, dry milling, lab cupping, and Djibouti container loading.",
+      "title": "Ethiopian highland sourcing, disciplined dry milling, and clear export execution.",
+      "intro": "Buna Ridge Coffee Export connects washing stations across southern and western Ethiopia with international roasters and green coffee importers. Operating from Addis Ababa, our team manages cup verification, hermetic bagging, and container loading to Djibouti on transparent commercial terms.",
+      "storyEyebrow": "Our Story",
+      "storyHeading": "Built around traceability from washing station to Djibouti port",
+      "storyParagraphs": [
+        "Every harvest season between October and January, we work directly alongside partner washing stations and smallholder cooperatives in Sidamo, Guji, Yirgacheffe, Limu, Kaffa, Jimma, Harrar, and Nekemte. Parchment and sun-dried cherry lots are tagged by station and delivery window before moving inland for dry hulling.",
+        "At our Addis Ababa milling and cupping facility, each lot is gravity-cleaned, color-sorted, and tested for moisture stability and cup score before an export offer is issued. Buyers evaluate vacuum-sealed green offer samples first and receive a matched pre-shipment sample drawn from the packed container lot prior to sailing.",
+        "Whether structuring a single 20ft mixed container for an independent roastery or a multi-container forward program for an importer, our export desk commits to honest screen counts, clean shipping sets, and prompt communication through discharge."
+      ],
+      "asideEyebrow": "Export Snapshot (Sample)",
+      "asideHeading": "Operational pillars",
+      "pillars": [
+        {
+          "label": "Primary export corridors",
+          "value": "Addis Ababa dry mill to Port of Djibouti (rail and road haulage)"
+        },
+        {
+          "label": "Core coffee types",
+          "value": "Washed & Natural Arabica Grades 1-5 plus wholesale roasted programs"
+        },
+        {
+          "label": "Sample policy",
+          "value": "Offer samples (250 g - 1 kg) before contract; pre-shipment verification before loading"
+        },
+        {
+          "label": "Standard MOQ",
+          "value": "1 x 20ft container (about 19.2 t / 320 x 60 kg bags), mixed marks supported"
+        }
+      ],
+      "teamEyebrow": "Export Desk Team (Placeholders)",
+      "teamHeading": "Key operational contacts",
+      "teamIntro": "Representative role structure for our demo export house covering sourcing, quality control, and logistics coordination.",
+      "teamMembers": [
+        {
+          "initials": "DA",
+          "name": "Dawit Abebe (Sample)",
+          "role": "Export Managing Director",
+          "focus": "Oversees supplier contracts, Addis Ababa dry-mill scheduling, and buyer allocations."
+        },
+        {
+          "initials": "MS",
+          "name": "Mekdes Solomon (Sample)",
+          "role": "Head of Quality & Cupping Lab",
+          "focus": "Leads green defect grading, moisture verification, and pre-shipment cupping panels."
+        },
+        {
+          "initials": "TB",
+          "name": "Tadesse Bekele (Sample)",
+          "role": "Origin Sourcing Lead",
+          "focus": "Coordinates cherry separation and drying bed schedules across partner highland stations."
+        },
+        {
+          "initials": "HG",
+          "name": "Hanna Girma (Sample)",
+          "role": "Logistics & Export Documentation",
+          "focus": "Manages Djibouti port booking, customs clearance, phytosanitary certificates, and EUDR files."
+        }
+      ],
+      "bottomHeading": "Explore origins, grading standards, and paperwork",
+      "bottomBody": "Review regional flavor profiles, inspect sample compliance templates, or move directly to an export quote request.",
+      "originsLink": "Ethiopian Origins",
+      "trustLink": "Trust & Documents"
+    },
+    "greenCoffee": {
+      "eyebrow": "Export Portfolio",
+      "metaTitle": "Ethiopian Green Coffee Grades",
+      "metaDescription": "Washed Grade 1-2 and natural Grade 1-5 Ethiopian green coffee specs, hermetic GrainPro liners, and wholesale origin-roasted supply.",
+      "title": "Ethiopian green coffee grades and wholesale roast supply.",
+      "intro": "We export washed Grade 1-2 lots alongside sun-dried natural Grade 1-5 allocations from Ethiopia's major coffee zones, milled and sorted in Addis Ababa. Alongside raw green containers, we prepare origin-roasted whole bean and ground coffee packs for wholesale and private-label partners.",
+      "matrixEyebrow": "Grade Matrix (Sample Specifications)",
+      "matrixHeading": "Washed & natural Arabica export grades",
+      "matrixIntro": "Every lot passes through pre-cleaners, destoners, density tables, and optical color sorters prior to final lab moisture verification and sample draw.",
+      "matrixCols": {
+        "grade": "Grade & Type",
+        "process": "Processing",
+        "defects": "Defect Benchmark",
+        "screen": "Screen",
+        "moisture": "Moisture",
+        "application": "Typical Use"
+      },
+      "gradeRows": [
+        {
+          "grade": "Grade 1 (Washed)",
+          "process": "Wet fermented, washed, raised-bed dried",
+          "defects": "0 - 3 defects per 300 g (sample benchmark)",
+          "screen": "14 - 16",
+          "moisture": "10.5% - 11.4%",
+          "application": "Single-origin filter & floral espresso"
+        },
+        {
+          "grade": "Grade 1 (Natural)",
+          "process": "Whole cherry dried 18 - 24 days on raised tables",
+          "defects": "0 - 3 defects per 300 g (sample benchmark)",
+          "screen": "14 - 16",
+          "moisture": "10.4% - 11.3%",
+          "application": "Specialty fruit-forward filter & single-origin"
+        },
+        {
+          "grade": "Grade 2 (Washed)",
+          "process": "Wet fermented & channel washed",
+          "defects": "4 - 12 defects per 300 g (sample benchmark)",
+          "screen": "14 - 17",
+          "moisture": "10.5% - 11.5%",
+          "application": "All-day washed single origin & bright espresso blends"
+        },
+        {
+          "grade": "Grade 3 & 4 (Natural)",
+          "process": "Sun-dried cherry, color-sorted & gravity-cleaned",
+          "defects": "13 - 45 defects per 300 g (sample benchmark)",
+          "screen": "14 - 18",
+          "moisture": "10.5% - 11.8%",
+          "application": "Commercial roasts, mocha & espresso base blends"
+        },
+        {
+          "grade": "Grade 5 (Natural)",
+          "process": "Sun-dried bulk regional parchment & cherry",
+          "defects": "46+ defects cleaned to contract tolerance",
+          "screen": "14+",
+          "moisture": "Under 12.0%",
+          "application": "High-volume industrial roasting & dark espresso blends"
+        }
+      ],
+      "packagingEyebrow": "Packaging Options",
+      "packagingHeading": "Green bean export bags & liners",
+      "packagingItems": [
+        {
+          "title": "60 kg food-grade jute bags:",
+          "text": "Standard export packing (320 bags / ~19.2 MT per 20ft dry container)."
+        },
+        {
+          "title": "GrainPro or Ecotact hermetic liners:",
+          "text": "Recommended on all Grade 1 & Grade 2 washed and natural specialty lots to lock in moisture and cup freshness during sea transit."
+        },
+        {
+          "title": "30 kg vacuum-sealed cartons:",
+          "text": "Available on request for high-cupping micro-lot programs and split container allocations."
+        }
+      ],
+      "packagingLink": "Review shipping containers & Incoterms",
+      "roastedEyebrow": "Roasted & Ground Wholesale",
+      "roastedHeading": "Origin-roasted private label & hospitality supply",
+      "roastedIntro": "In addition to container-load green Arabica, our Addis Ababa roasting line supplies freshly roasted whole bean and ground Ethiopian single-origin coffees for hospitality groups, retailers, and regional private-label importers.",
+      "roastedBullets": [
+        "Light, medium, or traditional dark roast curves calibrated to buyer samples.",
+        "One-way degassing valve pouches in 250 g, 500 g, and 1 kg wholesale formats.",
+        "Air-freight dispatch for peak freshness or LCL/FCL sea consolidation."
+      ],
+      "roastedCta": "Request wholesale roast pricing",
+      "activeLotsEyebrow": "Active Offer Board (Sample)",
+      "activeLotsHeading": "Sample lots ready to cup",
+      "browseAllOrigins": "Browse all 8 Ethiopian origins",
+      "cropPrefix": "Crop",
+      "cupPrefix": "Cup"
+    },
+    "origins": {
+      "eyebrow": "Growing Regions",
+      "metaTitle": "Ethiopian Coffee Origins",
+      "metaDescription": "Compare all eight Ethiopian coffee origins from Yirgacheffe and Guji to Harrar and Kaffa by altitude, process, harvest season, and cup profile.",
+      "title": "Ethiopian coffee origins we source and export.",
+      "intro": "We supply traceable washed and natural Arabica green coffee from eight core Ethiopian producing regions, ranging from floral high-altitude Gedeo and Guji highlands to sun-dried Harrar and forest-grown Kaffa. Review cup profiles, altitude bands, and harvest calendars below or open an individual origin sheet for full lot specifications.",
+      "lastUpdatedLabel": "December 1, 2026",
+      "directoryEyebrow": "Regional Directory",
+      "directoryHeading": "Explore all eight producing zones",
+      "tableEyebrow": "Comparison Table (Sample Specs)",
+      "tableHeading": "Origin altitude, screen size & harvest schedule",
+      "tableCols": {
+        "origin": "Origin",
+        "altitude": "Altitude",
+        "process": "Process",
+        "screen": "Screen Size",
+        "harvest": "Harvest Window",
+        "profile": "Profile"
+      },
+      "viewSpecSheet": "View spec sheet",
+      "compareGradesCta": "Compare Grades 1-5 Specs",
+      "readJournalCta": "Read Origin Journal"
+    },
+    "originDetail": {
+      "eyebrow": "Origin Profile",
+      "metaTitleFallback": "Regional Origin Profile",
+      "metaDescriptionFallback": "Detailed harvest schedule, varietal profile, and export container readiness for Ethiopian green coffee.",
+      "titleSuffix": "Green Coffee",
+      "requestSampleBtn": "Request a Sample",
+      "specSheetHeading": "Origin Spec Sheet",
+      "flavorNotesHeading": "Flavor Notes",
+      "flavorNotesIntroPrefix": "Typical cupping attributes observed across well-sorted",
+      "flavorNotesIntroSuffix": "export lots:",
+      "faqHeadingSuffix": "Sourcing FAQ",
+      "relatedOriginsHeading": "Related Ethiopian Origins",
+      "relatedNotesHeading": "Related Field Notes"
+    },
+    "requestQuote": {
+      "eyebrow": "Commercial Inquiry",
+      "metaTitle": "Request an Export Quote",
+      "metaDescription": "Request FOB Djibouti or CIF export quotes for washed and natural Ethiopian green coffee lots, mixed containers, and 60 kg jute packing.",
+      "title": "Request an FOB or CIF green coffee export quote.",
+      "intro": "Provide your target Ethiopian origin, processing preference, estimated container volume, and destination port. Our Addis Ababa commercial desk responds with current offer sheets, milling schedules, and sample availability.",
+      "secondaryCta": "Need a sample first? Order green samples",
+      "checklistEyebrow": "Commercial Desk Checklist",
+      "checklistHeading": "What helps us quote faster",
+      "checklistItems": [
+        {
+          "title": "Preferred Incoterms:",
+          "text": "Indicate FOB Djibouti or CIF to your discharge port."
+        },
+        {
+          "title": "Bagging specification:",
+          "text": "Standard 60 kg jute bags, GrainPro/Ecotact inner liners, or 30 kg vacuum cartons."
+        },
+        {
+          "title": "Mixed container marks:",
+          "text": "Note if you plan to combine 2 to 4 Ethiopian grades inside a single 20ft container."
+        }
+      ],
+      "directContactsHeading": "Direct Export Contacts",
+      "incotermsGuide": "Incoterms Guide",
+      "lotInquiryTemplate": "Lot inquiry for {lotId} ({origin} {process}, {grade}, Crop {cropYear}). Please send FOB Djibouti offer details.",
+      "lotRefInquiryTemplate": "Inquiry regarding lot reference {lotRef}.",
+      "originMarketInquiryTemplate": "Inquiry for {originName} green coffee destined for {market}."
+    },
+    "sampleRequest": {
+      "eyebrow": "Pre-Shipment Evaluation",
+      "metaTitle": "Request Green Coffee Samples",
+      "metaDescription": "Order 250 g to 1 kg vacuum-sealed Ethiopian green coffee offer samples via DHL or FedEx from our Addis Ababa cupping lab.",
+      "title": "Order green coffee offer samples before signing a contract.",
+      "intro": "Our Addis Ababa quality lab dispatches vacuum-sealed 250 g to 1 kg green samples via express air courier so your roasting team can evaluate moisture, screen uniformity, and cup profile firsthand. Pre-shipment samples follow once contracted lots finish dry milling.",
+      "cta": "Ready for container pricing? Request a Quote",
+      "howItWorksEyebrow": "How Sample Dispatch Works",
+      "howItWorksHeading": "Offer & pre-shipment sample terms",
+      "terms": [
+        {
+          "title": "Standard pouch sizes (250 g - 1 kg)",
+          "text": "Select 250 g or 300 g for fluid-bed sample roasters, or 500 g to 1 kg for extended cupping tables and small-drum curve trials."
+        },
+        {
+          "title": "Express courier dispatch",
+          "text": "Samples leave Addis Ababa via DHL Express or FedEx Priority (3 to 5 business days indicative transit). Buyers may also furnish their own courier account number."
+        },
+        {
+          "title": "Lot reservation window",
+          "text": "While samples are in transit, we communicate current container balance so you can cup and confirm before allocation closes."
+        }
+      ],
+      "compareGradesLink": "Compare green coffee grades & defect specs",
+      "exploreOriginsLink": "Explore Ethiopian origins & harvest seasons"
+    },
+    "trust": {
+      "eyebrow": "Verification & Quality",
+      "metaTitle": "Quality Control & Paperwork",
+      "metaDescription": "Inspect sample Ethiopian green coffee export documents, lab moisture checks, pre-shipment cupping, and four-step quality verification.",
+      "title": "Quality control, traceability records, and sample paperwork.",
+      "intro": "Every exported container relies on verifiable paperwork as much as clean cup quality. Below are generic sample previews of our trade document templates alongside the four verification checks used before vessel departure.",
+      "primaryCta": "Review EU Deforestation Rules Readiness",
+      "templatesEyebrow": "Sample Templates",
+      "templatesHeading": "Standard export document previews",
+      "templatesIntro": "Illustrative document cards displayed for demonstration. Contracted shipments receive transaction-specific certificates matching the booked lot mark.",
+      "verificationEyebrow": "Quality Verification",
+      "verificationHeading": "How every shipment is verified",
+      "verificationSteps": [
+        {
+          "number": "01",
+          "title": "Lot tagging at origin",
+          "description": "Parchment and sun-dried cherry lots are logged by washing station, harvest week, and drying table group prior to Addis Ababa hulling."
+        },
+        {
+          "number": "02",
+          "title": "Dry-mill physical inspection",
+          "description": "Moisture checks (10.5% - 11.5%), screen distribution grading, and optical color sorting are logged against the offered contract grade."
+        },
+        {
+          "number": "03",
+          "title": "Dual sample verification",
+          "description": "Roasters evaluate an offer sample first, followed by a sealed pre-shipment sample drawn from bags packed specifically for container loading."
+        },
+        {
+          "number": "04",
+          "title": "Pre-sailing paperwork pack",
+          "description": "Commercial invoice, packing list, certificate of origin, phytosanitary record, and independent port weight checks are verified before release."
+        }
+      ],
+      "shippingLink": "Shipping & Document Checklist",
+      "eudrLink": "EU Deforestation Rules Readiness"
+    },
+    "eudr": {
+      "eyebrow": "Regulatory Readiness",
+      "metaTitle": "EU Deforestation Readiness",
+      "metaDescription": "Understand EU deforestation rules for coffee imports and review what origin traceability and geolocation data Buna Ridge prepares on request.",
+      "breadcrumbLabel": "EU Deforestation Rules Readiness",
+      "title": "EU deforestation rules: what they ask and what data we can provide.",
+      "intro": "The European Union deforestation regulation asks importers placing green coffee onto the EU market to organize due diligence files linking lots back to producing plots. Buna Ridge Coffee Export prepares structured origin records and geolocation data on request to support buyers conducting their own import assessments.",
+      "lastUpdatedLabel": "December 1, 2026",
+      "primaryCta": "Discuss lot traceability in an RFQ",
+      "secondaryCta": "View sample documents",
+      "overviewEyebrow": "Plain Overview",
+      "overviewHeading": "Understanding buyer documentation needs",
+      "overviewParagraphs": [
+        "For green coffee imports entering the European Union, buyers are typically asked to maintain lot-level traceability showing the country of production, plot geolocation coordinates (or polygons for plots above four hectares), and harvest timeframe records prior to filing customs due diligence statements.",
+        "In Ethiopia, coffee production predominantly comes from millions of smallholder gardens delivering cherries to regional washing stations. Mapping coverage varies by district, cooperative program, and harvest year, so exact data availability depends on which station or export lot is selected.",
+        "To avoid blanket claims, Buna Ridge clearly states upfront on every offer sheet which lots include recorded coordinate files and which lots carry standard washing-station traceability only. Final import due diligence obligations and regulatory submissions remain the responsibility of the importing buyer."
+      ],
+      "asideEyebrow": "Sample Scope Notice",
+      "asideHeading": "Important context",
+      "asideBullets": [
+        "All descriptions on this page reflect demo capabilities and illustrative export workflows.",
+        "Buna Ridge Coffee Export does not issue legal opinions or third-party regulatory certifications.",
+        "Available coordinate files are shared alongside specific lot offers for buyer verification prior to contracting."
+      ],
+      "tableHeading": "Traceability data specification table",
+      "tableCols": {
+        "element": "Record Element",
+        "format": "Data Format",
+        "availability": "Availability"
+      },
+      "dataRows": [
+        {
+          "field": "Origin & partner station summary",
+          "format": "Structured offer sheet + invoice lot mark",
+          "availability": "Standard across exported lots"
+        },
+        {
+          "field": "Geolocation coordinate records",
+          "format": "WGS84 coordinate points or plot polygons",
+          "availability": "Prepared on request where station mapping is logged"
+        },
+        {
+          "field": "Lot segregation workflow",
+          "format": "Washing station delivery logs & mill batch numbers",
+          "availability": "Standard for separated specialty lots"
+        },
+        {
+          "field": "Buyer due diligence package",
+          "format": "Shipment traceability summary bundle",
+          "availability": "Compiled per export contract upon request"
+        }
+      ],
+      "browseOriginsLink": "Browse Ethiopian Origins",
+      "readJournalLink": "Read Origin Journal"
+    },
+    "shippingIncoterms": {
+      "eyebrow": "Export Logistics",
+      "metaTitle": "Shipping & Incoterms Guide",
+      "metaDescription": "Guide to FOB Djibouti and CIF green coffee shipping, 20ft container capacities, 60 kg jute bags, GrainPro liners, and export documents.",
+      "title": "FOB Djibouti, CIF terms, container loads, and export paperwork.",
+      "intro": "Because Ethiopia is landlocked, nearly all containerized green coffee exports sail through the Port of Djibouti. We structure contracts primarily on FOB Djibouti or CIF destination port terms, handling overland haulage, customs clearance, and complete shipping documentation.",
+      "fobEyebrow": "Primary Incoterm",
+      "fobHeading": "FOB Djibouti",
+      "fobBody": "Buna Ridge pays for dry milling, bagging, Addis Ababa customs inspection, inland transport to Djibouti, and loading onto the buyer's nominated vessel. Ocean freight, marine insurance, and destination port charges rest with the importer, giving established freight buyers full control over shipping line selection.",
+      "cifEyebrow": "Alternative Incoterm",
+      "cifHeading": "CIF Destination Port",
+      "cifBody": "When requested, our logistics desk secures container vessel space and marine insurance through to major European, Middle Eastern, Asian, or North American discharge ports, issuing a single landed ocean-freight quotation alongside your green coffee contract.",
+      "containersHeading": "Container Sizes & Bag Types",
+      "containerCols": {
+        "format": "Format",
+        "notes": "Capacity / Notes"
+      },
+      "containerRows": [
+        {
+          "format": "20ft Dry Container (FCL)",
+          "notes": "Standard coffee container: 320 x 60 kg bags (~19.2 metric tons)"
+        },
+        {
+          "format": "40ft Dry Container",
+          "notes": "Subject to road weight limits; typically contracted as dual 20ft FCL units for Ethiopian inland haulage"
+        },
+        {
+          "format": "60 kg Jute + Hermetic Liner",
+          "notes": "Food-grade jute bag with optional GrainPro or Ecotact inner barrier liner"
+        },
+        {
+          "format": "30 kg Vacuum Cartons",
+          "notes": "Two 15 kg vacuum blocks inside heavy corrugated cartons for micro-lots"
+        }
+      ],
+      "docsHeading": "Standard Export Document Set",
+      "docsIntro": "Scanned copies are emailed upon vessel sailing, followed by couriered originals or bank presentation under L/C or CAD terms:",
+      "exportDocs": [
+        "Commercial Invoice & Proforma Contract",
+        "Detailed Packing List (by lot mark and bag count)",
+        "Clean On-Board Bill of Lading (or Sea Waybill)",
+        "Certificate of Origin",
+        "Phytosanitary Certificate issued prior to vessel sailing",
+        "Weight and Quality Certificate from Djibouti / pre-shipment inspection",
+        "Lot traceability summary and optional geolocation files on request"
+      ],
+      "timelineHeading": "Indicative Shipment Timeline",
+      "timelineIntro": "Actual transit days depend on seasonal harvest volume, dry-mill queue, and Red Sea carrier schedules.",
+      "timelineCols": {
+        "milestone": "Milestone",
+        "window": "Indicative Window",
+        "notes": "Operational Notes"
+      },
+      "timelineRows": [
+        {
+          "stage": "Offer sample cupping & buyer approval",
+          "duration": "Days 1 - 10 (indicative)",
+          "notes": "Depends on express courier transit and roastery cupping schedule."
+        },
+        {
+          "stage": "Sales contract & payment instrument setup",
+          "duration": "Days 11 - 15 (indicative)",
+          "notes": "L/C opening or agreed advance deposit confirmed."
+        },
+        {
+          "stage": "Dry milling, color sorting & hermetic bagging",
+          "duration": "7 - 12 days (indicative)",
+          "notes": "Pre-shipment sample drawn once bags are stenciled and sealed."
+        },
+        {
+          "stage": "Customs clearance & inland haulage to Djibouti",
+          "duration": "5 - 8 days (indicative)",
+          "notes": "Addis Ababa export inspection and overland rail/truck transit."
+        },
+        {
+          "stage": "Vessel loading & original document courier",
+          "duration": "3 - 5 days post-gate-in (indicative)",
+          "notes": "Ocean transit time varies by destination port and shipping line."
+        }
+      ],
+      "primaryCta": "Request Freight & Coffee Quote",
+      "docsLink": "View Sample Documents",
+      "faqLink": "Read Buyer FAQ"
+    },
+    "faq": {
+      "eyebrow": "Importer Reference",
+      "metaTitle": "Importer & Roaster FAQ",
+      "metaDescription": "Answers to 15 buyer questions on MOQs, mixed containers, offer samples, FOB Djibouti Incoterms, export paperwork, and moisture targets.",
+      "title": "Importer & roaster frequently asked questions.",
+      "intro": "Browse 15 practical procurement answers covering minimum container quantities, mixed lot bookings, and green coffee sample dispatch. We also detail Incoterms, export paperwork, moisture targets, and quality claim resolution.",
+      "contactBtn": "Contact Addis Ababa Desk",
+      "shippingLink": "Shipping & Incoterms",
+      "eudrLink": "EU Deforestation Readiness"
+    },
+    "blog": {
+      "eyebrow": "Origin Journal",
+      "metaTitle": "Field Notes & Coffee Journal",
+      "metaDescription": "Field briefings on Ethiopian coffee grading, washed versus natural processing, and direct green coffee container procurement from Addis Ababa.",
+      "title": "Field notes, grading standards, and buyer guidance.",
+      "intro": "Technical briefings from our Addis Ababa cupping lab and export logistics desk covering defect grading, processing methods, and seasonal booking windows. Each guide summarizes practical procurement benchmarks for international coffee roasters and importers.",
+      "lastUpdatedLabel": "December 1, 2026",
+      "latestHeading": "Latest Procurement Briefings",
+      "featuredOriginsHeading": "Featured Ethiopian Origins"
+    },
+    "blogDetail": {
+      "eyebrow": "Journal Article",
+      "metaTitleFallback": "Export Briefing",
+      "metaDescriptionFallback": "Field observations and practical procurement guidance from our Addis Ababa coffee export desk.",
+      "relatedNotesHeading": "Related Field Notes",
+      "relatedOriginsHeading": "Related Ethiopian Origins",
+      "readBriefing": "Read briefing"
+    },
+    "contact": {
+      "eyebrow": "Addis Ababa Office",
+      "metaTitle": "Contact Export Desk",
+      "metaDescription": "Contact Buna Ridge Coffee Export in Addis Ababa by phone, email, or WhatsApp for new-crop allocations, cupping samples, and quotes.",
+      "title": "Speak directly with our Addis Ababa export desk.",
+      "intro": "Contact our Addis Ababa commercial team to book new-crop Ethiopian allocations, arrange couriered green samples, or check vessel loading windows through Djibouti. Our export desk responds promptly across email, telephone, and WhatsApp.",
+      "secondaryCta": "Shipping & Incoterms",
+      "hqEyebrow": "Addis Ababa Headquarters (Demo)",
+      "hqHeading": "Direct contact channels",
+      "officeLabel": "Export Office & Cupping Lab",
+      "officePrefix": "Bole Sub-City,",
+      "phoneLabel": "Telephone",
+      "emailLabel": "Trade Desk Email",
+      "hoursLabel": "Desk Hours (EAT / UTC+3)",
+      "whatsappBtn": "Message on WhatsApp",
+      "faqLink": "Buyer FAQ"
+    },
+    "privacy": {
+      "eyebrow": "Legal Notice",
+      "metaTitle": "Privacy Policy",
+      "metaDescription": "Privacy notice explaining how Buna Ridge Coffee Export handles commercial RFQ details, green sample courier addresses, and inquiries.",
+      "title": "Privacy policy for trade and sample inquiries.",
+      "intro": "Buna Ridge Coffee Export respects the confidentiality of importer, roaster, and partner contact information. This notice outlines what details we collect through quotation and sample request forms on this demonstration site and how they are handled.",
+      "cta": "Contact Export Desk",
+      "sections": [
+        {
+          "heading": "1. Information you submit",
+          "body": "When you complete a Request for Quotation or Green Sample Request form, you provide business contact fields including your name, roastery or importer company, work email address, destination country, courier delivery address, and lot preferences."
+        },
+        {
+          "heading": "2. How we use inquiry data",
+          "body": "Submitted details are used solely to prepare coffee pricing offers, arrange green sample courier dispatch from Addis Ababa, coordinate shipment paperwork, and respond to commercial correspondence. We do not sell, rent, or distribute buyer contact lists to third-party marketing brokers."
+        },
+        {
+          "heading": "3. Demonstration environment notice",
+          "body": "Buna Ridge Coffee Export is presented here as a demonstration exporter site with sample lot sheets and sample form endpoints for trade preview evaluation."
+        },
+        {
+          "heading": "4. Access and deletion requests",
+          "body": "Importers or partners may request updates or removal of inquiry correspondence at any time by writing to info@bunaridge.example."
+        }
+      ],
+      "termsLink": "Terms of Trade"
+    },
+    "terms": {
+      "eyebrow": "Legal Notice",
+      "metaTitle": "Terms of Trade & Use",
+      "metaDescription": "Commercial trade terms, non-binding lot sheet disclaimers, pre-shipment sample precedence, and timeline conditions for green coffee offers.",
+      "title": "Terms of trade and demonstration website use.",
+      "intro": "All coffee descriptions, lot availability tables, and indicative shipment schedules displayed on this site serve as preliminary commercial information. Signed sales contracts and Incoterms schedules govern every physical green coffee export transaction.",
+      "cta": "View Shipping & Incoterms",
+      "sections": [
+        {
+          "heading": "1. Indicative offers and availability",
+          "body": "Current lot tables, cupping notes, and crop timelines reflect representative seasonal supply and remain subject to final confirmation at contract signing. Submitting an online Request for Quotation does not create a binding reservation or fixed price commitment until a countersigned proforma contract is issued."
+        },
+        {
+          "heading": "2. Samples and contract precedence",
+          "body": "Offer samples guide lot selection, while pre-shipment samples drawn after dry milling establish final cup and physical benchmark approval prior to Djibouti port loading. Written export contracts, agreed payment terms (L/C or CAD), and applicable trade rules take precedence over general website summaries."
+        },
+        {
+          "heading": "3. Timelines and logistics",
+          "body": "All milling, haulage, and sailing durations shown across the site are indicative ranges. Actual transit schedules depend on seasonal customs clearance, overland corridor traffic, and ocean carrier vessel bookings at Djibouti port."
+        },
+        {
+          "heading": "4. Sample brand disclaimer",
+          "body": "Buna Ridge Coffee Export is a fictional exporter brand created for demonstration purposes. Document previews carry sample watermarks and do not represent official licenses or regulatory filings."
+        }
+      ],
+      "privacyLink": "Privacy Policy",
+      "contactLink": "Contact Us"
+    },
+    "notFound": {
+      "title": "Page Not Found",
+      "description": "The requested page could not be located on this export portal.",
+      "returnHome": "Return to Home"
+    }
+  },
+  "about": {
+    "sectionAriaLabel": "About Buna Ridge Coffee Export",
+    "intro": {
+      "eyebrow": "About Us",
+      "heading": "From Ethiopian highlands to your roastery: traceable, tested, on time.",
+      "scrollPrompt": "Scroll to explore"
+    },
+    "cards": [
+      {
+        "eyebrow": "Who We Are",
+        "title": "Rooted in Ethiopian Coffee",
+        "text": "Partner farms and washing stations across Ethiopia's best coffee regions.",
+        "alt": "Ethiopian coffee washing station raised drying beds in the highlands"
+      },
+      {
+        "eyebrow": "What We Do",
+        "title": "Green Coffee, Lot by Lot",
+        "text": "Washed and natural Arabica, offered as individual lots with full specs.",
+        "alt": "Sorted Ethiopian green coffee beans inspected by individual lot"
+      },
+      {
+        "eyebrow": "How We Work",
+        "title": "Samples Before Contracts",
+        "text": "Every lot is cupped and graded. You approve a sample first.",
+        "alt": "Sample roasting and cupping spoons prepared for pre-contract approval"
+      },
+      {
+        "eyebrow": "Our Promise",
+        "title": "Clear, Documented, On Time",
+        "text": "Straight answers, complete export documents, and shipments when we said.",
+        "alt": "Packed 60 kg jute green coffee export bags ready for vessel loading"
+      }
+    ],
+    "navProgressAria": "Section card progress",
+    "jumpToCardLabel": "Jump to card",
+    "outro": {
+      "heading": "Let's source your next lot.",
+      "buttonLabel": "Request a Quote"
+    }
+  },
+  "services": {
+    "sectionLabel": "What We Supply",
+    "previewAriaLabel": "Upcoming services list",
+    "prevAriaLabel": "Previous service",
+    "nextAriaLabel": "Next service",
+    "progressAriaLabel": "Time until next service",
+    "switchToPrefix": "Switch to",
+    "services": [
+      {
+        "eyebrow": "Service 01",
+        "title": "Green Coffee Export",
+        "text": "Washed and natural Arabica lots, packed in 60 kg jute bags, FOB.",
+        "buttonLabel": "View details",
+        "alt": "Ethiopian washed and natural green coffee export lots packed in 60 kg jute bags"
+      },
+      {
+        "eyebrow": "Service 02",
+        "title": "Specialty Micro-Lots",
+        "text": "Small traceable lots with cupping notes for specialty roasters.",
+        "buttonLabel": "View details",
+        "alt": "Traceable Ethiopian specialty coffee micro-lots from highland origins"
+      },
+      {
+        "eyebrow": "Service 03",
+        "title": "Roasted & Ground Supply",
+        "text": "Roasted and ground coffee for wholesale and private label.",
+        "buttonLabel": "View details",
+        "alt": "Ethiopian roasted and ground coffee supply for wholesale buyers"
+      },
+      {
+        "eyebrow": "Service 04",
+        "title": "Private Label & Packaging",
+        "text": "Your brand, our packing: custom bags, liners and labelling.",
+        "buttonLabel": "View details",
+        "alt": "Custom coffee export bags, protective liners, and private label packaging"
+      },
+      {
+        "eyebrow": "Service 05",
+        "title": "Shipping & Export Documents",
+        "text": "Container loading, export documents and tracking, handled for you.",
+        "buttonLabel": "View details",
+        "alt": "Container loading, export documentation, and ocean freight tracking for coffee shipments"
+      },
+      {
+        "eyebrow": "Service 06",
+        "title": "Quality & Traceability",
+        "text": "Cupping, grading and lot records you can verify.",
+        "buttonLabel": "View details",
+        "alt": "Green coffee cupping, physical grading, and verifiable lot records"
+      }
+    ]
+  }
+}

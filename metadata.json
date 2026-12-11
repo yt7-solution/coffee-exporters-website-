@@ -1,0 +1,6 @@
+{
+  "name": "Buna Ridge Coffee Export",
+  "description": "Direct Ethiopian green coffee exporter serving international coffee importers and roasters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

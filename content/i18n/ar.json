@@ -1,0 +1,2254 @@
+{
+  "_reviewNotice": "REVIEW — جميع النصوص المترجمة مميزة بعلامة REVIEW لمراجعتها من قبل متحدث أصلي للغة العربية.",
+  "meta": {
+    "titleSuffix": "Buna Ridge Coffee Export",
+    "titleSuffix__review": "REVIEW",
+    "siteName": "Buna Ridge Coffee Export",
+    "siteName__review": "REVIEW",
+    "tagline": "بن إثيوبي أخضر من المرتفعات يتم تصديره مباشرة إلى المحامص والمستوردين الدوليين.",
+    "tagline__review": "REVIEW",
+    "siteDescription": "توفّر شركة Buna Ridge Coffee Export شحنات بن إثيوبي أخضر مغسولة ومجففة قابلة للتتبع من أديس أبابا إلى المستوردين حول العالم.",
+    "siteDescription__review": "REVIEW",
+    "demoNotice": "تصور تجريبي - محتوى نموذجي",
+    "demoNotice__review": "REVIEW",
+    "address": "أديس أبابا، إثيوبيا",
+    "address__review": "REVIEW",
+    "hoursValue": "الاثنين - الجمعة: 08:30 - 17:30 EAT · السبت: 09:00 - 13:00 EAT",
+    "hoursValue__review": "REVIEW"
+  },
+  "header": {
+    "skipToContent": "انتقل إلى المحتوى الرئيسي",
+    "skipToContent__review": "REVIEW",
+    "primaryNavLabel": "التنقل الرئيسي",
+    "primaryNavLabel__review": "REVIEW",
+    "languageSwitcherLabel": "اختيار اللغة",
+    "languageSwitcherLabel__review": "REVIEW",
+    "openMenuLabel": "فتح قائمة التنقل",
+    "openMenuLabel__review": "REVIEW",
+    "closeMenuLabel": "إغلاق قائمة التنقل",
+    "closeMenuLabel__review": "REVIEW",
+    "requestQuoteCta": "اطلب عرض سعر",
+    "requestQuoteCta__review": "REVIEW",
+    "logoAlt": "Buna Ridge Coffee Export — شعار مصدّر البن الإثيوبي",
+    "logoAlt__review": "REVIEW",
+    "nav": {
+      "home": "الرئيسية",
+      "home__review": "REVIEW",
+      "about": "من نحن",
+      "about__review": "REVIEW",
+      "products": "المنتجات",
+      "products__review": "REVIEW",
+      "origins": "الأصول والمناطق",
+      "origins__review": "REVIEW",
+      "trust": "الجودة",
+      "trust__review": "REVIEW",
+      "blog": "المدونة",
+      "blog__review": "REVIEW",
+      "contact": "تواصل معنا",
+      "contact__review": "REVIEW"
+    }
+  },
+  "footer": {
+    "companyColumnTitle": "الشركة",
+    "companyColumnTitle__review": "REVIEW",
+    "sourcingColumnTitle": "البن واللوجستيات",
+    "sourcingColumnTitle__review": "REVIEW",
+    "complianceColumnTitle": "الموثوقية والشروط",
+    "complianceColumnTitle__review": "REVIEW",
+    "contactHeading": "مكتب التصدير",
+    "contactHeading__review": "REVIEW",
+    "languagesHeading": "اللغات",
+    "languagesHeading__review": "REVIEW",
+    "whatsappLabel": "مكتب التصدير عبر واتساب",
+    "whatsappLabel__review": "REVIEW",
+    "links": {
+      "home": "الرئيسية",
+      "home__review": "REVIEW",
+      "about": "عن Buna Ridge",
+      "about__review": "REVIEW",
+      "greenCoffee": "لوطات البن الأخضر",
+      "greenCoffee__review": "REVIEW",
+      "origins": "مناطق البن الإثيوبي",
+      "origins__review": "REVIEW",
+      "requestQuote": "اطلب عرض سعر",
+      "requestQuote__review": "REVIEW",
+      "sampleRequest": "اطلب عينات بن أخضر",
+      "sampleRequest__review": "REVIEW",
+      "trust": "الجودة والتتبع",
+      "trust__review": "REVIEW",
+      "eudr": "الجاهزية للوائح EUDR",
+      "eudr__review": "REVIEW",
+      "shippingIncoterms": "الشحن وشروط التجارة",
+      "shippingIncoterms__review": "REVIEW",
+      "faq": "أسئلة المستوردين الشائعة",
+      "faq__review": "REVIEW",
+      "blog": "مجلة المنشأ",
+      "blog__review": "REVIEW",
+      "contact": "تواصل معنا",
+      "contact__review": "REVIEW",
+      "privacy": "سياسة الخصوصية",
+      "privacy__review": "REVIEW",
+      "terms": "شروط التجارة",
+      "terms__review": "REVIEW"
+    },
+    "copyright": "Buna Ridge Coffee Export. جميع الحقوق محفوظة.",
+    "copyright__review": "REVIEW"
+  },
+  "common": {
+    "homeLabel": "الرئيسية",
+    "homeLabel__review": "REVIEW",
+    "breadcrumbLabel": "مسار الصفحة",
+    "breadcrumbLabel__review": "REVIEW",
+    "requestQuoteCta": "اطلب عرض سعر",
+    "requestQuoteCta__review": "REVIEW",
+    "requestSampleCta": "اطلب عينات بن أخضر",
+    "requestSampleCta__review": "REVIEW",
+    "backToOrigins": "عرض جميع المناطق",
+    "backToOrigins__review": "REVIEW",
+    "backToBlog": "العودة إلى مجلة المنشأ",
+    "backToBlog__review": "REVIEW",
+    "relatedLinksHeading": "استكشف الصفحات ذات الصلة",
+    "relatedLinksHeading__review": "REVIEW",
+    "lastUpdatedLabel": "آخر تحديث:",
+    "lastUpdatedLabel__review": "REVIEW",
+    "viewDetails": "عرض التفاصيل",
+    "viewDetails__review": "REVIEW",
+    "readArticle": "اقرأ المقال",
+    "readArticle__review": "REVIEW",
+    "explorePrefix": "استكشف",
+    "explorePrefix__review": "REVIEW",
+    "orderSample": "اطلب عينة",
+    "orderSample__review": "REVIEW",
+    "quoteAction": "عرض سعر",
+    "quoteAction__review": "REVIEW",
+    "whatsappDesk": "مكتب واتساب",
+    "whatsappDesk__review": "REVIEW",
+    "requiredNotice": "الحقول المطلوبة مميزة بعلامة *",
+    "requiredNotice__review": "REVIEW",
+    "englishNotice": "تُنشر مقالات المجلة باللغة الإنجليزية؛ بينما تظهر قوائم التنقل وملخصات المناطق بلغتك المختارة.",
+    "englishNotice__review": "REVIEW"
+  },
+  "home": {
+    "eyebrow": "تصدير البن الإثيوبي الأخضر",
+    "eyebrow__review": "REVIEW",
+    "title": "قهوة إثيوبية، قابلة للتتبع من المزرعة إلى الميناء.",
+    "title__review": "REVIEW",
+    "subtitle": "لوطات مغسولة ومجففة من سيدامو، غوجي، يرغاشيف وغيرها. تصلك العينات خلال أيام وتُشحن وفق الشروط المتفق عليها.",
+    "subtitle__review": "REVIEW",
+    "primaryCta": "اطلب عرض سعر",
+    "primaryCta__review": "REVIEW",
+    "secondaryCta": "اطلب عينة",
+    "secondaryCta__review": "REVIEW",
+    "seeLotsLink": "تصفح اللوطات المتاحة",
+    "seeLotsLink__review": "REVIEW",
+    "posterAlt": "حصاد البن الإثيوبي الأخضر وتجهيزه للتصدير",
+    "posterAlt__review": "REVIEW",
+    "trustStripLabel": "اعتمادات المصدّر وشروط التجارة",
+    "trustStripLabel__review": "REVIEW",
+    "trustItems": {
+      "licensed": "مصدّر مرخّص (نموذج)",
+      "licensed__review": "REVIEW",
+      "traceability": "تتبع على مستوى اللوط",
+      "traceability__review": "REVIEW",
+      "samples": "عينات قبل العقود",
+      "samples__review": "REVIEW",
+      "fobTerms": "شروط FOB",
+      "fobTerms__review": "REVIEW",
+      "exportDocs": "مستندات التصدير مشمولة",
+      "exportDocs__review": "REVIEW",
+      "multiLanguage": "دعم بـ 5 لغات",
+      "multiLanguage__review": "REVIEW"
+    },
+    "stackingAbout": {
+      "sectionAriaLabel": "عن Buna Ridge Coffee Export",
+      "sectionAriaLabel__review": "REVIEW",
+      "scrollPrompt": "مرّر للاستكشاف",
+      "scrollPrompt__review": "REVIEW",
+      "navProgressAria": "تقدّم بطاقات العرض",
+      "navProgressAria__review": "REVIEW",
+      "jumpToCardLabel": "انتقل إلى البطاقة",
+      "jumpToCardLabel__review": "REVIEW",
+      "intro": {
+        "eyebrow": "من نحن",
+        "eyebrow__review": "REVIEW",
+        "heading": "من مرتفعات إثيوبيا إلى محمصتك: قابلة للتتبع، مختبرة، وفي الموعد المحدد.",
+        "heading__review": "REVIEW"
+      },
+      "cards": [
+        {
+          "_review": "REVIEW",
+          "eyebrow": "من نحن",
+          "title": "جذور راسخة في القهوة الإثيوبية",
+          "text": "نحن بيت تصدير نعمل مع مزارع شريكة ومحطات غسيل عبر مناطق القهوة الرئيسية في إثيوبيا، ونزوّد المستوردين والمحامص حول العالم.",
+          "alt": "خطوط طبوغرافية تمثل ارتفاعات مرتفعات القهوة الإثيوبية"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "ما نفعله",
+          "title": "بن أخضر، لوطًا تلو الآخر",
+          "text": "أرابيكا مغسولة ومجففة من سيدامو، غوجي، يرغاشيف، جيما وليمو، تُعرض بلوطات مستقلة مع بطاقات مواصفات كاملة.",
+          "alt": "خطوط شبكية منظمة تمثل مواصفات لوطات البن الإثيوبي الأخضر"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "كيف نعمل",
+          "title": "عينات قبل إبرام العقود",
+          "text": "يُفحص كل لوط بالتذوق والفرز قبل طرحه. تعتمد العينة أولاً، ثم نتفق على الشروط ونحدد موعد الشحن.",
+          "alt": "حلقات تقييم متحدة المركز توضح التذوق والفرز قبل الشحن"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "وعدنا",
+          "title": "وضوح، والتزام بالموعد، وتوثيق كامل",
+          "text": "إجابات مباشرة، وبيانات توافر صادقة، ومستندات تصدير مكتملة، لتصل حاويتك في الموعد الذي حددناه.",
+          "alt": "أشكال هندسية مائلة تمثل شحن الحاويات الموثّق من إثيوبيا"
+        }
+      ],
+      "outro": {
+        "heading": "لنجهّز لوطك القادم.",
+        "heading__review": "REVIEW",
+        "buttonLabel": "اطلب عرض سعر",
+        "buttonLabel__review": "REVIEW"
+      }
+    },
+    "servicesSlider": {
+      "sectionLabel": "ما نوفره",
+      "sectionLabel__review": "REVIEW",
+      "previewAriaLabel": "معاينة عروض الخدمات",
+      "previewAriaLabel__review": "REVIEW",
+      "prevAriaLabel": "الخدمة السابقة",
+      "prevAriaLabel__review": "REVIEW",
+      "nextAriaLabel": "الخدمة التالية",
+      "nextAriaLabel__review": "REVIEW",
+      "switchToPrefix": "انتقل إلى",
+      "switchToPrefix__review": "REVIEW",
+      "services": [
+        {
+          "_review": "REVIEW",
+          "eyebrow": "الخدمة 01",
+          "title": "تصدير البن الأخضر",
+          "text": "لوطات أرابيكا مغسولة ومجففة، معبأة في أكياس خيش سعة 60 كجم، بنظام FOB.",
+          "buttonLabel": "عرض التفاصيل",
+          "alt": "لوطات تصدير البن الإثيوبي الأخضر المعبأة في أكياس خيش 60 كجم"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "الخدمة 02",
+          "title": "ميكرولوطات مختصة",
+          "text": "لوطات صغيرة قابلة للتتبع مع ملاحظات التذوق لمحامص القهوة المختصة.",
+          "buttonLabel": "عرض التفاصيل",
+          "alt": "ميكرولوطات قهوة إثيوبية مختصة قابلة للتتبع من المرتفعات"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "الخدمة 03",
+          "title": "توريد البن المحمص والمطحون",
+          "text": "قهوة محمصة ومطحونة لقطاع الجملة والعلامات التجارية الخاصة.",
+          "buttonLabel": "عرض التفاصيل",
+          "alt": "توريد البن الإثيوبي المحمص والمطحون لمشتري الجملة"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "الخدمة 04",
+          "title": "التعبئة والشحن",
+          "text": "تجهيز التعبئة التصديرية والمستندات وتحميل الحاويات بالكامل نيابة عنك.",
+          "buttonLabel": "عرض التفاصيل",
+          "alt": "تعبئة تصدير القهوة ومستندات الشحن وتحميل الحاويات"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "الخدمة 05",
+          "title": "الجودة والتتبع",
+          "text": "تقييم التذوق والفرز الفيزيائي وسجلات اللوطات التي يمكنك التحقق منها.",
+          "buttonLabel": "عرض التفاصيل",
+          "alt": "تذوق البن الأخضر وفرزه وسجلات التتبع الموثقة"
+        }
+      ]
+    },
+    "processHeadingBand": {
+      "eyebrow": "منهجيتنا",
+      "eyebrow__review": "REVIEW",
+      "heading": "كل كيس، متابَع من المزرعة إلى الميناء.",
+      "heading__review": "REVIEW",
+      "subtitle": "التوريد والفرز والتعبئة والشحن، موثّقة في كل خطوة.",
+      "subtitle__review": "REVIEW"
+    },
+    "videoBand": {
+      "ariaLabel": "من المرتفعات إلى مينائك",
+      "ariaLabel__review": "REVIEW",
+      "posterAlt": "معالجة القهوة الإثيوبية وممر الشحن اللوجستي إلى الميناء",
+      "posterAlt__review": "REVIEW",
+      "headline": "من المرتفعات إلى مينائك.",
+      "headline__review": "REVIEW",
+      "ctaLabel": "اطّلع على آلية الطلب",
+      "ctaLabel__review": "REVIEW"
+    },
+    "originsExplorer": {
+      "eyebrow": "مناطق الزراعة",
+      "eyebrow__review": "REVIEW",
+      "heading": "الأصول الإثيوبية التي نوفرها",
+      "heading__review": "REVIEW",
+      "allProfilesLink": "جميع ملفات المناطق",
+      "allProfilesLink__review": "REVIEW",
+      "viewOriginCta": "استكشف المنطقة",
+      "viewOriginCta__review": "REVIEW",
+      "prevOriginAria": "المنطقة السابقة",
+      "prevOriginAria__review": "REVIEW",
+      "nextOriginAria": "المنطقة التالية",
+      "nextOriginAria__review": "REVIEW",
+      "ringAriaLabel": "حلقة ثلاثية الأبعاد لمناطق البن الإثيوبي",
+      "ringAriaLabel__review": "REVIEW",
+      "mapAriaLabel": "خريطة مناطق زراعة البن في إثيوبيا",
+      "mapAriaLabel__review": "REVIEW",
+      "focusOriginPrefix": "عرض",
+      "focusOriginPrefix__review": "REVIEW",
+      "pauseRotationAria": "إيقاف الدوران مؤقتًا",
+      "pauseRotationAria__review": "REVIEW",
+      "playRotationAria": "تشغيل الدوران",
+      "playRotationAria__review": "REVIEW",
+      "dragHint": "اسحب أو انقر على دبوس الخريطة أو استخدم مفاتيح الأسهم",
+      "dragHint__review": "REVIEW",
+      "regionNames": {
+        "_review": "REVIEW",
+        "sidamo": "Sidamo",
+        "guji": "Guji",
+        "yirgacheffe": "Yirgacheffe",
+        "jimma": "Jimma",
+        "limu": "Limu",
+        "harrar": "Harrar",
+        "kaffa": "Kaffa",
+        "nekemte": "Nekemte"
+      }
+    },
+    "currentLots": {
+      "eyebrow": "التوافر الفوري والمستقبلي",
+      "eyebrow__review": "REVIEW",
+      "heading": "اللوطات الحالية",
+      "heading__review": "REVIEW",
+      "sampleNotice": "بيانات نموذجية للعرض التوضيحي.",
+      "sampleNotice__review": "REVIEW",
+      "originLabel": "المنطقة",
+      "originLabel__review": "REVIEW",
+      "allOriginsOption": "جميع المناطق",
+      "allOriginsOption__review": "REVIEW",
+      "processLabel": "المعالجة",
+      "processLabel__review": "REVIEW",
+      "filterGroupAria": "تصفية اللوطات حسب المعالجة",
+      "filterGroupAria__review": "REVIEW",
+      "processAll": "جميع المعالجات",
+      "processAll__review": "REVIEW",
+      "processWashed": "مغسولة",
+      "processWashed__review": "REVIEW",
+      "processNatural": "مجففة",
+      "processNatural__review": "REVIEW",
+      "resetFilters": "إعادة ضبط التصفية",
+      "resetFilters__review": "REVIEW",
+      "emptyState": "لا توجد لوطات نموذجية تطابق المنطقة والمعالجة المحددة.",
+      "emptyState__review": "REVIEW",
+      "showAllLots": "عرض جميع اللوطات",
+      "showAllLots__review": "REVIEW",
+      "moqDefault": "1 × حاوية 20 قدم (نحو 19.2 طن، 320 كيس × 60 كجم)",
+      "moqDefault__review": "REVIEW",
+      "columns": {
+        "origin": "المنطقة",
+        "origin__review": "REVIEW",
+        "process": "المعالجة",
+        "process__review": "REVIEW",
+        "grade": "الدرجة",
+        "grade__review": "REVIEW",
+        "cropYear": "سنة المحصول",
+        "cropYear__review": "REVIEW",
+        "cupScore": "تقييم الكوب",
+        "cupScore__review": "REVIEW",
+        "moq": "الحد الأدنى",
+        "moq__review": "REVIEW",
+        "status": "الحالة",
+        "status__review": "REVIEW",
+        "actions": "الإجراءات",
+        "actions__review": "REVIEW"
+      },
+      "statusLabels": {
+        "available": "متاح",
+        "available__review": "REVIEW",
+        "limited": "محدود",
+        "limited__review": "REVIEW",
+        "sold_out": "نفد",
+        "sold_out__review": "REVIEW"
+      },
+      "processLabels": {
+        "Washed": "مغسولة",
+        "Washed__review": "REVIEW",
+        "Natural": "مجففة",
+        "Natural__review": "REVIEW"
+      },
+      "requestSample": "اطلب عينة",
+      "requestSample__review": "REVIEW",
+      "getQuote": "احصل على عرض سعر",
+      "getQuote__review": "REVIEW"
+    },
+    "processSection": {
+      "eyebrow": "مسار التصدير",
+      "eyebrow__review": "REVIEW",
+      "heading": "كيف يتم تنفيذ الطلب",
+      "heading__review": "REVIEW",
+      "intro": "فيما يلي جدول زمني استرشادي؛ وتعتمد الجداول الفعلية على توقيت الحصاد ودور مطحنة التقشير الجاف وتوافر السفن في ميناء جيبوتي.",
+      "intro__review": "REVIEW",
+      "steps": [
+        {
+          "_review": "REVIEW",
+          "number": "01",
+          "title": "الاستفسار",
+          "description": "شاركنا المناطق الإثيوبية المطلوبة، وطريقة المعالجة، والدرجة، وعدد الحاويات، وميناء الوصول.",
+          "timing": "اليوم 1 (استرشادي)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "02",
+          "title": "العينة",
+          "description": "نرسل عينات عرض خضراء مفرغة من الهواء وزنها 300 جم من مختبر التذوق في أديس أبابا عبر البريد السريع.",
+          "timing": "الأيام 2 - 5 (استرشادي)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "03",
+          "title": "الاعتماد",
+          "description": "تقوم محمصتك بتذوق عينة العرض وتقييمها، ثم تأكيد تخصيص اللوط قبل بدء التقشير.",
+          "timing": "الأيام 6 - 10 (استرشادي)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "04",
+          "title": "العقد والشروط",
+          "description": "يتفق الطرفان على السعر، وشروط FOB جيبوتي أو CIF، ونوع الأكياس، وطريقة الدفع.",
+          "timing": "الأيام 11 - 14 (استرشادي)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "05",
+          "title": "التعبئة والمستندات",
+          "description": "تُقشّر اللوطات وتُفرز لونيًا وتُعبأ في أكياس 60 كجم وتُستخرج شهادات التصدير اللازمة.",
+          "timing": "الأسابيع 3 - 4 (استرشادي)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "06",
+          "title": "الشحن والتتبع",
+          "description": "تُحمّل الحاويات في ميناء جيبوتي، وتُرسل بوالص الشحن الأصلية وتحديثات التتبع فورًا.",
+          "timing": "الأسبوع 5+ للعبور البحري (استرشادي)"
+        }
+      ]
+    },
+    "trustCompliance": {
+      "eyebrow": "التحقق والمستندات",
+      "eyebrow__review": "REVIEW",
+      "heading": "مستندات الموثوقية والامتثال",
+      "heading__review": "REVIEW",
+      "intro": "قوالب مستندات توضيحية تستعرض الهيكل القياسي للأوراق المُعدّة لشحنات التصدير. جميع المعاينات أدناه نماذج توضيحية.",
+      "intro__review": "REVIEW",
+      "sampleWatermark": "نموذج",
+      "sampleWatermark__review": "REVIEW",
+      "eudrEyebrow": "الجاهزية للتتبع (نموذج)",
+      "eudrEyebrow__review": "REVIEW",
+      "eudrHeading": "الجاهزية لقواعد إزالة الغابات الأوروبية",
+      "eudrHeading__review": "REVIEW",
+      "eudrText": "تتوفر سجلات التتبع على مستوى اللوط وبيانات الموقع الجغرافي عند الطلب للمستوردين لتقييم مسارات المنشأ. هيكل وثائق نموذجي فقط؛ وتُؤكّد بيانات كل لوط حسب اتفاقية الشحن.",
+      "eudrText__review": "REVIEW",
+      "eudrCta": "مراجعة تفاصيل المواقع الجغرافية",
+      "eudrCta__review": "REVIEW",
+      "docs": [
+        {
+          "_review": "REVIEW",
+          "title": "رخصة التصدير",
+          "docCode": "TEMPLATE-01",
+          "summary": "معاينة تسجيل مصدّر تجاري صادرة لأغراض العرض النموذجي.",
+          "lines": [
+            "اسم المصدّر: Buna Ridge Coffee Export",
+            "السلعة: بن أرابيكا أخضر",
+            "الحالة: سجل نموذجي"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "شهادة الجودة",
+          "docCode": "TEMPLATE-02",
+          "summary": "ملخص درجة اللوط وتوزيع الغربال والعيوب المرفق بعروض التصدير.",
+          "lines": [
+            "مرجع اللوط: لوط نموذجي",
+            "فحص الرطوبة: مسجّل",
+            "بطاقة التذوق: مرفقة"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "شهادة العضوية",
+          "docCode": "TEMPLATE-03",
+          "summary": "سجل توضيحي لنطاق الزراعة العضوية لمحطات صغار المزارعين المؤهلة.",
+          "lines": [
+            "النطاق: محطة غسيل شريكة",
+            "الموسم: المحصول الحالي",
+            "التحقق: نسخة نموذجية"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "شهادة الاستدامة",
+          "docCode": "TEMPLATE-04",
+          "summary": "تنسيق عام لملخص التوريد التعاوني والتتبع على مستوى المحطة.",
+          "lines": [
+            "الإقليم: مزارعو المرتفعات",
+            "التتبع: مفصول حسب اللوط",
+            "نوع المستند: نموذج"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "تسجيل المنشأة",
+          "docCode": "TEMPLATE-05",
+          "summary": "نموذج سجل منشأة التقشير الجاف ومستودع التصدير لملفات المشترين.",
+          "lines": [
+            "المنشأة: مطحنة أديس أبابا",
+            "التخزين: تعبئة محكمة العزل",
+            "الفحص: معاينة نموذجية"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "تقرير مختبر الجودة",
+          "docCode": "TEMPLATE-06",
+          "summary": "قالب نموذجي لدرجة التذوق ونسبة الرطوبة وإحصاء العيوب.",
+          "lines": [
+            "نطاق الغربال: 14 - 16",
+            "إحصاء العيوب: مسجّل",
+            "تجربة التحميص: ملاحظات نموذجية"
+          ]
+        }
+      ]
+    },
+    "marketsSection": {
+      "eyebrow": "وجهات التصدير",
+      "eyebrow__review": "REVIEW",
+      "heading": "الأسواق التي نخدمها",
+      "heading__review": "REVIEW",
+      "requestQuoteLabel": "اطلب عرض سعر",
+      "requestQuoteLabel__review": "REVIEW",
+      "items": [
+        {
+          "_review": "REVIEW",
+          "queryName": "Germany",
+          "name": "ألمانيا",
+          "summary": "لوطات مختصة مغسولة ومجففة قابلة للتتبع مع ملفات مواقع جغرافية جاهزة للاتحاد الأوروبي."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Saudi Arabia",
+          "name": "المملكة العربية السعودية",
+          "summary": "لوطات هرر وسيدامو وجيما بكميات كبيرة تناسب المحامص التقليدية والمختصة."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "China",
+          "name": "الصين",
+          "summary": "إيحاءات فاكهية من غوجي ويرغاشيف معبأة ببطانات محكمة العزل للشحن البحري."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "UAE",
+          "name": "الإمارات العربية المتحدة",
+          "summary": "شحنات بحرية مباشرة عبر البحر الأحمر إلى جبل علي للموزعين والمحامص المتخصصة."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "USA",
+          "name": "الولايات المتحدة",
+          "summary": "حاويات كاملة من الدرجة 1 والدرجة 2 بأسعار FOB جيبوتي أو CIF ميناء الوصول."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Belgium",
+          "name": "بلجيكا",
+          "summary": "وصول منسّق إلى ميناء أنتويرب لمستوردي البن الأخضر الأوروبيين وشركات التجميع."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Japan",
+          "name": "اليابان",
+          "summary": "لوطات مرتفعات مفروزة بالغربال وبأقل نسبة عيوب ومعدة لتحميص الفلتر الدقيق."
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "South Korea",
+          "name": "كوريا الجنوبية",
+          "summary": "يرغاشيف مغسول زهري نقي وغوجي مجفف حلو المذاق لمجموعات المقاهي المختصة."
+        }
+      ]
+    },
+    "buyerFaq": {
+      "eyebrow": "مرجع المستوردين",
+      "eyebrow__review": "REVIEW",
+      "heading": "الأسئلة الشائعة للمشترين",
+      "heading__review": "REVIEW"
+    },
+    "insights": {
+      "eyebrow": "مجلة المنشأ",
+      "eyebrow__review": "REVIEW",
+      "heading": "رؤى لمشتري البن الأخضر",
+      "heading__review": "REVIEW",
+      "allArticlesLink": "جميع المقالات",
+      "allArticlesLink__review": "REVIEW",
+      "readArticle": "اقرأ المقال",
+      "readArticle__review": "REVIEW"
+    },
+    "contactSection": {
+      "eyebrow": "مكتب التصدير المباشر",
+      "eyebrow__review": "REVIEW",
+      "heading": "أخبرنا بما تحتاج إليه.",
+      "heading__review": "REVIEW",
+      "intro": "شاركنا المناطق المطلوبة وعدد الحاويات وفترة الشحن. يرد مكتب التصدير في أديس أبابا ببطاقات العروض الحالية وخيارات إرسال العينات.",
+      "intro__review": "REVIEW",
+      "officeLabel": "المكتب",
+      "officeLabel__review": "REVIEW",
+      "telephoneLabel": "الهاتف",
+      "telephoneLabel__review": "REVIEW",
+      "emailLabel": "البريد الإلكتروني",
+      "emailLabel__review": "REVIEW",
+      "whatsappCta": "تحدث معنا عبر واتساب",
+      "whatsappCta__review": "REVIEW"
+    }
+  },
+  "forms": {
+    "rfq": {
+      "heading": "طلب عرض سعر (RFQ)",
+      "heading__review": "REVIEW",
+      "stepPrefix": "الخطوة",
+      "stepPrefix__review": "REVIEW",
+      "stepOf": "من 3",
+      "stepOf__review": "REVIEW",
+      "steps": ["1. التواصل", "2. الاحتياجات", "3. الرسالة"],
+      "steps__review": "REVIEW",
+      "nameLabel": "الاسم الكامل *",
+      "nameLabel__review": "REVIEW",
+      "companyLabel": "الشركة / المحمصة *",
+      "companyLabel__review": "REVIEW",
+      "emailLabel": "البريد الإلكتروني للعمل *",
+      "emailLabel__review": "REVIEW",
+      "phoneLabel": "الهاتف / واتساب (اختياري)",
+      "phoneLabel__review": "REVIEW",
+      "countryLabel": "بلد الوجهة *",
+      "countryLabel__review": "REVIEW",
+      "originLabel": "المنطقة المطلوبة *",
+      "originLabel__review": "REVIEW",
+      "mixedOriginOption": "مختلط / عدة مناطق",
+      "mixedOriginOption__review": "REVIEW",
+      "processLabel": "طريقة المعالجة المفضلة *",
+      "processLabel__review": "REVIEW",
+      "processOptions": {
+        "washed": "مغسولة",
+        "washed__review": "REVIEW",
+        "natural": "مجففة",
+        "natural__review": "REVIEW",
+        "both": "كلاهما مغسولة ومجففة",
+        "both__review": "REVIEW",
+        "roasted": "بن محمص ومطحون بالجملة",
+        "roasted__review": "REVIEW"
+      },
+      "volumeLabel": "الكمية التقديرية *",
+      "volumeLabel__review": "REVIEW",
+      "volumeOptions": {
+        "oneContainer": "1 × حاوية 20 قدم (نحو 19.2 طن)",
+        "oneContainer__review": "REVIEW",
+        "twoToFive": "2 - 5 × حاويات 20 قدم",
+        "twoToFive__review": "REVIEW",
+        "sixPlus": "6+ حاويات / برنامج تعاقد مسبق",
+        "sixPlus__review": "REVIEW",
+        "sampleFirst": "تقييم عينة أولاً",
+        "sampleFirst__review": "REVIEW"
+      },
+      "shipmentLabel": "فترة الشحن المستهدفة *",
+      "shipmentLabel__review": "REVIEW",
+      "shipmentOptions": {
+        "spot": "فوري / عرض حالي",
+        "spot__review": "REVIEW",
+        "next30_60": "خلال 30 - 60 يومًا القادمة",
+        "next30_60__review": "REVIEW",
+        "q1_q2": "المحصول الجديد القادم (Q1 - Q2)",
+        "q1_q2__review": "REVIEW",
+        "q3_q4": "جدول مستقبلي (Q3 - Q4)",
+        "q3_q4__review": "REVIEW"
+      },
+      "messageLabel": "مواصفات اللوط أو شروط التجارة أو ملاحظات (اختياري)",
+      "messageLabel__review": "REVIEW",
+      "messagePlaceholder": "الدرجة المفضلة، مقاس الغربال، شروط FOB جيبوتي أو ميناء CIF، تفضيل بطانة GrainPro...",
+      "messagePlaceholder__review": "REVIEW",
+      "consentLabel": "أوافق على أن تقوم Buna Ridge Coffee Export بحفظ بيانات التواصل هذه واستخدامها للرد على استفسار عرض السعر.",
+      "consentLabel__review": "REVIEW",
+      "backBtn": "السابق",
+      "backBtn__review": "REVIEW",
+      "continueBtn": "متابعة",
+      "continueBtn__review": "REVIEW",
+      "submitBtn": "إرسال طلب عرض السعر",
+      "submitBtn__review": "REVIEW",
+      "submittingBtn": "جاري إرسال الطلب...",
+      "submittingBtn__review": "REVIEW",
+      "submittedHeading": "تم استلام الطلب",
+      "submittedHeading__review": "REVIEW",
+      "submittedPrefix": "شكرًا لك،",
+      "submittedPrefix__review": "REVIEW",
+      "submittedMiddle": "تم إرسال طلبك بخصوص",
+      "submittedMiddle__review": "REVIEW",
+      "submittedSuffix": "إلى مكتب التصدير التابع لنا في أديس أبابا.",
+      "submittedSuffix__review": "REVIEW",
+      "submitAnotherBtn": "إرسال استفسار آخر",
+      "submitAnotherBtn__review": "REVIEW",
+      "errors": {
+        "name": "يرجى إدخال اسمك الكامل.",
+        "name__review": "REVIEW",
+        "company": "يرجى إدخال اسم الشركة أو المحمصة.",
+        "company__review": "REVIEW",
+        "email": "يرجى إدخال بريد إلكتروني صالح للعمل.",
+        "email__review": "REVIEW",
+        "country": "يرجى إدخال بلد الوجهة.",
+        "country__review": "REVIEW",
+        "origin": "يرجى اختيار منطقة.",
+        "origin__review": "REVIEW",
+        "process": "يرجى اختيار طريقة المعالجة.",
+        "process__review": "REVIEW",
+        "volume": "يرجى اختيار الكمية التقديرية.",
+        "volume__review": "REVIEW",
+        "targetShipment": "يرجى اختيار فترة الشحن المستهدفة.",
+        "targetShipment__review": "REVIEW",
+        "message": "يجب أن تكون الرسالة أقل من 2,000 حرف.",
+        "message__review": "REVIEW",
+        "consent": "يرجى تأكيد الموافقة ليتمكن مكتب التصدير من الرد.",
+        "consent__review": "REVIEW",
+        "submitFailed": "تعذر إرسال الطلب. يرجى التحقق من البيانات المدخلة.",
+        "submitFailed__review": "REVIEW",
+        "networkError": "حدث خطأ في الشبكة أثناء الإرسال. يرجى المحاولة مجددًا أو التواصل معنا عبر واتساب.",
+        "networkError__review": "REVIEW"
+      }
+    },
+    "sample": {
+      "heading": "طلب عينة بن أخضر",
+      "heading__review": "REVIEW",
+      "subtitle": "أكياس تقييم مفرغة من الهواء بوزن 250 جم إلى 1 كجم تُشحن من أديس أبابا.",
+      "subtitle__review": "REVIEW",
+      "lotLabel": "اللوط أو المنطقة الإثيوبية *",
+      "lotLabel__review": "REVIEW",
+      "freshOfferSuffix": "عينة عرض جديدة",
+      "freshOfferSuffix__review": "REVIEW",
+      "multipleLotsLabel": "عدة لوطات / باقة تحميص متنوعة (اذكرها أدناه)",
+      "multipleLotsLabel__review": "REVIEW",
+      "quantityLabel": "وزن العينة (250 جم - 1 كجم) *",
+      "quantityLabel__review": "REVIEW",
+      "quantities": [
+        { "_review": "REVIEW", "value": "250g", "label": "250 جم (محمصة مختبر صغيرة)" },
+        { "_review": "REVIEW", "value": "300g", "label": "300 جم (كيس مفرغ قياسي)" },
+        { "_review": "REVIEW", "value": "500g", "label": "500 جم (تذوق موسّع ومنحنى تحميص)" },
+        { "_review": "REVIEW", "value": "1kg", "label": "1 كجم (تجربة محمصة أسطوانية)" }
+      ],
+      "courierLabel": "شركة الشحن السريع المفضلة *",
+      "courierLabel__review": "REVIEW",
+      "couriers": [
+        "DHL Express (إرسال من مكتب إثيوبيا)",
+        "FedEx International Priority",
+        "رقم حساب DHL / FedEx الخاص بالمشتري"
+      ],
+      "couriers__review": "REVIEW",
+      "nameLabel": "الاسم الكامل *",
+      "nameLabel__review": "REVIEW",
+      "companyLabel": "الشركة / المحمصة *",
+      "companyLabel__review": "REVIEW",
+      "emailLabel": "البريد الإلكتروني للعمل *",
+      "emailLabel__review": "REVIEW",
+      "phoneLabel": "الهاتف / واتساب (اختياري)",
+      "phoneLabel__review": "REVIEW",
+      "countryLabel": "بلد الوجهة (اختياري)",
+      "countryLabel__review": "REVIEW",
+      "addressLabel": "عنوان التوصيل السريع وبيانات المستلم *",
+      "addressLabel__review": "REVIEW",
+      "addressPlaceholder": "عنوان الشارع، الرمز البريدي، المدينة، البلد، ورقم هاتف المستلم لتخليص البريد الجمركي",
+      "addressPlaceholder__review": "REVIEW",
+      "notesLabel": "رقم حساب الشحن أو لوطات إضافية (اختياري)",
+      "notesLabel__review": "REVIEW",
+      "notesPlaceholder": "رقم حساب DHL/FedEx اختياري أو مناطق إضافية للتعبئة",
+      "notesPlaceholder__review": "REVIEW",
+      "consentLabel": "أؤكد أن هذه البيانات مخصصة لتقييم العينات التجارية وأوافق على تواصل Buna Ridge Coffee Export معي بشأن الإرسال.",
+      "consentLabel__review": "REVIEW",
+      "submitBtn": "اطلب إرسال العينة",
+      "submitBtn__review": "REVIEW",
+      "submittingBtn": "جاري إرسال الطلب...",
+      "submittingBtn__review": "REVIEW",
+      "submittedHeading": "تم استلام طلب العينة",
+      "submittedHeading__review": "REVIEW",
+      "submittedPrefix": "شكرًا لك،",
+      "submittedPrefix__review": "REVIEW",
+      "submittedMiddle": "تم تسجيل طلب العينة للوط",
+      "submittedMiddle__review": "REVIEW",
+      "submittedVia": "عبر",
+      "submittedVia__review": "REVIEW",
+      "submittedSuffix": "لفريق مختبر التذوق لدينا.",
+      "submittedSuffix__review": "REVIEW",
+      "submitAnotherBtn": "طلب عينة أخرى",
+      "submitAnotherBtn__review": "REVIEW",
+      "errors": {
+        "lot": "يرجى اختيار لوط أو منطقة للعينة.",
+        "lot__review": "REVIEW",
+        "quantity": "يرجى اختيار وزن عينة بين 250 جم و1 كجم.",
+        "quantity__review": "REVIEW",
+        "courier": "يرجى اختيار وسيلة البريد السريع.",
+        "courier__review": "REVIEW",
+        "name": "يرجى إدخال اسمك الكامل.",
+        "name__review": "REVIEW",
+        "company": "يرجى إدخال اسم المحمصة أو الشركة.",
+        "company__review": "REVIEW",
+        "email": "يرجى إدخال بريد إلكتروني صالح للعمل.",
+        "email__review": "REVIEW",
+        "address": "يرجى إدخال عنوان الشحن الكامل للبريد السريع.",
+        "address__review": "REVIEW",
+        "consent": "يرجى تأكيد الموافقة ليتمكن مختبر التذوق من تنسيق الإرسال.",
+        "consent__review": "REVIEW",
+        "submitFailed": "تعذر إرسال طلب العينة. يرجى التحقق من المدخلات.",
+        "submitFailed__review": "REVIEW",
+        "networkError": "حدث خطأ في الشبكة أثناء إرسال الطلب. يرجى المحاولة مجددًا أو التواصل عبر واتساب.",
+        "networkError__review": "REVIEW"
+      }
+    }
+  },
+  "origins": {
+    "specLabels": {
+      "specColumn": "المواصفة",
+      "specColumn__review": "REVIEW",
+      "valueColumn": "ملف التصدير القياسي",
+      "valueColumn__review": "REVIEW",
+      "altitude": "الارتفاع",
+      "altitude__review": "REVIEW",
+      "process": "المعالجة",
+      "process__review": "REVIEW",
+      "typicalGrade": "الدرجة المعتادة",
+      "typicalGrade__review": "REVIEW",
+      "screenSize": "مقاس الغربال",
+      "screenSize__review": "REVIEW",
+      "moisture": "الرطوبة",
+      "moisture__review": "REVIEW",
+      "harvestSeason": "موسم الحصاد",
+      "harvestSeason__review": "REVIEW",
+      "packaging": "التعبئة",
+      "packaging__review": "REVIEW"
+    },
+    "items": {
+      "sidamo": {
+        "name": "سيدامو",
+        "name__review": "REVIEW",
+        "region": "إقليم سيداما، المرتفعات الجنوبية",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "توت ناضج، كاكاو متبّل، وحمضية ليمون مشرقة.",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,750 - 2,200 م",
+        "altitude__review": "REVIEW",
+        "process": "مغسولة ومجففة",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "1 ديسمبر 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "تُزرع قهوة سيدامو في التربة البركانية الخصبة بجنوب إثيوبيا، وتقدم حلاوة متوازنة وطابعًا فاكهيًا مشرقًا يناسب تحميص الفلتر وخلطات الإسبريسو. تُفصل لوطات صغار المزارعين من بنسا ودالي وأليتا ووندو في محطات شريكة لضمان تناسق المقاس ونقاء الكوب.",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,750 - 2,200 م",
+          "altitude__review": "REVIEW",
+          "process": "مغسولة ومجففة",
+          "process__review": "REVIEW",
+          "typicalGrade": "الدرجة 1، الدرجة 2 (مغسولة)؛ الدرجة 1، الدرجة 3، الدرجة 4 (مجففة)",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "غربال 14 - 16",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.5% - 11.5%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "نوفمبر - يناير",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "أكياس خيش 60 كجم مع بطانة GrainPro أو Ecotact",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["مربى التوت الأسود", "ليمون حلو", "شوكولاتة بالحليب", "سكر القصب", "شاي أسود"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "أي مديريات في سيدامو تنتج أعلى اللوطات المغسولة تقييمًا؟",
+            "answer": "تنتج المحطات المرتفعة في بنسا وبونا زوريا باستمرار لوطات مغسولة من الدرجة 1 ذات طابع حمضي نقي بفضل برودة الليل فوق 2,000 متر."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "هل تتوفر لوطات سيدامو المجففة بالدرجة 1 والدرجة 4 التجارية؟",
+            "answer": "نعم. نوفر لوطات مجففة مفروزة يدويًا من الدرجة 1 للبرامج الأحادية المصدر إلى جانب الدرجة 4 المنظفة المستخدمة في خلطات الإسبريسو."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "متى تغادر أولى حاويات سيدامو من المحصول الجديد ميناء جيبوتي؟",
+            "answer": "يكتمل التقشير الجاف لأوائل اللوطات المغسولة في أواخر يناير، وتبدأ أولى رحلات FOB جيبوتي من فبراير فصاعدًا."
+          }
+        ]
+      },
+      "guji": {
+        "name": "غوجي",
+        "name__review": "REVIEW",
+        "region": "منطقة غوجي، إقليم أوروميا",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "فاكهة ذات نواة، زهر الياسمين، وبرغموت غني.",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,900 - 2,280 م",
+        "altitude__review": "REVIEW",
+        "process": "مغسولة، مجففة ولاهوائية",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "1 ديسمبر 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "تجاور غوجي سيدامو ويرغاشيف لكنها تنفرد بظلال غابات كثيفة وتربة طينية حمراء وكرز متأخر النضج من سلالات الهيرلوم. تحظى لوطات هامبيلا وأوراغا وشاكيسو بتقدير المحامص المختصة لطبقات الخوخ والروائح الزهرية والحلاوة النقية.",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,900 - 2,280 م",
+          "altitude__review": "REVIEW",
+          "process": "مغسولة، مجففة وتجريبية",
+          "process__review": "REVIEW",
+          "typicalGrade": "الدرجة 1، الدرجة 2",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "غربال 14 - 16",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.4% - 11.3%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "نوفمبر - فبراير",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "أكياس خيش 60 كجم ببطانة عازلة (كرتون 30 كجم مفرغ للميكرولوطات)",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["خوخ أبيض", "ياسمين", "برغموت", "قرص العسل", "كليمنتين"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "كم تستغرق عملية تجفيف كرز غوجي الطبيعي على الأسرة المرتفعة؟",
+            "answer": "على ارتفاعات تتجاوز 2,000 متر في هامبيلا وأوراغا، يجف الكرز الكامل عادةً خلال 18 إلى 24 يومًا مع التقليب اليدوي المنتظم لحماية نقاء الكوب."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "هل يمكن حجز لوطات غوجي كميكرولوطات من محطة غسيل واحدة؟",
+            "answer": "نعم. يمكن دمج لوطات يومية من محطات شريكة في شاكيسو وكيرشا داخل حاوية 20 قدم مع خلطات غوجي الرئيسية."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "كيف يختلف طابع الكوب بين غوجي المغسولة والمجففة؟",
+            "answer": "تُبرز غوجي المغسولة البرغموت والياسمين والفاكهة الحجرية، بينما تعزز غوجي المجففة المانجو الناضج والفراولة وقوام الكاكاو الغني."
+          }
+        ]
+      },
+      "yirgacheffe": {
+        "name": "يرغاشيف",
+        "name__review": "REVIEW",
+        "region": "منطقة غيديو، جنوب إثيوبيا",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "أزهار بيضاء، شاي البرغموت، وليمون ماير المنعش.",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,850 - 2,220 م",
+        "altitude__review": "REVIEW",
+        "process": "مغسولة ومجففة",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "1 ديسمبر 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "تعد يرغاشيف المعيار الإثيوبي للقهوة المغسولة، وتشتهر عالميًا بروائح الياسمين الرقيقة وقوامها الشبيه بالشاي. تُزرع تحت ظلال أشجار محلية في غيديب وكوشيري وويناغو ويخضع كل لوط لفرز دقيق بالكثافة قبل التصدير.",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,850 - 2,220 م",
+          "altitude__review": "REVIEW",
+          "process": "مغسولة ومجففة",
+          "process__review": "REVIEW",
+          "typicalGrade": "الدرجة 1، الدرجة 2",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "غربال 14 - 15",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.5% - 11.4%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "أكتوبر - يناير",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "أكياس خيش 60 كجم مع بطانة محكمة العزل",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["زهر الياسمين", "برغموت", "ليمون ماير", "مشمش", "شاي أولونغ"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "لماذا تكون حبوب يرغاشيف أصغر قليلاً من حبوب ليمو أو جيما؟",
+            "answer": "تُنتج سلالات المرتفعات المزروعة تحت ظلال كثيفة في غيديو حبوبًا مدمجة وكثيفة بمقاس 14-15 تحتفظ بالمركبات العطرية المكثفة أثناء التحميص."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "هل توفرون منطقتي كوشيري وغيديب بشكل منفصل؟",
+            "answer": "نعم. عند حجز لوطات الدرجة 1، نحدد المديرية ومحطة الغسيل الدقيقة في كل من عينة العرض وبوليصة الشحن."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "هل يتم إجراء اختبار النشاط المائي قبل شحن يرغاشيف؟",
+            "answer": "يُفحص كل لوط من الدرجة 1 للتحقق من الرطوبة (أقل من 11.5%) والنشاط المائي قبل التعبئة المحكمة للحفاظ على الإيحاءات الزهرية خلال الرحلة البحرية."
+          }
+        ]
+      },
+      "jimma": {
+        "name": "جيما",
+        "name__review": "REVIEW",
+        "region": "منطقة جيما، جنوب غرب إثيوبيا",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "لوز محمص، شوكولاتة داكنة، وتين مجفف معتدل.",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,500 - 1,950 م",
+        "altitude__review": "REVIEW",
+        "process": "مجففة ومغسولة",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "1 ديسمبر 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "تمثل جيما أكبر حزام لقهوة الغابات في غرب إثيوبيا، وتوفر لوطات تجارية موثوقة وذات قوام ممتلئ. وتمنح اللوطات المجففة بالشمس من غيرا وغوما عمق شوكولاتة منخفض الحمضية مثاليًا لخلطات الإسبريسو.",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,500 - 1,950 م",
+          "altitude__review": "REVIEW",
+          "process": "مجففة (أساسي) ومغسولة",
+          "process__review": "REVIEW",
+          "typicalGrade": "الدرجة 4، الدرجة 5 (مجففة)؛ الدرجة 2 (مغسولة)",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "غربال 14 - 17",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.8% - 11.8%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "أكتوبر - ديسمبر",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "أكياس خيش قياسية 60 كجم (بطانة عازلة اختيارية عند الطلب)",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["شوكولاتة داكنة", "لوز محمص", "تين مجفف", "كراميل", "توابل لطيفة"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "ما الذي يجعل جيما الدرجة 4 والدرجة 5 شائعة لدى المحامص التجارية؟",
+            "answer": "توفر جيما كميات مستقرة وقوامًا متوازنًا ونكهات مكسرات حلوة بأسعار FOB تنافسية، مما يجعلها قاعدة موثوقة في خلطات الإسبريسو."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "هل يتم تجهيز لوطات مغسولة أيضًا في منطقة جيما؟",
+            "answer": "نعم. تنتج المحطات في غوما وغيرا لوطات مغسولة نظيفة تتميز بحمضية فاكهية ناعمة وحلاوة الكاكاو."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "ما هو مستوى تحمل العيوب المعتاد في جيما الدرجة 4 للتصدير؟",
+            "answer": "تُنظف لوطات الدرجة 4 آليًا وتُفرز لونيًا في مطحنتنا بأديس أبابا لتلبية المعايير التصديرية المعتادة بدون عيوب أولية مؤثرة."
+          }
+        ]
+      },
+      "limu": {
+        "name": "ليمو",
+        "name__review": "REVIEW",
+        "region": "ليمو كوسا وإيناريا، أوروميا",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "توابل حلوة، عنب أحمر، وتوازن كاكاو ناعم.",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,550 - 1,980 م",
+        "altitude__review": "REVIEW",
+        "process": "مغسولة",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "1 ديسمبر 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "تُزرع قهوة ليمو في مزارع شبه غابية بجنوب غرب إثيوبيا، وتُعالج غالبًا بالطريقة الرطبة للحصول على حمضية نقية وتعقيد فاكهي متوازن يجمع بين إشراق الجنوب وعمق الغرب.",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,550 - 1,980 م",
+          "altitude__review": "REVIEW",
+          "process": "مغسولة",
+          "process__review": "REVIEW",
+          "typicalGrade": "الدرجة 1، الدرجة 2",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "غربال 15 - 17",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.5% - 11.5%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "نوفمبر - يناير",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "أكياس خيش 60 كجم مع بطانة GrainPro أو Ecotact",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["عنب أحمر", "هيل", "شوكولاتة بالحليب", "قشر برتقال", "سكر بني"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "لماذا تُصدّر ليمو في الغالب كقهوة مغسولة؟",
+            "answer": "تدعم وفرة الأنهار الجبلية في ليمو كوسا التخمير الرطب والغسيل في القنوات، مما يعطي حبوبًا خضراء متجانسة وحلاوة متبّلة نظيفة."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "كيف تؤدي ليمو الدرجة 2 كإسبريسو أحادي المصدر؟",
+            "answer": "يفضل المحمصون ليمو المغسولة للإسبريسو أحادي المصدر لأن قوامها المتوسط إلى الممتلئ وحمضيتها المتوازنة يستخلصان بسلاسة."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "هل يمكن دمج ليمو مع يرغاشيف في حاوية مختلطة؟",
+            "answer": "نعم. تمر المنطقتان عبر أديس أبابا في جداول زمنية متداخلة، مما يتيح تجميع حاوية 20 قدم مختلطة."
+          }
+        ]
+      },
+      "harrar": {
+        "name": "هرر",
+        "name__review": "REVIEW",
+        "region": "المرتفعات الشرقية، هرارغي",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "توت أزرق بري، كاكاو داكن، وهيل دافئ.",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,500 - 2,100 م",
+        "altitude__review": "REVIEW",
+        "process": "مجففة",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "1 ديسمبر 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "تنمو قهوة هرر في مدرجات جبلية جافة بشرق إثيوبيا، وتمثل أحد أقدم تقاليد المعالجة الجافة في العالم. وتُجفف حبوب لونغبيري وشورتبيري تحت الشمس لإنتاج نكهة التوت البري وقوام الموكا المخملي.",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,500 - 2,100 م",
+          "altitude__review": "REVIEW",
+          "process": "مجففة (معالجة جافة)",
+          "process__review": "REVIEW",
+          "typicalGrade": "الدرجة 3، الدرجة 4، الدرجة 1 المختصة",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "غربال 14 - 18 (لونغبيري وشورتبيري)",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.0% - 11.2%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "أكتوبر - يناير",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "أكياس خيش 60 كجم مع بطانة عازلة",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["توت أزرق بري", "كاكاو داكن", "هيل", "تمر مجفف", "عنب داكن"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "ما الفرق بين هرر لونغبيري وشورتبيري؟",
+            "answer": "تشير لونغبيري إلى الحبوب المستطيلة كبيرة الحجم المفضلة بصريًا لدى المحامص التقليدية، بينما تتكون شورتبيري من حبوب أصغر وأكثر كثافة تمنح تركيزًا فاكهيًا قويًا."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "لماذا تميل حبوب هرر الخضراء إلى لون كهرماني مصفر؟",
+            "answer": "يمنح التجفيف الشمسي في المناخ الجاف لشرق إثيوبيا حبوب هرر الطبيعية لونًا أخضر عنبريًا دافئًا بدلاً من اللون الأزرق المخضر للقهوة المغسولة."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "كيف تديرون فرز العيوب في لوطات هرر المجففة؟",
+            "answer": "تمر جميع لوطات هرر التصديرية عبر طاولات الجاذبية وأجهزة الفرز اللوني الإلكتروني وأحزمة الفرز اليدوي في أديس أبابا قبل اعتماد عينة ما قبل الشحن."
+          }
+        ]
+      },
+      "kaffa": {
+        "name": "كافا",
+        "name__review": "REVIEW",
+        "region": "محمية كافا الحيوية، الإقليم الجنوبي الغربي",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "عسل الغابات، تمر هندي، وحلاوة البرقوق الداكن.",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,650 - 2,100 م",
+        "altitude__review": "REVIEW",
+        "process": "مجففة ومغسولة",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "1 ديسمبر 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "تُعرف كافا بوصفها الموطن النباتي الأصلي لبن أرابيكا، وتضم غاباتها السحابية أشجار هيرلوم برية وشبه غابية ذات تنوع وراثي ثري. تحصد التعاونيات الشريكة في بونغا وغيمبو الكرز الناضج بانتقائية.",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,650 - 2,100 م",
+          "altitude__review": "REVIEW",
+          "process": "مجففة ومغسولة",
+          "process__review": "REVIEW",
+          "typicalGrade": "الدرجة 1، الدرجة 2 (مغسولة)؛ الدرجة 1، الدرجة 3 (مجففة)",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "غربال 14 - 16",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.6% - 11.5%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "نوفمبر - يناير",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "أكياس خيش 60 كجم مع بطانة GrainPro أو Ecotact",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["عسل أزهار البرية", "برقوق داكن", "تمر هندي", "حبيبات الكاكاو", "أعشاب حلوة"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "هل تُحصد لوطات كافا من أشجار البن البرية في الغابات؟",
+            "answer": "تأتي معظم لوطات كافا من مزارع شبه غابية وحدائق صغار المزارعين داخل محمية كافا وحولها، وتُدار دون مدخلات صناعية."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "ما الوثائق المرفقة مع لوطات كافا لمشتري الاتحاد الأوروبي؟",
+            "answer": "نُعد سجلات مضلعات GPS لمجموعات المزارع وإيصالات التسليم التعاونية لدعم ملفات العناية الواجبة الأوروبية الخاصة بإزالة الغابات."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "ما ملف التحميص الأنسب لميكرولوطات كافا المجففة؟",
+            "answer": "يحافظ التحميص المتوسط الفاتح إلى المتوسط على حلاوة البرقوق وعسل الغابات في كافا مع إبراز نعومة العطور النباتية."
+          }
+        ]
+      },
+      "nekemte": {
+        "name": "نيكمتي",
+        "name__review": "REVIEW",
+        "region": "شرق ووليغا، غرب أوروميا",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "بندق محمص، قشر اليوسفي، وكاكاو نقي.",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,600 - 2,050 م",
+        "altitude__review": "REVIEW",
+        "process": "مجففة ومغسولة",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "1 ديسمبر 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "من تلال ووليغا في غرب إثيوبيا، تجمع نيكمتي بين الطابع الفاكهي للمرتفعات وبنية الشوكولاتة المتماسكة. تشتهر بحبوبها الكبيرة المستطيلة وإيحاءات الحمضيات، وتتميز في الفلتر ومشروبات الحليب.",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,600 - 2,050 م",
+          "altitude__review": "REVIEW",
+          "process": "مجففة ومغسولة",
+          "process__review": "REVIEW",
+          "typicalGrade": "الدرجة 1، الدرجة 3، الدرجة 4 (مجففة)؛ الدرجة 2 (مغسولة)",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "غربال 15 - 18",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.5% - 11.5%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "نوفمبر - فبراير",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "أكياس خيش 60 كجم مع بطانة داخلية اختيارية",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["قشر اليوسفي", "بندق محمص", "كاكاو", "مشمش ناضج", "دبس السكر"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "كيف تقارن نيكمتي مع هرر في المعالجة المجففة؟",
+            "answer": "تُنتج المنطقتان حبوبًا مجففة كبيرة وطويلة، لكن نيكمتي تُظهر عادةً إشراقة حمضية أكثر ونعومة بندقية مقارنة بتوابل التوت البري الأثقل في هرر."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "هل تتوفر درجات نيكمتي ذات المقاس الكبير للمحامص الأسطوانية؟",
+            "answer": "نعم. تصل حبوب ووليغا بطبيعتها إلى مقاس 15-18، مما يوفّر انتقالًا حراريًا متجانسًا في المحامص الأسطوانية التقليدية."
+          },
+          {
+            "_review": "REVIEW",
+            "question": "متى يمكن للمشترين طلب عينات نيكمتي من المحصول الجديد؟",
+            "answer": "تتوفر عينات عروض نيكمتي من المحصول الطازج عادةً من مختبر التذوق في أديس أبابا بدءًا من منتصف يناير."
+          }
+        ]
+      }
+    }
+  },
+  "faqItems": [
+    {
+      "_review": "REVIEW",
+      "topic": "الحد الأدنى للطلب",
+      "question": "ما هو الحد الأدنى لكمية الطلب لتصدير البن الأخضر؟",
+      "answer": "الحد الأدنى القياسي للتصدير هو حاوية جافة واحدة 20 قدم، أي ما يعادل نحو 19.2 طن متري (320 كيسًا × 60 كجم). يمكن تجميع عدة درجات أو مناطق تتداخل مواسم حصادها داخل حاوية واحدة عند الطلب."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "العينات",
+      "question": "كيف تعمل عينات العرض وعينات ما قبل الشحن؟",
+      "answer": "نرسل عينات عرض خضراء مفرغة من الهواء بوزن 300 جم من أديس أبابا عبر البريد السريع ليقيّم فريقك اللوطات قبل التوقيع. وبعد انتهاء تقشير اللوط المتعاقد عليه، تُسحب عينة ما قبل الشحن من الأكياس المعبأة للاعتماد النهائي."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "شروط الدفع",
+      "question": "ما شروط الدفع المتاحة لعقود التصدير؟",
+      "answer": "تشمل الخيارات القياسية خطاب اعتماد غير قابل للإلغاء (L/C عند الاطلاع)، أو الدفع مقابل المستندات (CAD) للمستوردين المعتمدين، أو دفعة مقدمة مع سداد الرصيد مقابل نسخ مستندات الشحن حسب العقد."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "شروط التجارة (Incoterms)",
+      "question": "ما شروط التجارة التي تدعمونها للشحنات الإثيوبية؟",
+      "answer": "نتعاقد أساسًا بنظام FOB جيبوتي حيث نتولى النقل البري داخل إثيوبيا والتخليص الجمركي والتحميل على السفينة في جيبوتي. كما نقدم أسعار CIF إلى الموانئ الرئيسية في أوروبا وأمريكا الشمالية وشرق آسيا والشرق الأوسط."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "مدة التجهيز",
+      "question": "ما المدة المعتادة من اعتماد العينة حتى الشحن؟",
+      "answer": "بعد اعتماد العينة وتأكيد العقد، تستغرق عمليات التقشير والفرز اللوني والتخليص الجمركي والنقل البري إلى جيبوتي عادةً من أسبوعين إلى 4 أسابيع قبل إبحار السفينة حسب جداول الميناء الموسمية."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "المستندات",
+      "question": "ما مستندات التصدير المقدمة مع كل شحنة؟",
+      "answer": "تشمل كل شحنة الفاتورة التجارية، وقائمة التعبئة، وبوليصة الشحن، وشهادة المنشأ، والشهادة الصحية النباتية، وشهادة الوزن والجودة، وسجلات تتبع اللوط عند الطلب."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "التعبئة",
+      "question": "كيف تُعبأ لوطات البن الأخضر للشحن البحري؟",
+      "answer": "يُعبأ البن الأخضر في أكياس خيش غذائية سعة 60 كجم مع بطانات داخلية اختيارية محكمة العزل (GrainPro أو Ecotact) لحماية استقرار الرطوبة والرائحة، كما يمكن تعبئة الميكرولوطات في كراتين مفرغة سعة 30 كجم."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "مطالبات الجودة",
+      "question": "كيف تُعالج فروقات الوزن عند الوصول أو مطالبات الجودة؟",
+      "answer": "تُشحن جميع اللوطات وفق عينة ما قبل الشحن المعتمدة وقياسات الوزن المستقلة في الميناء. وفي حال وجود فرق عند الوصول، يخطر المشتري مكتب التصدير خلال 14 يومًا من التفريغ مع تقرير المعاينة للمعالجة المشتركة."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "الحاويات المختلطة",
+      "question": "هل يمكننا خلط مناطق أو درجات إثيوبية مختلفة في حاوية 20 قدم واحدة؟",
+      "answer": "نعم. يجمع المشترون غالبًا بين 2 إلى 4 علامات لوط داخل حاوية 20 قدم واحدة بشرط توافق مواعيد التقشير والشحن إلى جيبوتي، مع وسم كل علامة وإدراجها بشكل منفصل في قائمة التعبئة."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "تقويم المحصول",
+      "question": "متى يصبح المحصول الإثيوبي الطازج متاحًا للحجز؟",
+      "answer": "يمتد موسم الجني الرئيسي من أكتوبر إلى يناير. تصل أولى عينات البن المغسول الجديد عادةً في يناير، وتليها اللوطات المجففة في فبراير، بينما تستمر ذروة التحميل من فبراير إلى أغسطس."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "أوزان العينات",
+      "question": "ما أوزان العينات المتاحة للطلب للتذوق وتجارب التحميص؟",
+      "answer": "تتراوح عينات التقييم القياسية من 250 جم إلى 1 كجم لكل لوط حسب سعة محمصة العينات لديك، ويصل البريد الجوي السريع من أديس أبابا عادةً خلال 3 إلى 5 أيام عمل."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "الرطوبة والنشاط المائي",
+      "question": "ما نطاق الرطوبة المستهدف قبل تعبئة لوطات التصدير؟",
+      "answer": "تُقشّر لوطات التصدير وتُترك لترتاح ضمن نطاق رطوبة يتراوح بين 10.5% و11.5% يتم التحقق منه بأجهزة معايرة في مختبرنا بأديس أبابا قبل التعبئة."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "بيانات إزالة الغابات الأوروبية",
+      "question": "ما ملفات المواقع الجغرافية والتتبع التي توفرونها لمستوردي الاتحاد الأوروبي؟",
+      "answer": "حيثما يتوفر رسم الخرائط على مستوى المحطة، نُعد ملخصات تسليم اللوط مع إحداثيات أو ملفات مضلعات عند الطلب لمساعدة المشترين الأوروبيين في تنظيم ملفات العناية الواجبة."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "توريد القهوة المحمصة",
+      "question": "هل تصدّرون بنًا إثيوبيًا محمصًا ومطحونًا بجانب اللوطات الخضراء؟",
+      "answer": "نعم. لشركاء الجملة والعلامات الخاصة، ننسق التحميص بالدفعات والتعبئة بأكياس مزودة بصمام تفريغ الغاز والشحن الجوي أو البحري المجمع وفق الحد الأدنى المتفق عليه."
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "العقود الآجلة",
+      "question": "هل يمكن للمحامص حجز تخصيصات مسبقة قبل مرحلة التقشير الجاف؟",
+      "answer": "نعم. يمكن للمستوردين حجز تخصيصات محطات الغسيل مبكرًا في موسم الحصاد رهن الاعتماد النهائي لعينة ما قبل الشحن بعد إتمام التقشير في أديس أبابا."
+    }
+  ],
+  "pages": {
+    "home": {
+      "metaTitle": "مصدّر البن الإثيوبي الأخضر | Buna Ridge",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "مصدّر بن إثيوبي أخضر مغسول ومجفف من المزرعة إلى ميناء جيبوتي. اطلب عينات التقييم وعروض أسعار حاويات FOB أو CIF.",
+      "metaDescription__review": "REVIEW"
+    },
+    "about": {
+      "eyebrow": "ملف الشركة",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "عن بيت التصدير لدينا",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "تعرّف على Buna Ridge Coffee Export في أديس أبابا. توريد قابل للتتبع من المرتفعات، تقشير جاف، تذوق مخبري، وتحميل حاويات في جيبوتي.",
+      "metaDescription__review": "REVIEW",
+      "title": "توريد من مرتفعات إثيوبيا، تقشير جاف منضبط، وتنفيذ تصديري واضح.",
+      "title__review": "REVIEW",
+      "intro": "تربط Buna Ridge Coffee Export محطات الغسيل في جنوب وغرب إثيوبيا بالمحامص الدولية ومستوردي البن الأخضر. ومن مقرنا في أديس أبابا، يدير فريقنا التحقق من التذوق والتعبئة العازلة وتحميل الحاويات إلى جيبوتي وفق شروط تجارية واضحة.",
+      "intro__review": "REVIEW",
+      "storyEyebrow": "قصتنا",
+      "storyEyebrow__review": "REVIEW",
+      "storyHeading": "شركة مبنية على التتبع من محطة الغسيل إلى ميناء جيبوتي",
+      "storyHeading__review": "REVIEW",
+      "storyParagraphs": [
+        "في كل موسم حصاد بين أكتوبر ويناير، نعمل مباشرة مع محطات الغسيل الشريكة وتعاونيات صغار المزارعين في سيدامو وغوجي ويرغاشيف وليمو وكافا وجيما وهرر ونيكمتي، حيث تُوسم اللوطات حسب المحطة وأسبوع التسليم قبل نقلها للتقشير.",
+        "في منشأة التقشير والتذوق في أديس أبابا، يمر كل لوط بالتنظيف بالجاذبية والفرز اللوني وفحص الرطوبة وتقييم الكوب قبل طرح أي عرض تصديري، مع إرسال عينات عرض وعينات ما قبل الشحن قبل الإبحار.",
+        "سواء كنت ترتب حاوية 20 قدم مختلطة لمحمصة مستقلة أو برنامج شحن متعدد الحاويات لمستورد، يلتزم مكتب التصدير بدقة مقاسات الغربال واكتمال مستندات الشحن والتواصل الفوري حتى التفريغ."
+      ],
+      "storyParagraphs__review": "REVIEW",
+      "asideEyebrow": "نظرة على التصدير (نموذج)",
+      "asideEyebrow__review": "REVIEW",
+      "asideHeading": "الركائز التشغيلية",
+      "asideHeading__review": "REVIEW",
+      "pillars": [
+        {
+          "_review": "REVIEW",
+          "label": "مسارات التصدير الرئيسية",
+          "value": "مطحنة أديس أبابا الجافة إلى ميناء جيبوتي (نقل بالسكك الحديدية والشاحنات)"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "أنواع القهوة الأساسية",
+          "value": "أرابيكا مغسولة ومجففة من الدرجة 1-5 وبرامج تحميص بالجملة"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "سياسة العينات",
+          "value": "عينات عرض (250 جم - 1 كجم) قبل العقد؛ تحقق ما قبل الشحن قبل التحميل"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "الحد الأدنى القياسي للطلب",
+          "value": "1 × حاوية 20 قدم (نحو 19.2 طن / 320 كيس × 60 كجم)، مع دعم اللوطات المختلطة"
+        }
+      ],
+      "teamEyebrow": "فريق مكتب التصدير (أمثلة)",
+      "teamEyebrow__review": "REVIEW",
+      "teamHeading": "جهات الاتصال التشغيلية الرئيسية",
+      "teamHeading__review": "REVIEW",
+      "teamIntro": "هيكل أدوار توضيحي لشركة التصدير النموذجية يغطي التوريد وضبط الجودة وتنسيق اللوجستيات.",
+      "teamIntro__review": "REVIEW",
+      "teamMembers": [
+        {
+          "_review": "REVIEW",
+          "initials": "DA",
+          "name": "داويت أبيبي (نموذج)",
+          "role": "المدير التنفيذي للتصدير",
+          "focus": "يشرف على عقود الموردين وجداول التقشير في أديس أبابا وتخصيصات المشترين."
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "MS",
+          "name": "مكديس سولومون (نموذج)",
+          "role": "رئيسة الجودة ومختبر التذوق",
+          "focus": "تقود فرز العيوب الفيزيائي والتحقق من الرطوبة ولجان تذوق عينات ما قبل الشحن."
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "TB",
+          "name": "تاديسي بيكيلي (نموذج)",
+          "role": "قائد التوريد من المناطق",
+          "focus": "ينسّق فصل الكرز وجداول التجفيف على الأسرة المرتفعة في المحطات الشريكة."
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "HG",
+          "name": "هانا جيرما (نموذج)",
+          "role": "اللوجستيات ووثائق التصدير",
+          "focus": "تدير حجوزات ميناء جيبوتي والتخليص الجمركي والشهادات الصحية النباتية وملفات EUDR."
+        }
+      ],
+      "bottomHeading": "استكشف المناطق ومعايير الفرز والمستندات",
+      "bottomHeading__review": "REVIEW",
+      "bottomBody": "راجع ملفات النكهات الإقليمية، أو افحص قوالب الامتثال النموذجية، أو انتقل مباشرة لطلب عرض سعر للتصدير.",
+      "bottomBody__review": "REVIEW",
+      "originsLink": "مناطق البن الإثيوبي",
+      "originsLink__review": "REVIEW",
+      "trustLink": "الموثوقية والمستندات",
+      "trustLink__review": "REVIEW"
+    },
+    "greenCoffee": {
+      "eyebrow": "محفظة التصدير",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "درجات البن الإثيوبي الأخضر",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "مواصفات البن الإثيوبي الأخضر المغسول درجة 1-2 والمجفف درجة 1-5، وبطانات GrainPro العازلة، والتوريد المحمص بالجملة.",
+      "metaDescription__review": "REVIEW",
+      "title": "درجات البن الإثيوبي الأخضر وتوريد البن المحمص بالجملة.",
+      "title__review": "REVIEW",
+      "intro": "نصدّر لوطات مغسولة من الدرجة 1-2 إلى جانب تخصيصات مجففة بالشمس من الدرجة 1-5 من مناطق البن الرئيسية في إثيوبيا، تُقشر وتُفرز في أديس أبابا، كما نجهّز قهوة محمصة ومطحونة في المنشأ لشركاء الجملة.",
+      "intro__review": "REVIEW",
+      "matrixEyebrow": "جدول الدرجات (مواصفات نموذجية)",
+      "matrixEyebrow__review": "REVIEW",
+      "matrixHeading": "درجات تصدير الأرابيكا المغسولة والمجففة",
+      "matrixHeading__review": "REVIEW",
+      "matrixIntro": "يمر كل لوط عبر أجهزة التنقية الأولية وإزالة الحجارة وطاولات الكثافة والفرز اللوني البصري قبل فحص الرطوبة وسحب العينة.",
+      "matrixIntro__review": "REVIEW",
+      "matrixCols": {
+        "grade": "الدرجة والنوع",
+        "grade__review": "REVIEW",
+        "process": "المعالجة",
+        "process__review": "REVIEW",
+        "defects": "معيار العيوب",
+        "defects__review": "REVIEW",
+        "screen": "الغربال",
+        "screen__review": "REVIEW",
+        "moisture": "الرطوبة",
+        "moisture__review": "REVIEW",
+        "application": "الاستخدام المعتاد",
+        "application__review": "REVIEW"
+      },
+      "gradeRows": [
+        {
+          "_review": "REVIEW",
+          "grade": "الدرجة 1 (مغسولة)",
+          "process": "تخمير رطب، غسيل، تجفيف على أسرة مرتفعة",
+          "defects": "0 - 3 عيوب لكل 300 جم (معيار نموذجي)",
+          "screen": "14 - 16",
+          "moisture": "10.5% - 11.4%",
+          "application": "فلتر أحادي المصدر وإسبريسو زهري"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "الدرجة 1 (مجففة)",
+          "process": "كرز كامل مجفف 18 - 24 يومًا على طاولات مرتفعة",
+          "defects": "0 - 3 عيوب لكل 300 جم (معيار نموذجي)",
+          "screen": "14 - 16",
+          "moisture": "10.4% - 11.3%",
+          "application": "فلتر مختص بإيحاءات فاكهية وأحادي المصدر"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "الدرجة 2 (مغسولة)",
+          "process": "تخمير رطب وغسيل في القنوات",
+          "defects": "4 - 12 عيبًا لكل 300 جم (معيار نموذجي)",
+          "screen": "14 - 17",
+          "moisture": "10.5% - 11.5%",
+          "application": "أحادي مصدر مغسول يومي وخلطات إسبريسو مشرقة"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "الدرجة 3 و4 (مجففة)",
+          "process": "كرز مجفف بالشمس، مفروز لونيًا وبالجاذبية",
+          "defects": "13 - 45 عيبًا لكل 300 جم (معيار نموذجي)",
+          "screen": "14 - 18",
+          "moisture": "10.5% - 11.8%",
+          "application": "تحميص تجاري، وموكا، وخلطات إسبريسو أساسية"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "الدرجة 5 (مجففة)",
+          "process": "قهوة إقليمية مجففة بالشمس بكميات تجارية",
+          "defects": "46+ عيبًا منظفة وفق سماح العقد",
+          "screen": "14+",
+          "moisture": "أقل من 12.0%",
+          "application": "التحميص الصناعي واسع النطاق وخلطات الإسبريسو الداكن"
+        }
+      ],
+      "packagingEyebrow": "خيارات التعبئة",
+      "packagingEyebrow__review": "REVIEW",
+      "packagingHeading": "أكياس التصدير والبطانات العازلة للبن الأخضر",
+      "packagingHeading__review": "REVIEW",
+      "packagingItems": [
+        {
+          "_review": "REVIEW",
+          "title": "أكياس خيش غذائية 60 كجم:",
+          "text": "التعبئة القياسية للتصدير (320 كيسًا / نحو 19.2 طن متري لكل حاوية 20 قدم)."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "بطانات GrainPro أو Ecotact محكمة العزل:",
+          "text": "يُوصى بها لجميع لوطات الدرجة 1 والدرجة 2 لحماية الرطوبة والنكهة الطازجة أثناء الشحن البحري."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "كراتين مفرغة من الهواء 30 كجم:",
+          "text": "متاحة عند الطلب لبرامج الميكرولوطات عالية التقييم والحاويات المقسمة."
+        }
+      ],
+      "packagingLink": "راجع حاويات الشحن وشروط التجارة",
+      "packagingLink__review": "REVIEW",
+      "roastedEyebrow": "التوريد المحمص والمطحون بالجملة",
+      "roastedEyebrow__review": "REVIEW",
+      "roastedHeading": "توريد العلامات الخاصة والضيافة المحمص في المنشأ",
+      "roastedHeading__review": "REVIEW",
+      "roastedIntro": "إلى جانب حاويات البن الأخضر، يزود خط التحميص في أديس أبابا مجموعات الضيافة وتجار التجزئة والمستوردين بقهوة إثيوبية محمصة طازجة ومطحونة.",
+      "roastedIntro__review": "REVIEW",
+      "roastedBullets": [
+        "درجات تحميص فاتحة أو متوسطة أو داكنة تقليدية مضبوطة وفق عينات المشتري.",
+        "أكياس مزودة بصمام أحادي الاتجاه لتفريغ الغاز بأحجام 250 جم و500 جم و1 كجم.",
+        "شحن جوي لأقصى نضارة أو تجميع بحري LCL/FCL."
+      ],
+      "roastedBullets__review": "REVIEW",
+      "roastedCta": "اطلب أسعار التحميص بالجملة",
+      "roastedCta__review": "REVIEW",
+      "activeLotsEyebrow": "لوحة العروض النشطة (نموذج)",
+      "activeLotsEyebrow__review": "REVIEW",
+      "activeLotsHeading": "لوطات نموذجية جاهزة للتذوق",
+      "activeLotsHeading__review": "REVIEW",
+      "browseAllOrigins": "تصفح جميع المناطق الإثيوبية الثماني",
+      "browseAllOrigins__review": "REVIEW",
+      "cropPrefix": "محصول",
+      "cropPrefix__review": "REVIEW",
+      "cupPrefix": "التذوق",
+      "cupPrefix__review": "REVIEW"
+    },
+    "origins": {
+      "eyebrow": "مناطق الزراعة",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "مناطق البن الإثيوبي",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "قارن بين جميع المناطق الإثيوبية الثماني من يرغاشيف وغوجي إلى هرر وكافا حسب الارتفاع والمعالجة وموسم الحصاد والإيحاءات.",
+      "metaDescription__review": "REVIEW",
+      "title": "مناطق البن الإثيوبي التي نوفرها ونصدّرها.",
+      "title__review": "REVIEW",
+      "intro": "نوفر بن أرابيكا أخضر مغسولًا ومجففًا قابلًا للتتبع من ثماني مناطق إنتاج رئيسية في إثيوبيا. استعرض خصائص التذوق ونطاقات الارتفاع ومواسم الحصاد أدناه أو افتح صفحة كل منطقة للمواصفات الكاملة.",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "1 ديسمبر 2026",
+      "lastUpdatedLabel__review": "REVIEW",
+      "directoryEyebrow": "الدليل الإقليمي",
+      "directoryEyebrow__review": "REVIEW",
+      "directoryHeading": "استكشف جميع مناطق الإنتاج الثماني",
+      "directoryHeading__review": "REVIEW",
+      "tableEyebrow": "جدول المقارنة (مواصفات نموذجية)",
+      "tableEyebrow__review": "REVIEW",
+      "tableHeading": "الارتفاع ومقاس الغربال وجدول الحصاد للمناطق",
+      "tableHeading__review": "REVIEW",
+      "tableCols": {
+        "origin": "المنطقة",
+        "origin__review": "REVIEW",
+        "altitude": "الارتفاع",
+        "altitude__review": "REVIEW",
+        "process": "المعالجة",
+        "process__review": "REVIEW",
+        "screen": "مقاس الغربال",
+        "screen__review": "REVIEW",
+        "harvest": "فترة الحصاد",
+        "harvest__review": "REVIEW",
+        "profile": "الملف",
+        "profile__review": "REVIEW"
+      },
+      "viewSpecSheet": "عرض بطاقة المواصفات",
+      "viewSpecSheet__review": "REVIEW",
+      "compareGradesCta": "مقارنة مواصفات الدرجات 1-5",
+      "compareGradesCta__review": "REVIEW",
+      "readJournalCta": "اقرأ مجلة المنشأ",
+      "readJournalCta__review": "REVIEW"
+    },
+    "originDetail": {
+      "eyebrow": "ملف المنطقة",
+      "eyebrow__review": "REVIEW",
+      "metaTitleFallback": "ملف المنطقة الإقليمي",
+      "metaTitleFallback__review": "REVIEW",
+      "metaDescriptionFallback": "جدول الحصاد التفصيلي وخصائص السلالة وجاهزية التصدير بالحاويات للبن الإثيوبي الأخضر.",
+      "metaDescriptionFallback__review": "REVIEW",
+      "titleSuffix": "بن أخضر",
+      "titleSuffix__review": "REVIEW",
+      "requestSampleBtn": "اطلب عينة",
+      "requestSampleBtn__review": "REVIEW",
+      "specSheetHeading": "بطاقة مواصفات المنطقة",
+      "specSheetHeading__review": "REVIEW",
+      "flavorNotesHeading": "ملاحظات النكهة",
+      "flavorNotesHeading__review": "REVIEW",
+      "flavorNotesIntroPrefix": "خصائص التذوق المعتادة في لوطات التصدير المفروزة بعناية من",
+      "flavorNotesIntroPrefix__review": "REVIEW",
+      "flavorNotesIntroSuffix": ":",
+      "flavorNotesIntroSuffix__review": "REVIEW",
+      "faqHeadingSuffix": "أسئلة التوريد الشائعة",
+      "faqHeadingSuffix__review": "REVIEW",
+      "relatedOriginsHeading": "مناطق إثيوبية ذات صلة",
+      "relatedOriginsHeading__review": "REVIEW",
+      "relatedNotesHeading": "ملاحظات ميدانية ذات صلة",
+      "relatedNotesHeading__review": "REVIEW"
+    },
+    "requestQuote": {
+      "eyebrow": "استفسار تجاري",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "اطلب عرض سعر للتصدير",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "اطلب عروض أسعار FOB جيبوتي أو CIF للوطات البن الإثيوبي المغسول والمجفف والحاويات المختلطة وتعبئة 60 كجم.",
+      "metaDescription__review": "REVIEW",
+      "title": "اطلب عرض سعر تصدير للبن الأخضر بشروط FOB أو CIF.",
+      "title__review": "REVIEW",
+      "intro": "أرسل لنا المنطقة الإثيوبية المطلوبة، وطريقة المعالجة، وحجم الحاويات التقديري، وميناء الوصول. يرد مكتبنا التجاري في أديس أبابا بقوائم العروض الحالية وجداول التقشير وتوافر العينات.",
+      "intro__review": "REVIEW",
+      "secondaryCta": "هل تحتاج عينة أولاً؟ اطلب عينات خضراء",
+      "secondaryCta__review": "REVIEW",
+      "checklistEyebrow": "قائمة التحقق للمكتب التجاري",
+      "checklistEyebrow__review": "REVIEW",
+      "checklistHeading": "ما يساعدنا على تقديم العرض بشكل أسرع",
+      "checklistHeading__review": "REVIEW",
+      "checklistItems": [
+        {
+          "_review": "REVIEW",
+          "title": "شروط التجارة المفضلة:",
+          "text": "حدّد FOB جيبوتي أو CIF إلى ميناء التفريغ الخاص بك."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "مواصفات التعبئة:",
+          "text": "أكياس خيش قياسية 60 كجم، بطانات GrainPro/Ecotact، أو كراتين مفرغة 30 كجم."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "علامات الحاويات المختلطة:",
+          "text": "اذكر ما إذا كنت تخطط لدمج 2 إلى 4 درجات إثيوبية داخل حاوية 20 قدم واحدة."
+        }
+      ],
+      "directContactsHeading": "جهات اتصال التصدير المباشرة",
+      "directContactsHeading__review": "REVIEW",
+      "incotermsGuide": "دليل شروط التجارة",
+      "incotermsGuide__review": "REVIEW",
+      "lotInquiryTemplate": "استفسار عن اللوط {lotId} ({origin} {process}، {grade}، محصول {cropYear}). يرجى إرسال تفاصيل العرض FOB جيبوتي.",
+      "lotInquiryTemplate__review": "REVIEW",
+      "lotRefInquiryTemplate": "استفسار بخصوص مرجع اللوط {lotRef}.",
+      "lotRefInquiryTemplate__review": "REVIEW",
+      "originMarketInquiryTemplate": "استفسار عن البن الأخضر من {originName} المتجه إلى {market}.",
+      "originMarketInquiryTemplate__review": "REVIEW"
+    },
+    "sampleRequest": {
+      "eyebrow": "التقييم قبل الشحن",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "اطلب عينات بن أخضر",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "اطلب عينات عرض بن إثيوبي أخضر مفرغة من الهواء 250 جم إلى 1 كجم عبر DHL أو FedEx من مختبر التذوق في أديس أبابا.",
+      "metaDescription__review": "REVIEW",
+      "title": "اطلب عينات عرض البن الأخضر قبل توقيع العقد.",
+      "title__review": "REVIEW",
+      "intro": "يرسل مختبر الجودة في أديس أبابا عينات خضراء مفرغة من الهواء بوزن 250 جم إلى 1 كجم عبر البريد الجوي السريع ليقيّم فريقك الرطوبة وتناسق الحبوب وإيحاءات الكوب مباشرة.",
+      "intro__review": "REVIEW",
+      "cta": "جاهز لتسعير الحاويات؟ اطلب عرض سعر",
+      "cta__review": "REVIEW",
+      "howItWorksEyebrow": "آلية إرسال العينات",
+      "howItWorksEyebrow__review": "REVIEW",
+      "howItWorksHeading": "شروط عينات العرض وما قبل الشحن",
+      "howItWorksHeading__review": "REVIEW",
+      "terms": [
+        {
+          "_review": "REVIEW",
+          "title": "أحجام الأكياس القياسية (250 جم - 1 كجم)",
+          "text": "اختر 250 جم أو 300 جم لمحامص العينات الصغيرة، أو 500 جم إلى 1 كجم لجلسات التذوق الموسعة وتجارب التحميص."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "الإرسال بالبريد السريع",
+          "text": "تغادر العينات أديس أبابا عبر DHL Express أو FedEx Priority (3 إلى 5 أيام عمل استرشادية)، ويمكن للمشترين استخدام رقم حساب الشحن الخاص بهم."
+        },
+        {
+          "_review": "REVIEW",
+          "title": "نافذة حجز اللوط",
+          "text": "أثناء شحن العينات، نبلغك بالرصيد الحالي للحاوية لتتمكن من التذوق والتأكيد قبل إغلاق التخصيص."
+        }
+      ],
+      "compareGradesLink": "قارن درجات البن الأخضر ومعايير العيوب",
+      "compareGradesLink__review": "REVIEW",
+      "exploreOriginsLink": "استكشف المناطق الإثيوبية ومواسم الحصاد",
+      "exploreOriginsLink__review": "REVIEW"
+    },
+    "trust": {
+      "eyebrow": "التحقق والجودة",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "ضبط الجودة والمستندات",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "افحص نماذج مستندات تصدير البن الإثيوبي الأخضر، وفحوصات الرطوبة المخبرية، والتذوق قبل الشحن، وخطوات التحقق الأربع.",
+      "metaDescription__review": "REVIEW",
+      "title": "ضبط الجودة، وسجلات التتبع، والمستندات النموذجية.",
+      "title__review": "REVIEW",
+      "intro": "تعتمد كل حاوية مُصدّرة على مستندات قابلة للتحقق بقدر اعتمادها على نقاء الكوب. فيما يلي معاينات نموذجية عامة لقوالب مستنداتنا التجارية مع خطوات التحقق الأربع قبل إبحار السفينة.",
+      "intro__review": "REVIEW",
+      "primaryCta": "مراجعة الجاهزية لقواعد إزالة الغابات الأوروبية",
+      "primaryCta__review": "REVIEW",
+      "templatesEyebrow": "قوالب نموذجية",
+      "templatesEyebrow__review": "REVIEW",
+      "templatesHeading": "معاينات مستندات التصدير القياسية",
+      "templatesHeading__review": "REVIEW",
+      "templatesIntro": "بطاقات مستندات توضيحية معروضة للعرض النموذجي. تحصل الشحنات المتعاقد عليها على شهادات خاصة بالمعاملة تطابق علامة اللوط المحجوز.",
+      "templatesIntro__review": "REVIEW",
+      "verificationEyebrow": "التحقق من الجودة",
+      "verificationEyebrow__review": "REVIEW",
+      "verificationHeading": "كيف يتم التحقق من كل شحنة",
+      "verificationHeading__review": "REVIEW",
+      "verificationSteps": [
+        {
+          "_review": "REVIEW",
+          "number": "01",
+          "title": "وسم اللوط في المنشأ",
+          "description": "تُسجل لوطات البرشمان والكرز المجفف بالشمس حسب محطة الغسيل وأسبوع الحصاد ومجموعة طاولات التجفيف قبل التقشير في أديس أبابا."
+        },
+        {
+          "_review": "REVIEW",
+          "number": "02",
+          "title": "الفحص الفيزيائي في المطحنة الجافة",
+          "description": "تُسجل قياسات الرطوبة (10.5% - 11.5%) وتوزيع الغربال والفرز اللوني البصري مقارنة بالدرجة المتفق عليها في العقد."
+        },
+        {
+          "_review": "REVIEW",
+          "number": "03",
+          "title": "التحقق المزدوج من العينات",
+          "description": "يقيّم المحمصون عينة العرض أولاً، تليها عينة ما قبل الشحن المختومة المسحوبة من الأكياس المعبأة خصيصًا لتحميل الحاوية."
+        },
+        {
+          "_review": "REVIEW",
+          "number": "04",
+          "title": "حزمة المستندات قبل الإبحار",
+          "description": "تُراجع الفاتورة التجارية وقائمة التعبئة وشهادة المنشأ والشهادة الصحية النباتية وقياسات الوزن المستقلة في الميناء قبل الإصدار."
+        }
+      ],
+      "shippingLink": "قائمة الشحن والمستندات",
+      "shippingLink__review": "REVIEW",
+      "eudrLink": "الجاهزية لقواعد إزالة الغابات الأوروبية",
+      "eudrLink__review": "REVIEW"
+    },
+    "eudr": {
+      "eyebrow": "الجاهزية التنظيمية",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "الجاهزية للائحة إزالة الغابات الأوروبية",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "تعرّف على متطلبات لائحة إزالة الغابات الأوروبية لواردات البن وراجع بيانات التتبع والمواقع الجغرافية التي تعدّها Buna Ridge عند الطلب.",
+      "metaDescription__review": "REVIEW",
+      "breadcrumbLabel": "الجاهزية لقواعد إزالة الغابات الأوروبية",
+      "breadcrumbLabel__review": "REVIEW",
+      "title": "قواعد إزالة الغابات الأوروبية: ما تطلبه وما البيانات التي نوفرها.",
+      "title__review": "REVIEW",
+      "intro": "تطلب لائحة الاتحاد الأوروبي لإزالة الغابات من المستوردين الذين يطرحون البن الأخضر في السوق الأوروبية تنظيم ملفات عناية واجبة تربط اللوطات بقطع الأراضي المنتجة. وتُعدّ Buna Ridge Coffee Export سجلات منشأ منظمة وبيانات مواقع جغرافية عند الطلب.",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "1 ديسمبر 2026",
+      "lastUpdatedLabel__review": "REVIEW",
+      "primaryCta": "ناقش تتبع اللوطات في طلب عرض سعر",
+      "primaryCta__review": "REVIEW",
+      "secondaryCta": "عرض المستندات النموذجية",
+      "secondaryCta__review": "REVIEW",
+      "overviewEyebrow": "نظرة عامة مبسطة",
+      "overviewEyebrow__review": "REVIEW",
+      "overviewHeading": "فهم احتياجات التوثيق لدى المشترين",
+      "overviewHeading__review": "REVIEW",
+      "overviewParagraphs": [
+        "بالنسبة لواردات البن الأخضر الداخلة إلى الاتحاد الأوروبي، يُطلب عادةً من المشترين الاحتفاظ بسجلات تتبع على مستوى اللوط توضح بلد الإنتاج وإحداثيات الموقع الجغرافي (أو المضلعات للقطع التي تزيد عن أربعة هكتارات) والإطار الزمني للحصاد قبل تقديم بيانات العناية الواجبة الجمركية.",
+        "في إثيوبيا، يأتي إنتاج البن في الغالب من ملايين حدائق صغار المزارعين التي تسلم الكرز لمحطات الغسيل الإقليمية، وتختلف تغطية رسم الخرائط حسب المديرية والبرنامج التعاوني وسنة الحصاد.",
+        "ولتجنب أي ادعاءات عامة، توضح Buna Ridge مسبقًا في كل ورقة عرض اللوطات التي تشمل ملفات إحداثيات مسجلة واللوطات التي تحمل تتبعًا قياسيًا على مستوى محطة الغسيل فقط، بينما تبقى التزامات العناية الواجبة النهائية على عاتق المستورد."
+      ],
+      "overviewParagraphs__review": "REVIEW",
+      "asideEyebrow": "تنبيه النطاق النموذجي",
+      "asideEyebrow__review": "REVIEW",
+      "asideHeading": "سياق مهم",
+      "asideHeading__review": "REVIEW",
+      "asideBullets": [
+        "جميع الأوصاف في هذه الصفحة تعكس قدرات تجريبية ومسارات تصدير توضيحية.",
+        "لا تصدر Buna Ridge Coffee Export آراء قانونية أو شهادات امتثال تنظيمية من طرف ثالث.",
+        "تُشارك ملفات الإحداثيات المتاحة مع عروض اللوطات المحددة لتحقق المشتري قبل التعاقد."
+      ],
+      "asideBullets__review": "REVIEW",
+      "tableHeading": "جدول مواصفات بيانات التتبع",
+      "tableHeading__review": "REVIEW",
+      "tableCols": {
+        "element": "عنصر السجل",
+        "element__review": "REVIEW",
+        "format": "تنسيق البيانات",
+        "format__review": "REVIEW",
+        "availability": "التوافر",
+        "availability__review": "REVIEW"
+      },
+      "dataRows": [
+        {
+          "_review": "REVIEW",
+          "field": "ملخص المنطقة والمحطة الشريكة",
+          "format": "بطاقة عرض منظمة + علامة لوط الفاتورة",
+          "availability": "قياسي عبر جميع اللوطات المصدرة"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "سجلات إحداثيات المواقع الجغرافية",
+          "format": "نقاط إحداثيات WGS84 أو مضلعات الأراضي",
+          "availability": "تُعد عند الطلب حيثما يتوفر مسح المحطة"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "مسار فصل اللوطات",
+          "format": "سجلات تسليم محطة الغسيل وأرقام تشغيل المطحنة",
+          "availability": "قياسي للوطات المختصة المفصولة"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "حزمة العناية الواجبة للمشتري",
+          "format": "ملف ملخص تتبع الشحنة",
+          "availability": "يُجمع لكل عقد تصدير عند الطلب"
+        }
+      ],
+      "browseOriginsLink": "تصفح المناطق الإثيوبية",
+      "browseOriginsLink__review": "REVIEW",
+      "readJournalLink": "اقرأ مجلة المنشأ",
+      "readJournalLink__review": "REVIEW"
+    },
+    "shippingIncoterms": {
+      "eyebrow": "لوجستيات التصدير",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "دليل الشحن وشروط التجارة",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "دليل شحن البن الأخضر FOB جيبوتي وCIF، وسعات حاويات 20 قدم، وأكياس الخيش 60 كجم، وبطانات GrainPro، ومستندات التصدير.",
+      "metaDescription__review": "REVIEW",
+      "title": "شروط FOB جيبوتي، وCIF، وأحمال الحاويات، ومستندات التصدير.",
+      "title__review": "REVIEW",
+      "intro": "نظرًا لأن إثيوبيا دولة حبيسة، تبحر جميع صادرات البن الأخضر المعبأة في حاويات تقريبًا عبر ميناء جيبوتي. وننظم عقودنا أساسًا بشروط FOB جيبوتي أو CIF ميناء الوصول.",
+      "intro__review": "REVIEW",
+      "fobEyebrow": "الشرط التجاري الأساسي",
+      "fobEyebrow__review": "REVIEW",
+      "fobHeading": "FOB جيبوتي",
+      "fobHeading__review": "REVIEW",
+      "fobBody": "تغطي Buna Ridge التقشير الجاف والتعبئة والفحص الجمركي في أديس أبابا والنقل البري إلى جيبوتي والتحميل على السفينة المحددة من المشتري، بينما يتحمل المستورد الشحن البحري والتأمين ورسوم ميناء الوصول.",
+      "fobBody__review": "REVIEW",
+      "cifEyebrow": "الشرط التجاري البديل",
+      "cifEyebrow__review": "REVIEW",
+      "cifHeading": "CIF ميناء الوصول",
+      "cifHeading__review": "REVIEW",
+      "cifBody": "عند الطلب، يؤمّن مكتب اللوجستيات مساحة الحاوية على السفينة والتأمين البحري حتى موانئ التفريغ الرئيسية في أوروبا أو الشرق الأوسط أو آسيا أو أمريكا الشمالية.",
+      "cifBody__review": "REVIEW",
+      "containersHeading": "أحجام الحاويات وأنواع الأكياس",
+      "containersHeading__review": "REVIEW",
+      "containerCols": {
+        "format": "التنسيق",
+        "format__review": "REVIEW",
+        "notes": "السعة / ملاحظات",
+        "notes__review": "REVIEW"
+      },
+      "containerRows": [
+        {
+          "_review": "REVIEW",
+          "format": "حاوية جافة 20 قدم (FCL)",
+          "notes": "حاوية البن القياسية: 320 كيسًا × 60 كجم (نحو 19.2 طن متري)"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "حاوية جافة 40 قدم",
+          "notes": "تخضع لحدود الوزن البرية؛ وتُعقد عادةً كحاويتين 20 قدم FCL للنقل الداخلي في إثيوبيا"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "خيش 60 كجم + بطانة محكمة العزل",
+          "notes": "كيس خيش غذائي مع بطانة داخلية اختيارية GrainPro أو Ecotact"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "كراتين مفرغة 30 كجم",
+          "notes": "عبوتان مفرغتان وزن كل منهما 15 كجم داخل كرتون مقوى للميكرولوطات"
+        }
+      ],
+      "docsHeading": "مجموعة مستندات التصدير القياسية",
+      "docsHeading__review": "REVIEW",
+      "docsIntro": "تُرسل النسخ الممسوحة ضوئيًا بالبريد الإلكتروني عند إبحار السفينة، تليها الأصول بالبريد السريع أو التقديم البنكي وفق شروط L/C أو CAD:",
+      "docsIntro__review": "REVIEW",
+      "exportDocs": [
+        "الفاتورة التجارية والعقد المبدئي",
+        "قائمة التعبئة التفصيلية (حسب علامة اللوط وعدد الأكياس)",
+        "بوليصة شحن نظيفة على ظهر السفينة (أو بوليصة بحرية)",
+        "شهادة المنشأ",
+        "الشهادة الصحية النباتية الصادرة قبل إبحار السفينة",
+        "شهادة الوزن والجودة من جيبوتي / فحص ما قبل الشحن",
+        "ملخص تتبع اللوط وملفات المواقع الجغرافية الاختيارية عند الطلب"
+      ],
+      "exportDocs__review": "REVIEW",
+      "timelineHeading": "الجدول الزمني الاسترشادي للشحن",
+      "timelineHeading__review": "REVIEW",
+      "timelineIntro": "تعتمد أيام العبور الفعلية على حجم الحصاد الموسمي ودور التقشير وجداول خطوط الشحن في البحر الأحمر.",
+      "timelineIntro__review": "REVIEW",
+      "timelineCols": {
+        "milestone": "المرحلة",
+        "milestone__review": "REVIEW",
+        "window": "الإطار الاسترشادي",
+        "window__review": "REVIEW",
+        "notes": "ملاحظات تشغيلية",
+        "notes__review": "REVIEW"
+      },
+      "timelineRows": [
+        {
+          "_review": "REVIEW",
+          "stage": "تذوق عينة العرض واعتماد المشتري",
+          "duration": "الأيام 1 - 10 (استرشادي)",
+          "notes": "يعتمد على البريد السريع وجدول التذوق في المحمصة."
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "عقد البيع وتجهيز أداة الدفع",
+          "duration": "الأيام 11 - 15 (استرشادي)",
+          "notes": "فتح الاعتماد المستندي أو تأكيد الدفعة المقدمة المتفق عليها."
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "التقشير الجاف والفرز اللوني والتعبئة العازلة",
+          "duration": "7 - 12 يومًا (استرشادي)",
+          "notes": "سحب عينة ما قبل الشحن بعد وسم الأكياس وإغلاقها."
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "التخليص الجمركي والنقل البري إلى جيبوتي",
+          "duration": "5 - 8 أيام (استرشادي)",
+          "notes": "فحص التصدير في أديس أبابا والعبور عبر القطار أو الشاحنات."
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "التحميل على السفينة وإرسال المستندات الأصلية",
+          "duration": "3 - 5 أيام بعد دخول الميناء (استرشادي)",
+          "notes": "تختلف مدة الرحلة البحرية حسب ميناء الوصول وخط الشحن."
+        }
+      ],
+      "primaryCta": "اطلب عرض سعر للشحن والقهوة",
+      "primaryCta__review": "REVIEW",
+      "docsLink": "عرض المستندات النموذجية",
+      "docsLink__review": "REVIEW",
+      "faqLink": "اقرأ الأسئلة الشائعة للمشترين",
+      "faqLink__review": "REVIEW"
+    },
+    "faq": {
+      "eyebrow": "مرجع المستوردين",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "الأسئلة الشائعة للمستوردين",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "إجابات عن 15 سؤالاً للمشترين حول الحد الأدنى للطلب، والحاويات المختلطة، وعينات العرض، وشروط FOB جيبوتي، ومستندات التصدير.",
+      "metaDescription__review": "REVIEW",
+      "title": "الأسئلة الشائعة للمستوردين والمحامص.",
+      "title__review": "REVIEW",
+      "intro": "استعرض 15 إجابة عملية للتوريد تغطي الحد الأدنى للحاويات وحجوزات اللوطات المختلطة وإرسال عينات البن الأخضر، إضافة إلى شروط التجارة ومستندات التصدير وأهداف الرطوبة.",
+      "intro__review": "REVIEW",
+      "contactBtn": "تواصل مع مكتب أديس أبابا",
+      "contactBtn__review": "REVIEW",
+      "shippingLink": "الشحن وشروط التجارة",
+      "shippingLink__review": "REVIEW",
+      "eudrLink": "الجاهزية لإزالة الغابات الأوروبية",
+      "eudrLink__review": "REVIEW"
+    },
+    "blog": {
+      "eyebrow": "مجلة المنشأ",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "ملاحظات ميدانية ومجلة القهوة",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "تقارير ميدانية حول تصنيف البن الإثيوبي، والمعالجة المغسولة مقابل المجففة، وشراء حاويات البن الأخضر مباشرة من أديس أبابا.",
+      "metaDescription__review": "REVIEW",
+      "title": "ملاحظات ميدانية ومعايير الفرز وإرشادات المشترين.",
+      "title__review": "REVIEW",
+      "intro": "إحاطات تقنية من مختبر التذوق ومكتب لوجستيات التصدير في أديس أبابا تغطي فرز العيوب وطرق المعالجة ونوافذ الحجز الموسمية للمحامص والمستوردين الدوليين.",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "1 ديسمبر 2026",
+      "lastUpdatedLabel__review": "REVIEW",
+      "latestHeading": "أحدث إحاطات التوريد",
+      "latestHeading__review": "REVIEW",
+      "featuredOriginsHeading": "مناطق إثيوبية مميزة",
+      "featuredOriginsHeading__review": "REVIEW"
+    },
+    "blogDetail": {
+      "eyebrow": "مقالة في المجلة",
+      "eyebrow__review": "REVIEW",
+      "metaTitleFallback": "تقرير تصدير",
+      "metaTitleFallback__review": "REVIEW",
+      "metaDescriptionFallback": "ملاحظات ميدانية وإرشادات توريد عملية من مكتب تصدير القهوة في أديس أبابا.",
+      "metaDescriptionFallback__review": "REVIEW",
+      "relatedNotesHeading": "ملاحظات ميدانية ذات صلة",
+      "relatedNotesHeading__review": "REVIEW",
+      "relatedOriginsHeading": "مناطق إثيوبية ذات صلة",
+      "relatedOriginsHeading__review": "REVIEW",
+      "readBriefing": "اقرأ التقرير",
+      "readBriefing__review": "REVIEW"
+    },
+    "contact": {
+      "eyebrow": "مكتب أديس أبابا",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "تواصل مع مكتب التصدير",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "تواصل مع Buna Ridge Coffee Export في أديس أبابا عبر الهاتف أو البريد أو واتساب لحجوزات المحصول الجديد وعينات التذوق والأسعار.",
+      "metaDescription__review": "REVIEW",
+      "title": "تحدث مباشرة مع مكتب التصدير لدينا في أديس أبابا.",
+      "title__review": "REVIEW",
+      "intro": "تواصل مع فريقنا التجاري في أديس أبابا لحجز تخصيصات المحصول الإثيوبي الجديد، أو ترتيب إرسال عينات البن الأخضر، أو متابعة مواعيد تحميل السفن عبر جيبوتي.",
+      "intro__review": "REVIEW",
+      "secondaryCta": "الشحن وشروط التجارة",
+      "secondaryCta__review": "REVIEW",
+      "hqEyebrow": "المقر الرئيسي في أديس أبابا (تجريبي)",
+      "hqEyebrow__review": "REVIEW",
+      "hqHeading": "قنوات التواصل المباشر",
+      "hqHeading__review": "REVIEW",
+      "officeLabel": "مكتب التصدير ومختبر التذوق",
+      "officeLabel__review": "REVIEW",
+      "officePrefix": "منطقة بولي،",
+      "officePrefix__review": "REVIEW",
+      "phoneLabel": "الهاتف",
+      "phoneLabel__review": "REVIEW",
+      "emailLabel": "بريد المكتب التجاري",
+      "emailLabel__review": "REVIEW",
+      "hoursLabel": "ساعات العمل (EAT / UTC+3)",
+      "hoursLabel__review": "REVIEW",
+      "whatsappBtn": "راسلنا عبر واتساب",
+      "whatsappBtn__review": "REVIEW",
+      "faqLink": "الأسئلة الشائعة للمشترين",
+      "faqLink__review": "REVIEW"
+    },
+    "privacy": {
+      "eyebrow": "إشعار قانوني",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "سياسة الخصوصية",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "إشعار الخصوصية الذي يوضح كيفية تعامل Buna Ridge Coffee Export مع بيانات طلبات عروض الأسعار وعناوين إرسال العينات.",
+      "metaDescription__review": "REVIEW",
+      "title": "سياسة الخصوصية لاستفسارات التجارة والعينات.",
+      "title__review": "REVIEW",
+      "intro": "تحترم Buna Ridge Coffee Export سرية معلومات الاتصال الخاصة بالمستوردين والمحامص والشركاء. يوضح هذا الإشعار البيانات التي نجمعها عبر نماذج طلب الأسعار والعينات وكيفية معالجتها.",
+      "intro__review": "REVIEW",
+      "cta": "تواصل مع مكتب التصدير",
+      "cta__review": "REVIEW",
+      "sections": [
+        {
+          "_review": "REVIEW",
+          "heading": "1. المعلومات التي تقدمها",
+          "body": "عند إكمال نموذج طلب عرض سعر أو طلب عينة بن أخضر، فإنك تزودنا ببيانات الاتصال التجارية بما في ذلك الاسم واسم المحمصة أو الشركة وبريد العمل وبلد الوجهة وعنوان التوصيل."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "2. كيفية استخدام بيانات الاستفسار",
+          "body": "تُستخدم البيانات المقدمة فقط لإعداد عروض أسعار البن، وترتيب إرسال عينات التقييم من أديس أبابا، وتنسيق مستندات الشحن، ولا نبيع قوائم المشترين لأي طرف ثالث."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "3. تنبيه البيئة التجريبية",
+          "body": "تُعرض Buna Ridge Coffee Export هنا كموقع مصدّر تجريبي يضم بطاقات لوطات ونماذج استفسار لأغراض المعاينة التجارية."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "4. طلبات الوصول والحذف",
+          "body": "يمكن للمستوردين أو الشركاء طلب تحديث أو حذف مراسلات الاستفسار في أي وقت عبر مراسلة info@bunaridge.example."
+        }
+      ],
+      "termsLink": "شروط التجارة",
+      "termsLink__review": "REVIEW"
+    },
+    "terms": {
+      "eyebrow": "إشعار قانوني",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "شروط التجارة والاستخدام",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "الشروط التجارية، وإخلاء المسؤولية عن بطاقات اللوطات، وأولوية عينة ما قبل الشحن، والجداول الزمنية لعروض البن الأخضر.",
+      "metaDescription__review": "REVIEW",
+      "title": "شروط التجارة واستخدام الموقع التجريبي.",
+      "title__review": "REVIEW",
+      "intro": "تعمل جميع أوصاف البن وجداول التوافر والجداول الزمنية الاسترشادية المعروضة على هذا الموقع كمعلومات تجارية أولية، وتخضع كل معاملة تصدير فعلية لعقود البيع الموقعة وشروط Incoterms.",
+      "intro__review": "REVIEW",
+      "cta": "عرض الشحن وشروط التجارة",
+      "cta__review": "REVIEW",
+      "sections": [
+        {
+          "_review": "REVIEW",
+          "heading": "1. العروض الاسترشادية والتوافر",
+          "body": "تعكس جداول اللوطات الحالية ومواسم الحصاد الإمدادات الموسمية التمثيلية وتبقى خاضعة للتأكيد النهائي عند توقيع العقد، ولا يُنشئ إرسال طلب عرض السعر التزامًا نهائيًا قبل إصدار الفاتورة الأولية الموقعة."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "2. العينات وأولوية العقود",
+          "body": "تساعد عينات العرض في اختيار اللوط، بينما تحدد عينات ما قبل الشحن المسحوبة بعد التقشير الجاف الاعتماد النهائي قبل التحميل في ميناء جيبوتي، وتسود عقود التصدير المكتوبة على الملخصات العامة."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "3. الجداول الزمنية واللوجستيات",
+          "body": "جميع مدد التقشير والنقل البري والإبحار المعروضة استرشادية وتعتمد على التخليص الجمركي وحركة الممر البري وحجوزات السفن في ميناء جيبوتي."
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "4. تنبيه العلامة التجارية النموذجية",
+          "body": "Buna Ridge Coffee Export اسم تجاري تخيلي لمصدّر أُنشئ لأغراض العرض التوضيحي، وتحمل معاينات المستندات علامات مائية نموذجية ولا تمثل تراخيص رسمية."
+        }
+      ],
+      "privacyLink": "سياسة الخصوصية",
+      "privacyLink__review": "REVIEW",
+      "contactLink": "تواصل معنا",
+      "contactLink__review": "REVIEW"
+    },
+    "notFound": {
+      "title": "الصفحة غير موجودة",
+      "title__review": "REVIEW",
+      "description": "تعذر العثور على الصفحة المطلوبة في بوابة التصدير هذه.",
+      "description__review": "REVIEW",
+      "returnHome": "العودة إلى الرئيسية",
+      "returnHome__review": "REVIEW"
+    }
+  },
+  "about": {
+    "sectionAriaLabel": "عن شركة Buna Ridge Coffee Export",
+    "sectionAriaLabel__review": "REVIEW",
+    "intro": {
+      "eyebrow": "من نحن",
+      "eyebrow__review": "REVIEW",
+      "heading": "من مرتفعات إثيوبيا إلى محمصتك: قابل للتتبع، مفحوص، وفي الموعد.",
+      "heading__review": "REVIEW",
+      "scrollPrompt": "مرّر للاستكشاف",
+      "scrollPrompt__review": "REVIEW"
+    },
+    "cards": [
+      {
+        "_review": "REVIEW",
+        "eyebrow": "من نحن",
+        "title": "جذور راسخة في البن الإثيوبي",
+        "text": "مزارع شريكة ومحطات غسل في أفضل مناطق إنتاج البن الإثيوبية.",
+        "alt": "أسرّة تجفيف مرتفعة في محطة غسل للبن الإثيوبي بالمرتفعات"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "ما نقدمه",
+        "title": "بن أخضر، لوطًا تلو الآخر",
+        "text": "أرابيكا مغسولة ومجففة، تُعرض كلوطات مستقلة بمواصفات كاملة.",
+        "alt": "حبوب بن إثيوبي أخضر مفروزة ومفحوصة لكل لوط على حدة"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "كيف نعمل",
+        "title": "العينات قبل العقود",
+        "text": "يُتذوق كل لوط ويُصنَّف بدقة. أنت تعتمد العينة أولًا.",
+        "alt": "تحميص عينات وملاعق تذوق مُعدّة للاعتماد قبل توقيع العقد"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "وعدنا",
+        "title": "وضوح وتوثيق والتزام بالموعد",
+        "text": "إجابات مباشرة، مستندات تصدير مكتملة، وشحنات تصل في موعدها.",
+        "alt": "أكياس خيش بوزن 60 كجم من البن الأخضر جاهزة للتحميل البحري"
+      }
+    ],
+    "navProgressAria": "تقدم بطاقات القسم",
+    "navProgressAria__review": "REVIEW",
+    "jumpToCardLabel": "الانتقال إلى البطاقة",
+    "jumpToCardLabel__review": "REVIEW",
+    "outro": {
+      "heading": "لنوفر لوطك القادم.",
+      "heading__review": "REVIEW",
+      "buttonLabel": "اطلب عرض سعر",
+      "buttonLabel__review": "REVIEW"
+    }
+  },
+  "services": {
+    "sectionLabel": "ما نوفره",
+    "sectionLabel__review": "REVIEW",
+    "previewAriaLabel": "قائمة الخدمات التالية",
+    "previewAriaLabel__review": "REVIEW",
+    "prevAriaLabel": "الخدمة السابقة",
+    "prevAriaLabel__review": "REVIEW",
+    "nextAriaLabel": "الخدمة التالية",
+    "nextAriaLabel__review": "REVIEW",
+    "progressAriaLabel": "الوقت المتبقي للخدمة التالية",
+    "progressAriaLabel__review": "REVIEW",
+    "switchToPrefix": "انتقل إلى",
+    "switchToPrefix__review": "REVIEW",
+    "services": [
+      {
+        "_review": "REVIEW",
+        "eyebrow": "الخدمة 01",
+        "title": "تصدير البن الأخضر",
+        "text": "لوطات أرابيكا مغسولة ومجففة، معبأة في أكياس خيش سعة 60 كجم، بنظام FOB.",
+        "buttonLabel": "عرض التفاصيل",
+        "alt": "لوطات تصدير البن الإثيوبي الأخضر المعبأة في أكياس خيش 60 كجم"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "الخدمة 02",
+        "title": "ميكرولوطات مختصة",
+        "text": "لوطات صغيرة قابلة للتتبع مع ملاحظات التذوق لمحامص القهوة المختصة.",
+        "buttonLabel": "عرض التفاصيل",
+        "alt": "ميكرولوطات قهوة إثيوبية مختصة قابلة للتتبع من المرتفعات"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "الخدمة 03",
+        "title": "توريد البن المحمص والمطحون",
+        "text": "قهوة محمصة ومطحونة لقطاع الجملة والعلامات التجارية الخاصة.",
+        "buttonLabel": "عرض التفاصيل",
+        "alt": "توريد البن الإثيوبي المحمص والمطحون لمشتري الجملة"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "الخدمة 04",
+        "title": "العلامة الخاصة والتعبئة",
+        "text": "علامتك التجارية بتعبئتنا: أكياس مخصصة وبطانات داخلية وملصقات.",
+        "buttonLabel": "عرض التفاصيل",
+        "alt": "تعبئة القهوة بالعلامة الخاصة والأكياس المخصصة والملصقات"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "الخدمة 05",
+        "title": "الشحن ومستندات التصدير",
+        "text": "تحميل الحاويات ومستندات التصدير والتتبع، نتولاها بالكامل نيابة عنك.",
+        "buttonLabel": "عرض التفاصيل",
+        "alt": "تحميل حاويات القهوة ومستندات التصدير وتتبع الشحنات"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "الخدمة 06",
+        "title": "الجودة والتتبع",
+        "text": "تقييم التذوق والفرز الفيزيائي وسجلات اللوطات التي يمكنك التحقق منها.",
+        "buttonLabel": "عرض التفاصيل",
+        "alt": "تذوق البن الأخضر وفرزه وسجلات التتبع الموثقة"
+      }
+    ]
+  }
+}

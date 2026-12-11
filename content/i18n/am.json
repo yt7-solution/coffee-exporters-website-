@@ -1,0 +1,2254 @@
+{
+  "_reviewNotice": "REVIEW — ሁሉም የተተረጎሙ ጽሑፎች በአፍ መፍቻ ቋንቋ ተናጋሪ እንዲገመገሙ በ REVIEW ምልክት ተደርጎባቸዋል።",
+  "meta": {
+    "titleSuffix": "Buna Ridge Coffee Export",
+    "titleSuffix__review": "REVIEW",
+    "siteName": "Buna Ridge Coffee Export",
+    "siteName__review": "REVIEW",
+    "tagline": "ከኢትዮጵያ ደጋማ አካባቢዎች የተገኘ ጥሬ ቡና በቀጥታ ለዓለም አቀፍ ቆላፊዎችና አስመጪዎች የሚላክ።",
+    "tagline__review": "REVIEW",
+    "siteDescription": "ቡና ሪጅ የቡና ላኪ ከአዲስ አበባ ዱካው የሚታወቅ የታጠበ እና ያልታጠበ የኢትዮጵያ ጥሬ ቡና ለዓለም አቀፍ አስመጪዎች ያቀርባል።",
+    "siteDescription__review": "REVIEW",
+    "demoNotice": "የሙከራ ንድፍ - የናሙና ይዘት",
+    "demoNotice__review": "REVIEW",
+    "address": "አዲስ አበባ፣ ኢትዮጵያ",
+    "address__review": "REVIEW",
+    "hoursValue": "ሰኞ - ዓርብ፡ 08:30 - 17:30 EAT · ቅዳሜ፡ 09:00 - 13:00 EAT",
+    "hoursValue__review": "REVIEW"
+  },
+  "header": {
+    "skipToContent": "ወደ ዋናው ይዘት ይዝለሉ",
+    "skipToContent__review": "REVIEW",
+    "primaryNavLabel": "ዋና አሰሳ",
+    "primaryNavLabel__review": "REVIEW",
+    "languageSwitcherLabel": "የቋንቋ መምረጫ",
+    "languageSwitcherLabel__review": "REVIEW",
+    "openMenuLabel": "የአሰሳ ምናሌን ይክፈቱ",
+    "openMenuLabel__review": "REVIEW",
+    "closeMenuLabel": "የአሰሳ ምናሌን ይዝጉ",
+    "closeMenuLabel__review": "REVIEW",
+    "requestQuoteCta": "ዋጋ ይጠይቁ",
+    "requestQuoteCta__review": "REVIEW",
+    "logoAlt": "Buna Ridge Coffee Export — የኢትዮጵያ ቡና ላኪ ዓርማ",
+    "logoAlt__review": "REVIEW",
+    "nav": {
+      "home": "መነሻ",
+      "home__review": "REVIEW",
+      "about": "ስለ እኛ",
+      "about__review": "REVIEW",
+      "products": "ምርቶች",
+      "products__review": "REVIEW",
+      "origins": "መገኛዎች",
+      "origins__review": "REVIEW",
+      "trust": "ጥራት",
+      "trust__review": "REVIEW",
+      "blog": "መጽሔት",
+      "blog__review": "REVIEW",
+      "contact": "ያግኙን",
+      "contact__review": "REVIEW"
+    }
+  },
+  "footer": {
+    "companyColumnTitle": "ኩባንያ",
+    "companyColumnTitle__review": "REVIEW",
+    "sourcingColumnTitle": "ቡና እና ሎጂስቲክስ",
+    "sourcingColumnTitle__review": "REVIEW",
+    "complianceColumnTitle": "እምነት እና ሕጋዊ",
+    "complianceColumnTitle__review": "REVIEW",
+    "contactHeading": "የኤክስፖርት ቢሮ",
+    "contactHeading__review": "REVIEW",
+    "languagesHeading": "ቋንቋዎች",
+    "languagesHeading__review": "REVIEW",
+    "whatsappLabel": "የዋትስአፕ ኤክስፖርት ቢሮ",
+    "whatsappLabel__review": "REVIEW",
+    "links": {
+      "home": "መነሻ",
+      "home__review": "REVIEW",
+      "about": "ስለ Buna Ridge",
+      "about__review": "REVIEW",
+      "greenCoffee": "የጥሬ ቡና ሎቶች",
+      "greenCoffee__review": "REVIEW",
+      "origins": "የኢትዮጵያ መገኛዎች",
+      "origins__review": "REVIEW",
+      "requestQuote": "ዋጋ ይጠይቁ",
+      "requestQuote__review": "REVIEW",
+      "sampleRequest": "የጥሬ ቡና ናሙና ይዘዙ",
+      "sampleRequest__review": "REVIEW",
+      "trust": "ጥራት እና ዱካ መከታተያ",
+      "trust__review": "REVIEW",
+      "eudr": "የEUDR ዝግጁነት",
+      "eudr__review": "REVIEW",
+      "shippingIncoterms": "ማጓጓዣ እና ኢንኮተርምስ",
+      "shippingIncoterms__review": "REVIEW",
+      "faq": "የአስመጪዎች ጥያቄና መልስ",
+      "faq__review": "REVIEW",
+      "blog": "የመገኛ መጽሔት",
+      "blog__review": "REVIEW",
+      "contact": "ያግኙን",
+      "contact__review": "REVIEW",
+      "privacy": "የግላዊነት ፖሊሲ",
+      "privacy__review": "REVIEW",
+      "terms": "የንግድ ውሎች",
+      "terms__review": "REVIEW"
+    },
+    "copyright": "Buna Ridge Coffee Export። መብቱ በሕግ የተጠበቀ ነው።",
+    "copyright__review": "REVIEW"
+  },
+  "common": {
+    "homeLabel": "መነሻ",
+    "homeLabel__review": "REVIEW",
+    "breadcrumbLabel": "የገጽ አቅጣጫ",
+    "breadcrumbLabel__review": "REVIEW",
+    "requestQuoteCta": "ዋጋ ይጠይቁ",
+    "requestQuoteCta__review": "REVIEW",
+    "requestSampleCta": "የጥሬ ቡና ናሙና ይዘዙ",
+    "requestSampleCta__review": "REVIEW",
+    "backToOrigins": "ሁሉንም መገኛዎች ይመልከቱ",
+    "backToOrigins__review": "REVIEW",
+    "backToBlog": "ወደ መገኛ መጽሔት ይመለሱ",
+    "backToBlog__review": "REVIEW",
+    "relatedLinksHeading": "ተዛማጅ ገጾችን ያስሱ",
+    "relatedLinksHeading__review": "REVIEW",
+    "lastUpdatedLabel": "መጨረሻ የዘመነበት፡",
+    "lastUpdatedLabel__review": "REVIEW",
+    "viewDetails": "ዝርዝር ይመልከቱ",
+    "viewDetails__review": "REVIEW",
+    "readArticle": "ጽሑፉን ያንብቡ",
+    "readArticle__review": "REVIEW",
+    "explorePrefix": "ያስሱ",
+    "explorePrefix__review": "REVIEW",
+    "orderSample": "ናሙና ይዘዙ",
+    "orderSample__review": "REVIEW",
+    "quoteAction": "ዋጋ",
+    "quoteAction__review": "REVIEW",
+    "whatsappDesk": "የዋትስአፕ ቢሮ",
+    "whatsappDesk__review": "REVIEW",
+    "requiredNotice": "በ * ምልክት የተደረገባቸው ግዴታ ናቸው",
+    "requiredNotice__review": "REVIEW",
+    "englishNotice": "የመጽሔት ጽሑፎች በእንግሊዝኛ ይታተማሉ፤ አሰሳውና የክልል ማጠቃለያዎች ግን በመረጡት ቋንቋ ይታያሉ።",
+    "englishNotice__review": "REVIEW"
+  },
+  "home": {
+    "eyebrow": "የኢትዮጵያ ጥሬ ቡና ኤክስፖርት",
+    "eyebrow__review": "REVIEW",
+    "title": "የኢትዮጵያ ቡና፣ ከእርሻ እስከ ወደብ ዱካው የሚታወቅ።",
+    "title__review": "REVIEW",
+    "subtitle": "ከሲዳሞ፣ ጉጂ፣ ይርጋጨፌ እና ሌሎችም የታጠቡ እና ያልታጠቡ ሎቶች። ናሙና በቀናት ውስጥ፣ በስምምነት ውል ይላካል።",
+    "subtitle__review": "REVIEW",
+    "primaryCta": "ዋጋ ይጠይቁ",
+    "primaryCta__review": "REVIEW",
+    "secondaryCta": "ናሙና ይጠይቁ",
+    "secondaryCta__review": "REVIEW",
+    "seeLotsLink": "ያሉትን ሎቶች ይመልከቱ",
+    "seeLotsLink__review": "REVIEW",
+    "posterAlt": "የኢትዮጵያ ጥሬ ቡና ምርትና ለኤክስፖርት ዝግጅት",
+    "posterAlt__review": "REVIEW",
+    "trustStripLabel": "የላኪው ማረጋገጫዎች እና የንግድ ውሎች",
+    "trustStripLabel__review": "REVIEW",
+    "trustItems": {
+      "licensed": "ፈቃድ ያለው ላኪ (ናሙና)",
+      "licensed__review": "REVIEW",
+      "traceability": "የሎት ደረጃ ዱካ መከታተያ",
+      "traceability__review": "REVIEW",
+      "samples": "ከውል በፊት ናሙና",
+      "samples__review": "REVIEW",
+      "fobTerms": "የFOB ውሎች",
+      "fobTerms__review": "REVIEW",
+      "exportDocs": "የኤክስፖርት ሰነዶች ተካትተዋል",
+      "exportDocs__review": "REVIEW",
+      "multiLanguage": "በ5 ቋንቋዎች ድጋፍ",
+      "multiLanguage__review": "REVIEW"
+    },
+    "stackingAbout": {
+      "sectionAriaLabel": "ስለ Buna Ridge Coffee Export",
+      "sectionAriaLabel__review": "REVIEW",
+      "scrollPrompt": "ለማሰስ ወደ ታች ይሸብልሉ",
+      "scrollPrompt__review": "REVIEW",
+      "navProgressAria": "የካርድ አሰሳ ሂደት",
+      "navProgressAria__review": "REVIEW",
+      "jumpToCardLabel": "ወደ ካርድ ይዝለሉ",
+      "jumpToCardLabel__review": "REVIEW",
+      "intro": {
+        "eyebrow": "ስለ እኛ",
+        "eyebrow__review": "REVIEW",
+        "heading": "ከኢትዮጵያ ደጋማ አካባቢዎች እስከ እርስዎ መቁያ ቤት፡ ዱካው የሚታወቅ፣ የተፈተሸ፣ በሰዓቱ የሚደርስ።",
+        "heading__review": "REVIEW"
+      },
+      "cards": [
+        {
+          "_review": "REVIEW",
+          "eyebrow": "ማን ነን",
+          "title": "በኢትዮጵያ ቡና ሥር የሰደደ",
+          "text": "በኢትዮጵያ ዋና ዋና የቡና ክልሎች ውስጥ ከአጋር እርሻዎችና የእጥበት ጣቢያዎች ጋር በመስራት ለዓለም አቀፍ አስመጪዎችና ቆላፊዎች የምናቀርብ የኤክስፖርት ድርጅት ነን።",
+          "alt": "የኢትዮጵያ ደጋማ የቡና ከፍታዎችን የሚያሳዩ መስመሮች"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "የምንሰራው",
+          "title": "ጥሬ ቡና፣ ሎት በሎት",
+          "text": "ከሲዳሞ፣ ጉጂ፣ ይርጋጨፌ፣ ጅማ እና ሊሙ የታጠበና ያልታጠበ አረቢካ ከሙሉ የዝርዝር መግለጫ ጋር በየሎቱ ይቀርባል።",
+          "alt": "የኢትዮጵያ ጥሬ ቡና ሎት መለኪያዎችን የሚወክሉ መዋቅራዊ መስመሮች"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "አሰራራችን",
+          "title": "ከውል በፊት ናሙና",
+          "text": "እያንዳንዱ ሎት ከመቅረቡ በፊት በቅምሻና በደረጃ ይፈተሻል። በመጀመሪያ ናሙናውን ያጸድቃሉ፣ ከዚያ ውሎችን ተስማምተን መላኪያውን እናዘጋጃለን።",
+          "alt": "ቅድመ-መላኪያ ቅምሻንና የጥራት ደረጃ አሰጣጥን የሚያሳይ ክብ"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "ቃላችን",
+          "title": "ግልጽ፣ በሰዓቱ፣ በሰነድ የተደገፈ",
+          "text": "ቀጥተኛ መልሶች፣ ትክክለኛ የክምችት መረጃ እና የተሟላ የኤክስፖርት ሰነዶች፣ ኮንቴይነርዎ ቃል በገባነው ጊዜ እንዲደርስ።",
+          "alt": "ከኢትዮጵያ በሰነድ የተደገፈ የኮንቴይነር ጭነትን የሚወክል ቅርጽ"
+        }
+      ],
+      "outro": {
+        "heading": "ቀጣዩን ሎትዎን አብረን እናዘጋጅ።",
+        "heading__review": "REVIEW",
+        "buttonLabel": "ዋጋ ይጠይቁ",
+        "buttonLabel__review": "REVIEW"
+      }
+    },
+    "servicesSlider": {
+      "sectionLabel": "የምናቀርበው",
+      "sectionLabel__review": "REVIEW",
+      "previewAriaLabel": "የአገልግሎት አቅርቦቶች ቅድመ ዕይታ",
+      "previewAriaLabel__review": "REVIEW",
+      "prevAriaLabel": "ቀዳሚ አገልግሎት",
+      "prevAriaLabel__review": "REVIEW",
+      "nextAriaLabel": "ቀጣይ አገልግሎት",
+      "nextAriaLabel__review": "REVIEW",
+      "switchToPrefix": "ቀይር ወደ",
+      "switchToPrefix__review": "REVIEW",
+      "services": [
+        {
+          "_review": "REVIEW",
+          "eyebrow": "አገልግሎት 01",
+          "title": "የጥሬ ቡና ኤክስፖርት",
+          "text": "የታጠበና ያልታጠበ አረቢካ ሎቶች፣ በ60 ኪ.ግ የጆንያ ከረጢቶች የታሸገ፣ FOB።",
+          "buttonLabel": "ዝርዝር ይመልከቱ",
+          "alt": "በ60 ኪ.ግ የጆንያ ከረጢት የታሸጉ የኢትዮጵያ ጥሬ ቡና ሎቶች"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "አገልግሎት 02",
+          "title": "ልዩ ማይክሮ-ሎቶች",
+          "text": "ለልዩ ቡና ቆላፊዎች የቅምሻ መግለጫ ያላቸው ዱካቸው የሚታወቅ አነስተኛ ሎቶች።",
+          "buttonLabel": "ዝርዝር ይመልከቱ",
+          "alt": "ከደጋማ መገኛዎች የመጡ ልዩ የኢትዮጵያ ማይክሮ-ሎቶች"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "አገልግሎት 03",
+          "title": "የተቆላና የተፈጨ አቅርቦት",
+          "text": "ለጅምላ ሽያጭ እና ለግል መለያ (private label) የተቆላና የተፈጨ ቡና።",
+          "buttonLabel": "ዝርዝር ይመልከቱ",
+          "alt": "ለጅምላ ገዢዎች የሚቀርብ የተቆላና የተፈጨ የኢትዮጵያ ቡና"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "አገልግሎት 04",
+          "title": "ማሸግ እና መላክ",
+          "text": "የኤክስፖርት ማሸግ፣ ሰነዶች እና የኮንቴይነር መጫን ሁሉም በእኛ በኩል ይከናወናል።",
+          "buttonLabel": "ዝርዝር ይመልከቱ",
+          "alt": "የቡና ኤክስፖርት ማሸጊያ፣ የመላኪያ ሰነዶች እና የኮንቴይነር ጭነት"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "አገልግሎት 05",
+          "title": "ጥራት እና ዱካ መከታተያ",
+          "text": "ሊያረጋግጡት የሚችሉት የቅምሻ ፍተሻ፣ ደረጃ አሰጣጥ እና የሎት መዝገቦች።",
+          "buttonLabel": "ዝርዝር ይመልከቱ",
+          "alt": "የጥሬ ቡና ቅምሻ፣ አካላዊ ደረጃ አሰጣጥ እና የተረጋገጡ የሎት መዝገቦች"
+        }
+      ]
+    },
+    "processHeadingBand": {
+      "eyebrow": "ሂደታችን",
+      "eyebrow__review": "REVIEW",
+      "heading": "እያንዳንዱ ከረጢት ከእርሻ እስከ ወደብ ይከታተላል።",
+      "heading__review": "REVIEW",
+      "subtitle": "ግዥ፣ ደረጃ አሰጣጥ፣ ማሸግ እና መላክ በእያንዳንዱ ደረጃ በሰነድ የተደገፈ ነው።",
+      "subtitle__review": "REVIEW"
+    },
+    "videoBand": {
+      "ariaLabel": "ከደጋማው ስፍራ እስከ ወደብዎ",
+      "ariaLabel__review": "REVIEW",
+      "posterAlt": "የኢትዮጵያ ቡና ዝግጅት እና የወደብ ሎጂስቲክስ መስመር",
+      "posterAlt__review": "REVIEW",
+      "headline": "ከደጋማው ስፍራ እስከ ወደብዎ።",
+      "headline__review": "REVIEW",
+      "ctaLabel": "ትዕዛዝ እንዴት እንደሚሰራ ይመልከቱ",
+      "ctaLabel__review": "REVIEW"
+    },
+    "originsExplorer": {
+      "eyebrow": "የቡና መገኛ ክልሎች",
+      "eyebrow__review": "REVIEW",
+      "heading": "የምናቀርባቸው የኢትዮጵያ መገኛዎች",
+      "heading__review": "REVIEW",
+      "allProfilesLink": "ሁሉም የመገኛ መገለጫዎች",
+      "allProfilesLink__review": "REVIEW",
+      "viewOriginCta": "መገኛውን ይመልከቱ",
+      "viewOriginCta__review": "REVIEW",
+      "prevOriginAria": "ቀዳሚ መገኛ",
+      "prevOriginAria__review": "REVIEW",
+      "nextOriginAria": "ቀጣይ መገኛ",
+      "nextOriginAria__review": "REVIEW",
+      "ringAriaLabel": "የኢትዮጵያ ቡና መገኛዎች ባለ 3-ልዩነት ቀለበት",
+      "ringAriaLabel__review": "REVIEW",
+      "mapAriaLabel": "የኢትዮጵያ ቡና አብቃይ ክልሎች ካርታ",
+      "mapAriaLabel__review": "REVIEW",
+      "focusOriginPrefix": "ወደ መገኛ ቀይር፡",
+      "focusOriginPrefix__review": "REVIEW",
+      "pauseRotationAria": "ሽክርክሪቱን አቁም",
+      "pauseRotationAria__review": "REVIEW",
+      "playRotationAria": "ሽክርክሪቱን አጫውት",
+      "playRotationAria__review": "REVIEW",
+      "dragHint": "ይጎትቱ፣ የካርታ ነጥብ ይንኩ ወይም የቀስት ቁልፎችን ይጠቀሙ",
+      "dragHint__review": "REVIEW",
+      "regionNames": {
+        "_review": "REVIEW",
+        "sidamo": "ሲዳሞ",
+        "guji": "ጉጂ",
+        "yirgacheffe": "ይርጋጨፌ",
+        "jimma": "ጅማ",
+        "limu": "ሊሙ",
+        "harrar": "ሐረር",
+        "kaffa": "ካፋ",
+        "nekemte": "ነቀምቴ"
+      }
+    },
+    "currentLots": {
+      "eyebrow": "የወቅቱ እና የወደፊት አቅርቦት",
+      "eyebrow__review": "REVIEW",
+      "heading": "ያሉ ሎቶች",
+      "heading__review": "REVIEW",
+      "sampleNotice": "ለማሳያ የቀረበ የናሙና መረጃ።",
+      "sampleNotice__review": "REVIEW",
+      "originLabel": "መገኛ",
+      "originLabel__review": "REVIEW",
+      "allOriginsOption": "ሁሉም መገኛዎች",
+      "allOriginsOption__review": "REVIEW",
+      "processLabel": "አዘገጃጀት",
+      "processLabel__review": "REVIEW",
+      "filterGroupAria": "ሎቶችን በአዘገጃጀት ያጣሩ",
+      "filterGroupAria__review": "REVIEW",
+      "processAll": "ሁሉም አዘገጃጀቶች",
+      "processAll__review": "REVIEW",
+      "processWashed": "የታጠበ",
+      "processWashed__review": "REVIEW",
+      "processNatural": "ያልታጠበ",
+      "processNatural__review": "REVIEW",
+      "resetFilters": "ማጣሪያዎችን ዳግም ያስጀምሩ",
+      "resetFilters__review": "REVIEW",
+      "emptyState": "ከተመረጠው መገኛ እና አዘገጃጀት ጋር የሚዛመዱ የናሙና ሎቶች የሉም።",
+      "emptyState__review": "REVIEW",
+      "showAllLots": "ሁሉንም ሎቶች አሳይ",
+      "showAllLots__review": "REVIEW",
+      "moqDefault": "1 x 20 ጫማ ኮንቴይነር (ወደ 19.2 ቶን፣ 320 x 60 ኪ.ግ ከረጢቶች)",
+      "moqDefault__review": "REVIEW",
+      "columns": {
+        "origin": "መገኛ",
+        "origin__review": "REVIEW",
+        "process": "አዘገጃጀት",
+        "process__review": "REVIEW",
+        "grade": "ደረጃ",
+        "grade__review": "REVIEW",
+        "cropYear": "የምርት ዓመት",
+        "cropYear__review": "REVIEW",
+        "cupScore": "የቅምሻ ነጥብ",
+        "cupScore__review": "REVIEW",
+        "moq": "ዝቅተኛ ትዕዛዝ",
+        "moq__review": "REVIEW",
+        "status": "ሁኔታ",
+        "status__review": "REVIEW",
+        "actions": "እርምጃዎች",
+        "actions__review": "REVIEW"
+      },
+      "statusLabels": {
+        "available": "ዝግጁ",
+        "available__review": "REVIEW",
+        "limited": "ውስን",
+        "limited__review": "REVIEW",
+        "sold_out": "ተሽጦ ያለቀ",
+        "sold_out__review": "REVIEW"
+      },
+      "processLabels": {
+        "Washed": "የታጠበ",
+        "Washed__review": "REVIEW",
+        "Natural": "ያልታጠበ",
+        "Natural__review": "REVIEW"
+      },
+      "requestSample": "ናሙና ይጠይቁ",
+      "requestSample__review": "REVIEW",
+      "getQuote": "ዋጋ ያግኙ",
+      "getQuote__review": "REVIEW"
+    },
+    "processSection": {
+      "eyebrow": "የኤክስፖርት ሂደት",
+      "eyebrow__review": "REVIEW",
+      "heading": "ትዕዛዝ እንዴት እንደሚሰራ",
+      "heading__review": "REVIEW",
+      "intro": "ከዚህ በታች ያለው አመላካች የጊዜ ሰሌዳ ነው፤ ትክክለኛው ጊዜ በመከር ወቅት፣ በደረቅ ወፍጮ ወረፋ እና በጅቡቲ ወደብ የመርከብ ቦታ ላይ ይመሰረታል።",
+      "intro__review": "REVIEW",
+      "steps": [
+        {
+          "_review": "REVIEW",
+          "number": "01",
+          "title": "ጥያቄ",
+          "description": "የሚፈልጉትን የኢትዮጵያ መገኛ፣ የአዘገጃጀት ዘዴ፣ ደረጃ፣ የኮንቴይነር ብዛት እና መድረሻ ወደብ ያጋሩን።",
+          "timing": "ቀን 1 (አመላካች)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "02",
+          "title": "ናሙና",
+          "description": "በአየር በታሸጉ 300 ግራም የጥሬ ቡና ናሙናዎችን ከአዲስ አበባ ቅምሻ ላቦራቶሪያችን በፈጣን ፖስታ እንልካለን።",
+          "timing": "ቀናት 2 - 5 (አመላካች)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "03",
+          "title": "ማጽደቅ",
+          "description": "መቁያ ቤትዎ ናሙናውን ቀምሶ ደረጃ ከሰጠ በኋላ መፈጨቱ ከመጀመሩ በፊት የሎቱን ምደባ ያረጋግጣል።",
+          "timing": "ቀናት 6 - 10 (አመላካች)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "04",
+          "title": "ውል እና ስምምነት",
+          "description": "ሁለቱም ወገኖች ዋጋን፣ FOB ጅቡቲ ወይም CIF ኢንኮተርምስን፣ የከረጢት ዓይነትን እና የክፍያ ዘዴን ያጠናቅቃሉ።",
+          "timing": "ቀናት 11 - 14 (አመላካች)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "05",
+          "title": "ማሸግ እና ሰነዶች",
+          "description": "ሎቶች ተፈጭተው በቀለም ይለያሉ፣ በ60 ኪ.ግ ከረጢት ይታሸጋሉ እንዲሁም የኤክስፖርት የምስክር ወረቀት ይዘጋጅላቸዋል።",
+          "timing": "ሳምንታት 3 - 4 (አመላካች)"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "06",
+          "title": "ጭነት እና ክትትል",
+          "description": "ኮንቴይነሮች በጅቡቲ ወደብ ይጫናሉ፤ ዋና የመርከብ ጭነት ሰነዶችና የመከታተያ መረጃ ወዲያውኑ ይላካሉ።",
+          "timing": "ሳምንት 5+ ጉዞ (አመላካች)"
+        }
+      ]
+    },
+    "trustCompliance": {
+      "eyebrow": "ማረጋገጫ እና ሰነዶች",
+      "eyebrow__review": "REVIEW",
+      "heading": "የእምነት እና ተገዢነት ሰነዶች",
+      "heading__review": "REVIEW",
+      "intro": "ለኤክስፖርት ጭነቶች የሚዘጋጀውን መደበኛ የሰነድ መዋቅር የሚያሳዩ ምሳሌያዊ የሰነድ ቅጾች። ከዚህ በታች ያሉት ሁሉም ቅድመ-ዕይታዎች የናሙና ምሳሌዎች ናቸው።",
+      "intro__review": "REVIEW",
+      "sampleWatermark": "ናሙና",
+      "sampleWatermark__review": "REVIEW",
+      "eudrEyebrow": "የዱካ መከታተያ ዝግጁነት (ናሙና)",
+      "eudrEyebrow__review": "REVIEW",
+      "eudrHeading": "የአውሮፓ ህብረት የደን ጭፍጨፋ ህግ ዝግጁነት",
+      "eudrHeading__review": "REVIEW",
+      "eudrText": "የመገኛ ካርታ ስራን ለሚገመግሙ አስመጪዎች በሎት ደረጃ የዱካ መከታተያ መዝገቦችና የጂኦሎኬሽን መረጃ በጥያቄ ይቀርባሉ። የናሙና ሰነድ መዋቅር ብቻ ነው፤ ትክክለኛው የሎት መረጃ በጭነት ስምምነት ይረጋገጣል።",
+      "eudrText__review": "REVIEW",
+      "eudrCta": "የጂኦሎኬሽን ዝርዝሮችን ይመልከቱ",
+      "eudrCta__review": "REVIEW",
+      "docs": [
+        {
+          "_review": "REVIEW",
+          "title": "የኤክስፖርት ፈቃድ",
+          "docCode": "TEMPLATE-01",
+          "summary": "ለናሙና ማሳያ የቀረበ የንግድ ላኪ ምዝገባ ቅድመ ዕይታ።",
+          "lines": [
+            "የላኪ ስም፡ Buna Ridge Coffee Export",
+            "ምርት፡ ጥሬ የአረቢካ ቡና",
+            "ሁኔታ፡ የናሙና መዝገብ"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "የጥራት የምስክር ወረቀት",
+          "docCode": "TEMPLATE-02",
+          "summary": "ከኤክስፖርት አቅርቦቶች ጋር የሚያያዝ የሎት ደረጃ፣ የወንፊት መጠን እና የጉድለት ማጠቃለያ።",
+          "lines": [
+            "የሎት ማጣቀሻ፡ የናሙና ሎት",
+            "የእርጥበት ፍተሻ፡ ተመዝግቧል",
+            "የቅምሻ ወረቀት፡ ተያይዟል"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "የኦርጋኒክ የምስክር ወረቀት",
+          "docCode": "TEMPLATE-03",
+          "summary": "ብቁ ለሆኑ የአነስተኛ ገበሬዎች ጣቢያዎች ምሳሌያዊ የሎት ደረጃ ኦርጋኒክ መዝገብ።",
+          "lines": [
+            "ወሰን፡ አጋር የእጥበት ጣቢያ",
+            "የምርት ወቅት፡ የአሁኑ ዘመን",
+            "ማረጋገጫ፡ የናሙና ቅጂ"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "የዘላቂነት የምስክር ወረቀት",
+          "docCode": "TEMPLATE-04",
+          "summary": "አጠቃላይ የህብረት ስራ ማህበራት አቅርቦትና የጣቢያ ዱካ መከታተያ ማጠቃለያ።",
+          "lines": [
+            "ክልል፡ ደጋማ አነስተኛ ገበሬዎች",
+            "ዱካ መከታተያ፡ በሎት የተለየ",
+            "የሰነድ ዓይነት፡ ናሙና"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "የተቋም ምዝገባ",
+          "docCode": "TEMPLATE-05",
+          "summary": "ለገዢ ፋይሎች የደረቅ ወፍጮ እና የኤክስፖርት መጋዘን ተቋም መዝገብ ናሙና።",
+          "lines": [
+            "ተቋም፡ አዲስ አበባ ወፍጮ",
+            "ማከማቻ፡ በአየር የተዘጋ ማሸጊያ",
+            "ፍተሻ፡ የናሙና ቅድመ ዕይታ"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "የጥራት ላብራቶሪ ሪፖርት",
+          "docCode": "TEMPLATE-06",
+          "summary": "የናሙና ቅምሻ ነጥብ፣ የእርጥበት መቶኛ እና የጉድለት ቆጠራ ቅጽ።",
+          "lines": [
+            "የወንፊት መጠን፡ 14 - 16",
+            "የጉድለት ቆጠራ፡ ተመዝግቧል",
+            "የመቁላት ሙከራ፡ የናሙና ማስታወሻ"
+          ]
+        }
+      ]
+    },
+    "marketsSection": {
+      "eyebrow": "የመድረሻ መስመሮች",
+      "eyebrow__review": "REVIEW",
+      "heading": "የምናገለግላቸው ገበያዎች",
+      "heading__review": "REVIEW",
+      "requestQuoteLabel": "ዋጋ ይጠይቁ",
+      "requestQuoteLabel__review": "REVIEW",
+      "items": [
+        {
+          "_review": "REVIEW",
+          "queryName": "Germany",
+          "name": "ጀርመን",
+          "summary": "ለአውሮፓ ህብረት ዝግጁ የሆኑ የጂኦሎኬሽን ፋይሎች ያላቸው የታጠቡ እና ያልታጠቡ ልዩ ሎቶች።"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Saudi Arabia",
+          "name": "ሳውዲ አረቢያ",
+          "summary": "ለባህላዊ እና ልዩ ቆላፊዎች የሚመጥኑ ከፍተኛ መጠን ያላቸው የሀረር፣ ሲዳሞ እና ጅማ ሎቶች።"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "China",
+          "name": "ቻይና",
+          "summary": "ለባህር ጉዞ በአየር በተዘጋ ላስቲክ የታሸጉ ፍራፍሬያማ የጉጂ እና ይርጋጨፌ መገለጫዎች።"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "UAE",
+          "name": "የተባበሩት አረብ ኤምሬቶች",
+          "summary": "ለክልላዊ አከፋፋዮች እና ቡቲክ መቁያ ቤቶች በቀጥታ ከቀይ ባህር ወደ ጀበል አሊ የሚላክ።"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "USA",
+          "name": "አሜሪካ",
+          "summary": "FOB ጅቡቲ ወይም CIF መድረሻ ወደብ ዋጋ የሚሰጥባቸው ሙሉ ኮንቴይነር ደረጃ 1 እና 2 ሎቶች።"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Belgium",
+          "name": "ቤልጂየም",
+          "summary": "ለአውሮፓ ጥሬ ቡና አስመጪዎችና አጠቃላዮች የተቀናጀ የአንትወርፕ ወደብ መድረሻ።"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Japan",
+          "name": "ጃፓን",
+          "summary": "ለትክክለኛ የማጣሪያ መቁላት የተዘጋጁ በወንፊት የተለዩ እና አነስተኛ ጉድለት ያላቸው ደጋማ ሎቶች።"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "South Korea",
+          "name": "ደቡብ ኮሪያ",
+          "summary": "ለልዩ ካፌ ቡድኖች ንጹህ አበባማ የታጠበ ይርጋጨፌ እና ጣፋጭ ያልታጠበ ጉጂ።"
+        }
+      ]
+    },
+    "buyerFaq": {
+      "eyebrow": "የአስመጪዎች ማጣቀሻ",
+      "eyebrow__review": "REVIEW",
+      "heading": "የገዢዎች ጥያቄና መልስ",
+      "heading__review": "REVIEW"
+    },
+    "insights": {
+      "eyebrow": "የመገኛ መጽሔት",
+      "eyebrow__review": "REVIEW",
+      "heading": "ለጥሬ ቡና ገዢዎች ግንዛቤዎች",
+      "heading__review": "REVIEW",
+      "allArticlesLink": "ሁሉም ጽሑፎች",
+      "allArticlesLink__review": "REVIEW",
+      "readArticle": "ጽሑፉን ያንብቡ",
+      "readArticle__review": "REVIEW"
+    },
+    "contactSection": {
+      "eyebrow": "ቀጥተኛ የኤክስፖርት ቢሮ",
+      "eyebrow__review": "REVIEW",
+      "heading": "የሚፈልጉትን ይንገሩን።",
+      "heading__review": "REVIEW",
+      "intro": "የሚፈልጉትን መገኛ፣ የኮንቴይነር ብዛት እና የመላኪያ ጊዜ ያጋሩን። የአዲስ አበባ ኤክስፖርት ቢሯችን የወቅቱን የሎት ሰነዶችና የናሙና መላኪያ አማራጮችን ይልክልዎታል።",
+      "intro__review": "REVIEW",
+      "officeLabel": "ቢሮ",
+      "officeLabel__review": "REVIEW",
+      "telephoneLabel": "ስልክ",
+      "telephoneLabel__review": "REVIEW",
+      "emailLabel": "ኢሜይል",
+      "emailLabel__review": "REVIEW",
+      "whatsappCta": "በዋትስአፕ ያውሩን",
+      "whatsappCta__review": "REVIEW"
+    }
+  },
+  "forms": {
+    "rfq": {
+      "heading": "የዋጋ ጥያቄ (RFQ)",
+      "heading__review": "REVIEW",
+      "stepPrefix": "ደረጃ",
+      "stepPrefix__review": "REVIEW",
+      "stepOf": "ከ 3",
+      "stepOf__review": "REVIEW",
+      "steps": ["1. መገናኛ", "2. ፍላጎት", "3. መልዕክት"],
+      "steps__review": "REVIEW",
+      "nameLabel": "ሙሉ ስም *",
+      "nameLabel__review": "REVIEW",
+      "companyLabel": "ኩባንያ / መቁያ ቤት *",
+      "companyLabel__review": "REVIEW",
+      "emailLabel": "የስራ ኢሜይል *",
+      "emailLabel__review": "REVIEW",
+      "phoneLabel": "ስልክ / ዋትስአፕ (አማራጭ)",
+      "phoneLabel__review": "REVIEW",
+      "countryLabel": "መድረሻ ሀገር *",
+      "countryLabel__review": "REVIEW",
+      "originLabel": "የሚፈለገው መገኛ *",
+      "originLabel__review": "REVIEW",
+      "mixedOriginOption": "ድብልቅ / የተለያዩ መገኛዎች",
+      "mixedOriginOption__review": "REVIEW",
+      "processLabel": "የአዘገጃጀት ምርጫ *",
+      "processLabel__review": "REVIEW",
+      "processOptions": {
+        "washed": "የታጠበ",
+        "washed__review": "REVIEW",
+        "natural": "ያልታጠበ",
+        "natural__review": "REVIEW",
+        "both": "የታጠበ እና ያልታጠበ",
+        "both__review": "REVIEW",
+        "roasted": "የተቆላና የተፈጨ የጅምላ አቅርቦት",
+        "roasted__review": "REVIEW"
+      },
+      "volumeLabel": "የሚገመተው መጠን *",
+      "volumeLabel__review": "REVIEW",
+      "volumeOptions": {
+        "oneContainer": "1 x 20 ጫማ ኮንቴይነር (ወደ 19.2 ቶን)",
+        "oneContainer__review": "REVIEW",
+        "twoToFive": "2 - 5 x 20 ጫማ ኮንቴይነሮች",
+        "twoToFive__review": "REVIEW",
+        "sixPlus": "6+ ኮንቴይነሮች / የወደፊት መርሃግብር",
+        "sixPlus__review": "REVIEW",
+        "sampleFirst": "መጀመሪያ የናሙና ግምገማ",
+        "sampleFirst__review": "REVIEW"
+      },
+      "shipmentLabel": "የመላኪያ ጊዜ ዒላማ *",
+      "shipmentLabel__review": "REVIEW",
+      "shipmentOptions": {
+        "spot": "አፋጣኝ / የወቅቱ አቅርቦት",
+        "spot__review": "REVIEW",
+        "next30_60": "በሚቀጥሉት 30 - 60 ቀናት",
+        "next30_60__review": "REVIEW",
+        "q1_q2": "መጪው አዲስ ምርት (Q1 - Q2)",
+        "q1_q2__review": "REVIEW",
+        "q3_q4": "የወደፊት መርሃግብር (Q3 - Q4)",
+        "q3_q4__review": "REVIEW"
+      },
+      "messageLabel": "የሎት መስፈርት፣ ኢንኮተርምስ ወይም ማስታወሻ (አማራጭ)",
+      "messageLabel__review": "REVIEW",
+      "messagePlaceholder": "ተመራጭ ደረጃ፣ የወንፊት መጠን፣ FOB ጅቡቲ ወይም CIF ወደብ፣ የGrainPro ላስቲክ ምርጫ...",
+      "messagePlaceholder__review": "REVIEW",
+      "consentLabel": "ለዚህ የዋጋ ጥያቄ ምላሽ ለመስጠት Buna Ridge Coffee Export እነዚህን የመገናኛ መረጃዎች እንዲያስቀምጥና እንዲጠቀም ተስማምቻለሁ።",
+      "consentLabel__review": "REVIEW",
+      "backBtn": "ተመለስ",
+      "backBtn__review": "REVIEW",
+      "continueBtn": "ቀጥል",
+      "continueBtn__review": "REVIEW",
+      "submitBtn": "የዋጋ ጥያቄ ላክ",
+      "submitBtn__review": "REVIEW",
+      "submittingBtn": "ጥያቄው እየተላከ ነው...",
+      "submittingBtn__review": "REVIEW",
+      "submittedHeading": "ጥያቄው ደርሷል",
+      "submittedHeading__review": "REVIEW",
+      "submittedPrefix": "እናመሰግናለን፣",
+      "submittedPrefix__review": "REVIEW",
+      "submittedMiddle": "ለ",
+      "submittedMiddle__review": "REVIEW",
+      "submittedSuffix": "የቀረበው ጥያቄዎ ወደ አዲስ አበባ ኤክስፖርት ቢሯችን ተልኳል።",
+      "submittedSuffix__review": "REVIEW",
+      "submitAnotherBtn": "ሌላ ጥያቄ ያቅርቡ",
+      "submitAnotherBtn__review": "REVIEW",
+      "errors": {
+        "name": "እባክዎ ሙሉ ስምዎን ያስገቡ።",
+        "name__review": "REVIEW",
+        "company": "እባክዎ የኩባንያዎን ወይም የመቁያ ቤትዎን ስም ያስገቡ።",
+        "company__review": "REVIEW",
+        "email": "እባክዎ ትክክለኛ የስራ ኢሜይል አድራሻ ያስገቡ።",
+        "email__review": "REVIEW",
+        "country": "እባክዎ መድረሻ ሀገርዎን ያስገቡ።",
+        "country__review": "REVIEW",
+        "origin": "እባክዎ መገኛ ይምረጡ።",
+        "origin__review": "REVIEW",
+        "process": "እባክዎ አዘገጃጀት ይምረጡ።",
+        "process__review": "REVIEW",
+        "volume": "እባክዎ የሚገመተውን መጠን ይምረጡ።",
+        "volume__review": "REVIEW",
+        "targetShipment": "እባክዎ የመላኪያ ጊዜ ይምረጡ።",
+        "targetShipment__review": "REVIEW",
+        "message": "መልዕክቱ ከ2,000 ቁምፊዎች በታች መሆን አለበት።",
+        "message__review": "REVIEW",
+        "consent": "የኤክስፖርት ቢሯችን ምላሽ መስጠት እንዲችል እባክዎ ፈቃድዎን ያረጋግጡ።",
+        "consent__review": "REVIEW",
+        "submitFailed": "ጥያቄውን መላክ አልተቻለም። እባክዎ ያስገቡትን መረጃ ያረጋግጡ።",
+        "submitFailed__review": "REVIEW",
+        "networkError": "ጥያቄውን በመላክ ላይ የኔትወርክ ስህተት አጋጥሟል። እባክዎ እንደገና ይሞክሩ ወይም በዋትስአፕ ያግኙን።",
+        "networkError__review": "REVIEW"
+      }
+    },
+    "sample": {
+      "heading": "የጥሬ ቡና ናሙና ትዕዛዝ",
+      "heading__review": "REVIEW",
+      "subtitle": "ከአዲስ አበባ በአየር ታሽገው የሚላኩ ከ250 ግራም እስከ 1 ኪ.ግ የግምገማ ከረጢቶች።",
+      "subtitle__review": "REVIEW",
+      "lotLabel": "ሎት ወይም የኢትዮጵያ መገኛ *",
+      "lotLabel__review": "REVIEW",
+      "freshOfferSuffix": "አዲስ የአቅርቦት ናሙና",
+      "freshOfferSuffix__review": "REVIEW",
+      "multipleLotsLabel": "በርካታ ሎቶች / የመቁላት ድብልቅ ጥቅል (ከታች ይዘርዝሩ)",
+      "multipleLotsLabel__review": "REVIEW",
+      "quantityLabel": "የናሙና መጠን (250ግ - 1ኪ.ግ) *",
+      "quantityLabel__review": "REVIEW",
+      "quantities": [
+        { "_review": "REVIEW", "value": "250g", "label": "250 ግ (አነስተኛ የላብራቶሪ መቁያ)" },
+        { "_review": "REVIEW", "value": "300g", "label": "300 ግ (መደበኛ በአየር የታሸገ ከረጢት)" },
+        { "_review": "REVIEW", "value": "500g", "label": "500 ግ (ሰፊ ቅምሻ እና የመቁላት ሙከራ)" },
+        { "_review": "REVIEW", "value": "1kg", "label": "1 ኪ.ግ (የድራም መቁያ ሙከራ)" }
+      ],
+      "courierLabel": "ተመራጭ ፖስታ *",
+      "courierLabel__review": "REVIEW",
+      "couriers": [
+        "DHL Express (ከኢትዮጵያ ቢሮ መላኪያ)",
+        "FedEx International Priority",
+        "የገዢው DHL / FedEx መለያ ቁጥር"
+      ],
+      "couriers__review": "REVIEW",
+      "nameLabel": "ሙሉ ስም *",
+      "nameLabel__review": "REVIEW",
+      "companyLabel": "ኩባንያ / መቁያ ቤት *",
+      "companyLabel__review": "REVIEW",
+      "emailLabel": "የስራ ኢሜይል *",
+      "emailLabel__review": "REVIEW",
+      "phoneLabel": "ስልክ / ዋትስአፕ (አማራጭ)",
+      "phoneLabel__review": "REVIEW",
+      "countryLabel": "መድረሻ ሀገር (አማራጭ)",
+      "countryLabel__review": "REVIEW",
+      "addressLabel": "የፖስታ መላኪያ አድራሻ እና የተቀባዩ ዝርዝር *",
+      "addressLabel__review": "REVIEW",
+      "addressPlaceholder": "የመንገድ አድራሻ፣ የፖስታ ሳጥን ቁጥር፣ ከተማ፣ ሀገር እና ለጉምሩክ የሚያስፈልግ የተቀባይ ስልክ ቁጥር",
+      "addressPlaceholder__review": "REVIEW",
+      "notesLabel": "የፖስታ መለያ ወይም ተጨማሪ ሎቶች (አማራጭ)",
+      "notesLabel__review": "REVIEW",
+      "notesPlaceholder": "አማራጭ የDHL/FedEx መለያ ቁጥር ወይም የሚታሸጉ ተጨማሪ መገኛዎች",
+      "notesPlaceholder__review": "REVIEW",
+      "consentLabel": "ይህ መረጃ ለንግድ ናሙና ግምገማ መሆኑን አረጋግጣለሁ እና Buna Ridge Coffee Export ስለ መላኪያው እንዲያገኘኝ እስማማለሁ።",
+      "consentLabel__review": "REVIEW",
+      "submitBtn": "የናሙና መላኪያ ይጠይቁ",
+      "submitBtn__review": "REVIEW",
+      "submittingBtn": "ጥያቄው እየተላከ ነው...",
+      "submittingBtn__review": "REVIEW",
+      "submittedHeading": "የናሙና ጥያቄ ደርሷል",
+      "submittedHeading__review": "REVIEW",
+      "submittedPrefix": "እናመሰግናለን፣",
+      "submittedPrefix__review": "REVIEW",
+      "submittedMiddle": "የናሙና ጥያቄ ለ",
+      "submittedMiddle__review": "REVIEW",
+      "submittedVia": "በ",
+      "submittedVia__review": "REVIEW",
+      "submittedSuffix": "ለቅምሻ ላቦራቶሪ ቡድናችን ተመዝግቧል።",
+      "submittedSuffix__review": "REVIEW",
+      "submitAnotherBtn": "ሌላ ናሙና ይጠይቁ",
+      "submitAnotherBtn__review": "REVIEW",
+      "errors": {
+        "lot": "እባክዎ ለናሙናዎ ሎት ወይም መገኛ ይምረጡ።",
+        "lot__review": "REVIEW",
+        "quantity": "እባክዎ ከ250ግ እስከ 1ኪ.ግ መካከል የናሙና ክብደት ይምረጡ።",
+        "quantity__review": "REVIEW",
+        "courier": "እባክዎ የፖስታ መላኪያ ዘዴ ይምረጡ።",
+        "courier__review": "REVIEW",
+        "name": "እባክዎ ሙሉ ስምዎን ያስገቡ።",
+        "name__review": "REVIEW",
+        "company": "እባክዎ የመቁያ ቤትዎን ወይም የኩባንያዎን ስም ያስገቡ።",
+        "company__review": "REVIEW",
+        "email": "እባክዎ ትክክለኛ የስራ ኢሜይል አድራሻ ያስገቡ።",
+        "email__review": "REVIEW",
+        "address": "እባክዎ ለፖስታ መላኪያ ሙሉ አድራሻዎን ያስገቡ።",
+        "address__review": "REVIEW",
+        "consent": "የቅምሻ ላቦራቶሪያችን መላኪያውን እንዲያቀናጅ እባክዎ ፈቃድዎን ያረጋግጡ።",
+        "consent__review": "REVIEW",
+        "submitFailed": "የናሙና ጥያቄውን መላክ አልተቻለም። እባክዎ ያስገቡትን ያረጋግጡ።",
+        "submitFailed__review": "REVIEW",
+        "networkError": "ጥያቄውን በመላክ ላይ የኔትወርክ ስህተት አጋጥሟል። እባክዎ እንደገና ይሞክሩ ወይም በዋትስአፕ ያግኙን።",
+        "networkError__review": "REVIEW"
+      }
+    }
+  },
+  "origins": {
+    "specLabels": {
+      "specColumn": "ዝርዝር መግለጫ",
+      "specColumn__review": "REVIEW",
+      "valueColumn": "መደበኛ የኤክስፖርት መገለጫ",
+      "valueColumn__review": "REVIEW",
+      "altitude": "ከፍታ",
+      "altitude__review": "REVIEW",
+      "process": "አዘገጃጀት",
+      "process__review": "REVIEW",
+      "typicalGrade": "መደበኛ ደረጃ",
+      "typicalGrade__review": "REVIEW",
+      "screenSize": "የወንፊት መጠን",
+      "screenSize__review": "REVIEW",
+      "moisture": "እርጥበት",
+      "moisture__review": "REVIEW",
+      "harvestSeason": "የምርት ወቅት",
+      "harvestSeason__review": "REVIEW",
+      "packaging": "ማሸጊያ",
+      "packaging__review": "REVIEW"
+    },
+    "items": {
+      "sidamo": {
+        "name": "ሲዳሞ",
+        "name__review": "REVIEW",
+        "region": "ሲዳማ ክልል፣ ደቡባዊ ደጋማ አካባቢ",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "የበሰለ ቤሪ፣ የተቀመመ ካካዎ እና ብሩህ የሎሚ አሲድነት።",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,750 - 2,200 ሜትር",
+        "altitude__review": "REVIEW",
+        "process": "የታጠበ እና ያልታጠበ",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "ታኅሣሥ 1፣ 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "በደቡብ ኢትዮጵያ ለም የእሳተ ገሞራ አፈር ላይ የሚበቅለው ሲዳሞ ለማጣሪያ መቁላትም ሆነ ለኤስፕሬሶ ድብልቆች ተስማሚ የሆነ ሚዛናዊ ጣፋጭነትና የቤሪ ባህሪ አለው። ከበንሳ፣ ዳሌ እና አለታ ወንዶ የሚገኙ የአነስተኛ ገበሬ ሎቶች ወጥነት ላለው የወንፊት መጠን በአጋር ጣቢያዎች ይለያሉ።",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,750 - 2,200 ሜትር",
+          "altitude__review": "REVIEW",
+          "process": "የታጠበ እና ያልታጠበ",
+          "process__review": "REVIEW",
+          "typicalGrade": "ደረጃ 1፣ ደረጃ 2 (የታጠበ)፤ ደረጃ 1፣ ደረጃ 3፣ ደረጃ 4 (ያልታጠበ)",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "ወንፊት 14 - 16",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.5% - 11.5%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "ኅዳር - ጥር",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "60 ኪ.ግ የጆንያ ከረጢቶች ከGrainPro ወይም Ecotact ላስቲክ ጋር",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["ብላክቤሪ ጃም", "ጣፋጭ ሎሚ", "የወተት ቸኮሌት", "የሸንኮራ አገዳ ስኳር", "ጥቁር ሻይ"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "ከፍተኛ ነጥብ የሚያገኙ የታጠቡ የሲዳሞ ሎቶች ከየትኞቹ ወረዳዎች ይገኛሉ?",
+            "answer": "በበንሳ እና ቦና ዙሪያ የሚገኙ ከ2,000 ሜትር በላይ ከፍታ ያላቸው ጣቢያዎች በምሽት ቅዝቃዜ ምክንያት በቋሚነት ንጹህ የሲትረስ ቃና ያላቸው ደረጃ 1 የታጠቡ ሎቶችን ያመርታሉ።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "ያልታጠቡ የሲዳሞ ሎቶች በደረጃ 1 እና በንግድ ደረጃ 4 ይገኛሉ?",
+            "answer": "አዎ። ለነጠላ-መገኛ ፕሮግራሞች በእጅ የተለዩ ደረጃ 1 ያልታጠቡ ሎቶችን እንዲሁም በአውሮፓና በመካከለኛው ምስራቅ የኤስፕሬሶ ድብልቆች ውስጥ በስፋት የሚያገለግሉ የጸዱ ደረጃ 4 ሎቶችን እናቀርባለን።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "የመጀመሪያ ምርት የሲዳሞ ኮንቴይነሮች ከጅቡቲ መቼ ይወጣሉ?",
+            "answer": "ቀደምት የታጠቡ ሎቶች በጥር መጨረሻ ደረቅ ወፍጮ ያጠናቅቃሉ፣ የመጀመሪያዎቹ FOB ጅቡቲ ጭነቶች ከየካቲት ጀምሮ ይላካሉ።"
+          }
+        ]
+      },
+      "guji": {
+        "name": "ጉጂ",
+        "name__review": "REVIEW",
+        "region": "ጉጂ ዞን፣ ኦሮሚያ ክልል",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "ኮክ መሰል ፍራፍሬ፣ የጃስሚን አበባ እና ጣፋጭ ቤርጋሞት።",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,900 - 2,280 ሜትር",
+        "altitude__review": "REVIEW",
+        "process": "የታጠበ፣ ያልታጠበ እና አናይሮቢክ",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "ታኅሣሥ 1፣ 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "ጉጂ ከሲዳማና ይርጋጨፌ ጋር ቢዋሰንም ጥቅጥቅ ባለ የደን ጥላ፣ ቀይ አፈር እና ዘግይቶ በሚበስል ባህላዊ የቡና ፍሬ ይለያል። ከሐምበላ፣ ኡራጋ እና ሻኪሶ የሚገኙ ሎቶች በልዩ ቆላፊዎች ዘንድ በኮክ፣ በአበባ መዓዛ እና በንጹህ ጣፋጭነታቸው ተወዳጅ ናቸው።",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,900 - 2,280 ሜትር",
+          "altitude__review": "REVIEW",
+          "process": "የታጠበ፣ ያልታጠበ እና ልዩ ዝግጅት",
+          "process__review": "REVIEW",
+          "typicalGrade": "ደረጃ 1፣ ደረጃ 2",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "ወንፊት 14 - 16",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.4% - 11.3%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "ኅዳር - የካቲት",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "60 ኪ.ግ የጆንያ ከረጢቶች በአየር የተዘጋ የውስጥ ላስቲክ ያላቸው (ለማይክሮ-ሎቶች 30 ኪ.ግ ካርቶን)",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["ነጭ ኮክ", "ጃስሚን", "ቤርጋሞት", "የማር ወለላ", "መንደሪን"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "ያልታጠቡ የጉጂ ፍሬዎች በአልጋ ላይ ለምን ያህል ጊዜ ይደርቃሉ?",
+            "answer": "ከ2,000 ሜትር በላይ ከፍታ ባላቸው ሐምበላና ኡራጋ አካባቢዎች ሙሉ ፍሬዎች የቅምሻ ንጽህናን ለመጠበቅ በመደበኛነት በእጅ እየተገላበጡ ከ18 እስከ 24 ቀናት ይደርቃሉ።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "የጉጂ ሎቶችን በነጠላ የእጥበት ጣቢያ ማይክሮ-ሎት ማዘዝ ይቻላል?",
+            "answer": "አዎ። በሻኪሶ እና ቀርጫ ከሚገኙ አጋር ጣቢያዎች የተገኙ የዕለት ሎቶች ከዋና የጉጂ ድብልቆች ጋር በአንድ 20 ጫማ ኮንቴይነር ውስጥ ሊጠቃለሉ ይችላሉ።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "የታጠበና ያልታጠበ የጉጂ ጣዕም እንዴት ይለያያል?",
+            "answer": "የታጠበ ጉጂ ቤርጋሞት፣ ጃስሚን እና ንጹህ ፍራፍሬን ሲያጎላ፣ ያልታጠበ ጉጂ ደግሞ የበሰለ ማንጎ፣ እንጆሪ እና ከበድ ያለ የካካዎ ጣዕም ይሰጣል።"
+          }
+        ]
+      },
+      "yirgacheffe": {
+        "name": "ይርጋጨፌ",
+        "name__review": "REVIEW",
+        "region": "ጌዴኦ ዞን፣ ደቡብ ኢትዮጵያ",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "ነጭ አበባ፣ የቤርጋሞት ሻይ እና የሎሚ ቅንጥብጣቢ።",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,850 - 2,220 ሜትር",
+        "altitude__review": "REVIEW",
+        "process": "የታጠበ እና ያልታጠበ",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "ታኅሣሥ 1፣ 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "ይርጋጨፌ በዓለም አቀፍ ደረጃ በረቂቅ የጃስሚን መዓዛው እና ሻይ መሰል መዋቅሩ የሚታወቅ የኢትዮጵያ የታጠበ ቡና መለኪያ ወረዳ ነው። በገደብ፣ ኮቸሬ እና ወናጎ በእንሰትና በሀገር በቀል ዛፎች ጥላ ስር ይበቅላል።",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,850 - 2,220 ሜትር",
+          "altitude__review": "REVIEW",
+          "process": "የታጠበ እና ያልታጠበ",
+          "process__review": "REVIEW",
+          "typicalGrade": "ደረጃ 1፣ ደረጃ 2",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "ወንፊት 14 - 15",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.5% - 11.4%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "ጥቅምት - ጥር",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "60 ኪ.ግ የጆንያ ከረጢቶች በአየር የተዘጋ ላስቲክ ያላቸው",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["የጃስሚን አበባ", "ቤርጋሞት", "ሜየር ሎሚ", "አፕሪኮት", "ኦሎንግ ሻይ"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "የይርጋጨፌ የቡና ፍሬ መጠን ከሊሙ ወይም ከጅማ በመጠኑ ትንሽ የሚሆነው ለምንድነው?",
+            "answer": "በጌዴኦ ጥቅጥቅ ባለ ጥላ ስር የሚበቅሉ ደጋማ ባህላዊ ዝርያዎች በተፈጥሯቸው ወፍራምና የታመቀ ወንፊት 14-15 ፍሬዎችን ስለሚሰጡ በመቁላት ጊዜ መዓዛቸውን አጥብቀው ይይዛሉ።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "የኮቸሬ እና የገደብ መገኛዎችን ለየብቻ ታቀርባላችሁ?",
+            "answer": "አዎ። የወደፊት ወይም የወቅቱን ደረጃ 1 ሎቶች ሲያዙ በአቅርቦት ናሙናውም ሆነ በመርከብ ጭነት ሰነዱ ላይ ትክክለኛውን ወረዳ እና የእጥበት ጣቢያ እንጠቅሳለን።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "ይርጋጨፌ ከመላኩ በፊት የውሃ እንቅስቃሴ (water-activity) ፍተሻ ይደረጋል?",
+            "answer": "እያንዳንዱ ደረጃ 1 ሎት የአበባ መዓዛውን በባህር ጉዞ ወቅት ለመጠበቅ በአየር ከመታሸጉ በፊት የእርጥበት (ከ11.5% በታች) እና የውሃ እንቅስቃሴ ፍተሻ ይደረግበታል።"
+          }
+        ]
+      },
+      "jimma": {
+        "name": "ጅማ",
+        "name__review": "REVIEW",
+        "region": "ጅማ ዞን፣ ደቡብ ምዕራብ ኢትዮጵያ",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "የተቆላ አልሞንድ፣ ጥቁር ቸኮሌት እና መለስተኛ የበለስ ጣዕም።",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,500 - 1,950 ሜትር",
+        "altitude__review": "REVIEW",
+        "process": "ያልታጠበ እና የታጠበ",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "ታኅሣሥ 1፣ 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "ጅማ አስተማማኝ እና ሙሉ ሰውነት ያላቸው የንግድ ሎቶችን የሚያቀርብ የኢትዮጵያ ትልቁ የምዕራብ የደን ቡና ቀጠና ነው። ከጌራ እና ጎማ የሚገኙ በፀሐይ የደረቁ ያልታጠቡ ቡናዎች ለኤስፕሬሶ ድብልቆች የሚፈለግ የቸኮሌት ጥልቀት ይሰጣሉ።",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,500 - 1,950 ሜትር",
+          "altitude__review": "REVIEW",
+          "process": "ያልታጠበ (ዋና) እና የታጠበ",
+          "process__review": "REVIEW",
+          "typicalGrade": "ደረጃ 4፣ ደረጃ 5 (ያልታጠበ)፤ ደረጃ 2 (የታጠበ)",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "ወንፊት 14 - 17",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.8% - 11.8%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "ጥቅምት - ታኅሣሥ",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "60 ኪ.ግ መደበኛ የጆንያ ከረጢቶች (በጥያቄ የውስጥ ላስቲክ ይገባል)",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["ጥቁር ቸኮሌት", "የተቆላ አልሞንድ", "የደረቀ በለስ", "ካራሜል", "ለስላሳ ቅመም"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "ጅማ ደረጃ 4 እና ደረጃ 5 በንግድ ቆላፊዎች ዘንድ ተወዳጅ የሚያደርጋቸው ምንድነው?",
+            "answer": "ጅማ በተመጣጣኝ የFOB ዋጋ ወጥነት ያለው መጠን፣ ክብ ሰውነት እና ጣፋጭ የለውዝ ጣዕም ስለሚሰጥ በኤስፕሬሶ ድብልቆች ውስጥ አስተማማኝ መሠረት ይሆናል።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "በጅማ ክልል የታጠቡ ሎቶችም ይዘጋጃሉ?",
+            "answer": "አዎ። በጎማ እና በጌራ የሚገኙ ጣቢያዎች ለስላሳ የፍራፍሬ አሲድነት እና የካካዎ ጣፋጭነት ያላቸው ንጹህ የታጠቡ ሎቶችን ያመርታሉ።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "በኤክስፖርት ደረጃ 4 ጅማ ላይ ያለው የጉድለት ደረጃ ምን ያህል ነው?",
+            "answer": "ደረጃ 4 ሎቶች መደበኛ የኤክስፖርት መስፈርቶችን እንዲያሟሉ በአዲስ አበባ ደረቅ ወፍጮአችን በማሽን ይጸዳሉ እና በቀለም ይለያሉ።"
+          }
+        ]
+      },
+      "limu": {
+        "name": "ሊሙ",
+        "name__review": "REVIEW",
+        "region": "ሊሙ ኮሳ እና ኤናሪያ፣ ኦሮሚያ",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "ጣፋጭ ቅመም፣ ቀይ ወይን እና ሚዛናዊ የካካዎ ጣዕም።",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,550 - 1,980 ሜትር",
+        "altitude__review": "REVIEW",
+        "process": "የታጠበ",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "ታኅሣሥ 1፣ 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "በደቡብ ምዕራብ ኢትዮጵያ ከፊል-ደን እርሻዎች የሚመረተው ሊሙ በዋናነት ለንጹህ አሲድነትና ውስብስብ የፍራፍሬ ጣዕም በእርጥብ ይዘጋጃል። ሚዛናዊ ጣፋጭነቱ የደቡብ የታጠቡ ቡናዎችን ከምዕራብ ቡናዎች ጋር ያገናኛል።",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,550 - 1,980 ሜትር",
+          "altitude__review": "REVIEW",
+          "process": "የታጠበ",
+          "process__review": "REVIEW",
+          "typicalGrade": "ደረጃ 1፣ ደረጃ 2",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "ወንፊት 15 - 17",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.5% - 11.5%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "ኅዳር - ጥር",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "60 ኪ.ግ የጆንያ ከረጢቶች ከGrainPro ወይም Ecotact ላስቲክ ጋር",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["ቀይ ወይን", "ሄል ቅመም", "የወተት ቸኮሌት", "የብርቱካን ልጣጭ", "ቡናማ ስኳር"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "ሊሙ በዋናነት እንደ ታጠበ ቡና የሚላከው ለምንድነው?",
+            "answer": "በሊሙ ኮሳ የሚገኘው በቂ የደጋ ወንዝ አቅርቦት ባህላዊ የእርጥብ መቦካካትና ማጠብ ሂደትን ስለሚደግፍ ወጥ የሆነ አረንጓዴ መልክ እና ንጹህ ጣፋጭነት ይፈጥራል።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "ሊሙ ደረጃ 2 ለነጠላ-መገኛ ኤስፕሬሶ እንዴት ነው?",
+            "answer": "ቆላፊዎች የታጠበ ሊሙን መካከለኛ-ከፍተኛ ሰውነት እና ሚዛናዊ የወይን-ካካዎ አሲድነት ያለ ስለታም ጣዕም በሚገባ ስለሚወጣ ለነጠላ-መገኛ ኤስፕሬሶ ይመርጡታል።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "ሊሙን ከይርጋጨፌ ጋር በአንድ ኮንቴይነር መቀላቀል ይቻላል?",
+            "answer": "አዎ። ሁለቱም ክልሎች በተመሳሳይ የጊዜ ሰሌዳ በአዲስ አበባ ስለሚፈጩ በአንድ 20 ጫማ ኮንቴይነር መጫን ይቻላል።"
+          }
+        ]
+      },
+      "harrar": {
+        "name": "ሐረር",
+        "name__review": "REVIEW",
+        "region": "ምስራቃዊ ደጋማ አካባቢዎች፣ ሐረርጌ",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "የዱር ሰማያዊ ቤሪ፣ ጥቁር ካካዎ እና ሞቅ ያለ ሄል።",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,500 - 2,100 ሜትር",
+        "altitude__review": "REVIEW",
+        "process": "ያልታጠበ",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "ታኅሣሥ 1፣ 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "በምስራቅ ኢትዮጵያ ደረቅ የተራራ እርከኖች ላይ የሚበቅለው ሐረር ከዓለማችን ጥንታዊ በደረቅ የመዘጋጀት የቡና ባህሎች አንዱ ነው። ልዩ የሆኑት ሎንግቤሪ እና ሾርትቤሪ ፍሬዎች በፀሐይ ደርቀው የማይረሳ የቤሪ መዓዛ እና የሞካ ጣዕም ይፈጥራሉ።",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,500 - 2,100 ሜትር",
+          "altitude__review": "REVIEW",
+          "process": "ያልታጠበ (በደረቅ የተዘጋጀ)",
+          "process__review": "REVIEW",
+          "typicalGrade": "ደረጃ 3፣ ደረጃ 4፣ ደረጃ 1 ልዩ",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "ወንፊት 14 - 18 (ሎንግቤሪ እና ሾርትቤሪ)",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.0% - 11.2%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "ጥቅምት - ጥር",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "60 ኪ.ግ የጆንያ ከረጢቶች በአየር የተዘጋ ላስቲክ ያላቸው",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["የዱር ሰማያዊ ቤሪ", "ጥቁር ካካዎ", "ሄል", "የደረቀ ተምር", "ቀይ ወይን"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "በሐረር ሎንግቤሪ እና ሾርትቤሪ መካከል ያለው ልዩነት ምንድነው?",
+            "answer": "ሎንግቤሪ በባህላዊ ቆላፊዎች በእይታ የሚመረጡ ረጃጅምና ትላልቅ ፍሬዎች ሲሆኑ፣ ሾርትቤሪ ደግሞ ጥቅጥቅ ያለ የፍራፍሬ ጣዕም ያላቸው አነስተኛ ፍሬዎች ናቸው።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "የሐረር ጥሬ ቡና ብዙ ጊዜ ወርቃማ-ቢጫ ቀለም የሚኖረው ለምንድነው?",
+            "answer": "በምስራቅ ኢትዮጵያ ደረቅ አየር ሁኔታ በፀሐይ መድረቁ ላልታጠበ ሐረር ከታጠቡ ቡናዎች ሰማያዊ-አረንጓዴ ቀለም ይልቅ ልዩ የሆነ ሞቅ ያለ አምበር-አረንጓዴ ቀለም ይሰጠዋል።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "በደረቅ በተዘጋጁ የሐረር ሎቶች ላይ የጉድለት ማጣራትን እንዴት ትቆጣጠራላችሁ?",
+            "answer": "ሁሉም የሐረር ኤክስፖርት ሎቶች ቅድመ-መላኪያ ናሙና ከመጽደቁ በፊት በአዲስ አበባ በግራቪቲ ጠረጴዛዎች፣ በኤሌክትሮኒክስ የቀለም መለያ እና በእጅ ለቀማ ያልፋሉ።"
+          }
+        ]
+      },
+      "kaffa": {
+        "name": "ካፋ",
+        "name__review": "REVIEW",
+        "region": "የካፋ ባዮስፌር ጥብቅ ስፍራ፣ ደቡብ ምዕራብ ክልል",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "የጫካ ማር፣ ሮቃ እና የጠቆረ ፕለም ጣፋጭነት።",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,650 - 2,100 ሜትር",
+        "altitude__review": "REVIEW",
+        "process": "ያልታጠበ እና የታጠበ",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "ታኅሣሥ 1፣ 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "የአረቢካ ቡና የመጀመሪያ መገኛ ተብሎ የሚታወቀው የካፋ ጥላማ ደን ለበለጸገ የዘረመል ልዩነት መኖሪያ ነው። በቦንጋ እና ጊምቦ የሚገኙ አጋር ማህበራት ለፕለም፣ ለማር እና ለዕፅዋት ውስብስብነት የበሰሉ ፍሬዎችን መርጠው ይለቅማሉ።",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,650 - 2,100 ሜትር",
+          "altitude__review": "REVIEW",
+          "process": "ያልታጠበ እና የታጠበ",
+          "process__review": "REVIEW",
+          "typicalGrade": "ደረጃ 1፣ ደረጃ 2 (የታጠበ)፤ ደረጃ 1፣ ደረጃ 3 (ያልታጠበ)",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "ወንፊት 14 - 16",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.6% - 11.5%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "ኅዳር - ጥር",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "60 ኪ.ግ የጆንያ ከረጢቶች ከGrainPro ወይም Ecotact ላስቲክ ጋር",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["የጫካ አበባ ማር", "ጥቁር ፕለም", "ሮቃ", "የካካዎ ፍሬ", "ጣፋጭ ዕፅዋት"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "የካፋ ሎቶች ከዱር ደን የቡና ዛፎች ይለቀማሉ?",
+            "answer": "አብዛኛዎቹ የካፋ ሎቶች በካፋ ባዮስፌር ዞን ውስጥና ዙሪያ ከሚገኙ ከፊል-ደንና የጓሮ አነስተኛ ማሳዎች ያለ ሰው ሰራሽ ግብዓት የሚመረቱ ናቸው።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "ለአውሮፓ ህብረት ገዢዎች ከካፋ ደን-በቀል ሎቶች ጋር ምን ሰነድ ይቀርባል?",
+            "answer": "የአውሮፓ ገዢዎች ከደን ጭፍጨፋ ነጻ የሆነ የፍተሻ መዝገቦቻቸውን እንዲያደራጁ የእርሻ-ቡድን የGPS ፖሊጎን መረጃዎችንና የማህበራት ደረሰኞችን እናዘጋጃለን።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "ለካፋ ያልታጠቡ ማይክሮ-ሎቶች የትኛው የመቁላት ደረጃ ይስማማል?",
+            "answer": "መካከለኛ-ቀላል እስከ መካከለኛ መቁላት የካፋን የፕለም እና የጫካ-ማር ጣፋጭነት ጠብቆ ረቂቅ መዓዛውን ያጎላል።"
+          }
+        ]
+      },
+      "nekemte": {
+        "name": "ነቀምቴ",
+        "name__review": "REVIEW",
+        "region": "ምስራቅ ወለጋ ዞን፣ ምዕራብ ኦሮሚያ",
+        "region__review": "REVIEW",
+        "oneLineFlavor": "የተቆላ ሃዘልነት፣ የመንደሪን ልጣጭ እና ንጹህ ካካዎ።",
+        "oneLineFlavor__review": "REVIEW",
+        "altitude": "1,600 - 2,050 ሜትር",
+        "altitude__review": "REVIEW",
+        "process": "ያልታጠበ እና የታጠበ",
+        "process__review": "REVIEW",
+        "lastUpdatedLabel": "ታኅሣሥ 1፣ 2026",
+        "lastUpdatedLabel__review": "REVIEW",
+        "summary": "በምዕራብ ኢትዮጵያ ከሚገኘው የወለጋ ኮረብታዎች የሚገኘው ነቀምቴ ፍራፍሬያማ የደጋ ባህሪን ከጠንካራ የቸኮሌት መዋቅር ጋር ያገናኛል። በትልቅ ረዥም ፍሬው የሚታወቀው ነቀምቴ ለነጠላ-መገኛ ማጣሪያም ሆነ ለወተት ድብልቆች ተስማሚ ነው።",
+        "summary__review": "REVIEW",
+        "specs": {
+          "altitude": "1,600 - 2,050 ሜትር",
+          "altitude__review": "REVIEW",
+          "process": "ያልታጠበ እና የታጠበ",
+          "process__review": "REVIEW",
+          "typicalGrade": "ደረጃ 1፣ ደረጃ 3፣ ደረጃ 4 (ያልታጠበ)፤ ደረጃ 2 (የታጠበ)",
+          "typicalGrade__review": "REVIEW",
+          "screenSize": "ወንፊት 15 - 18",
+          "screenSize__review": "REVIEW",
+          "moisture": "10.5% - 11.5%",
+          "moisture__review": "REVIEW",
+          "harvestSeason": "ኅዳር - የካቲት",
+          "harvestSeason__review": "REVIEW",
+          "packaging": "60 ኪ.ግ የጆንያ ከረጢቶች (በጥያቄ በአየር የተዘጋ የውስጥ ላስቲክ)",
+          "packaging__review": "REVIEW"
+        },
+        "flavorNotes": ["የመንደሪን ልጣጭ", "የተቆላ ሃዘልነት", "ካካዎ", "የበሰለ አፕሪኮት", "ሞላሰስ"],
+        "flavorNotes__review": "REVIEW",
+        "faqs": [
+          {
+            "_review": "REVIEW",
+            "question": "ነቀምቴ ያልታጠበ ቡና ከሐረር ጋር እንዴት ይነጻጸራል?",
+            "answer": "ሁለቱም ትላልቅና ረጃጅም ያልታጠቡ ፍሬዎችን ቢያፈሩም፣ ነቀምቴ ከሐረር ከበድ ያለ የዱር ቤሪ ቅመም ይልቅ ብሩህ የሲትረስ ፍሬና የሃዘልነት ልስላሴ ያሳያል።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "ለድራም መቁያዎች ትልቅ የወንፊት መጠን ያላቸው የነቀምቴ ደረጃዎች ይገኛሉ?",
+            "answer": "አዎ። የወለጋ ዝርያዎች በተፈጥሯቸው ከወንፊት 15-18 ስለሆኑ በባህላዊ የድራም መቁያዎች ላይ ወጥ የሆነ ሙቀት ስርጭት ይሰጣሉ።"
+          },
+          {
+            "_review": "REVIEW",
+            "question": "ገዢዎች የአዲስ ምርት ነቀምቴ ናሙና መቼ መጠየቅ ይችላሉ?",
+            "answer": "የአዲስ ምርት ነቀምቴ አቅርቦት ናሙናዎች ከጥር አጋማሽ ጀምሮ በአዲስ አበባ ቅምሻ ላቦራቶሪያችን ይገኛሉ።"
+          }
+        ]
+      }
+    }
+  },
+  "faqItems": [
+    {
+      "_review": "REVIEW",
+      "topic": "ዝቅተኛ ትዕዛዝ",
+      "question": "ለጥሬ ቡና ኤክስፖርት ዝቅተኛው የትዕዛዝ መጠን ስንት ነው?",
+      "answer": "መደበኛው ዝቅተኛ የኤክስፖርት መጠናችን አንድ 20 ጫማ ደረቅ ኮንቴይነር ሲሆን ይህም ወደ 19.2 ሜትሪክ ቶን (320 x 60 ኪ.ግ ከረጢቶች) ይሆናል። ተደራራቢ የመከር ወቅት ያላቸው የተለያዩ ደረጃዎች ወይም መገኛዎች በጥያቄ በአንድ ኮንቴይነር ውስጥ ሊጠቃለሉ ይችላሉ።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "ናሙናዎች",
+      "question": "የአቅርቦት ናሙናዎች እና ቅድመ-መላኪያ ናሙናዎች እንዴት ይሰራሉ?",
+      "answer": "ውል ከመፈረምዎ በፊት የቅምሻ ቡድንዎ ሎቶቹን እንዲገመግም ከአዲስ አበባ በአየር የታሸጉ 300 ግራም የጥሬ ቡና ናሙናዎችን በፈጣን ፖስታ እንልካለን። ውል የተገባባቸው ሎቶች ደረቅ ወፍጮ እንደጨረሱ ከተሸገው ሎት ቅድመ-መላኪያ ናሙና ተወስዶ ለመጨረሻ ማረጋገጫ ይላካል።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "የክፍያ ውሎች",
+      "question": "ለኤክስፖርት ውሎች ምን ዓይነት የክፍያ ውሎች አሉ?",
+      "answer": "መደበኛ የክፍያ አማራጮች የማይሻር L/C (Irrevocable Letter of Credit at sight)፣ ለነባር አስመጪዎች Cash Against Documents (CAD)፣ ወይም በሽያጭ ውሉ መሠረት ቅድመ ክፍያና ቀሪውን በጭነት ሰነድ ቅጂ መክፈልን ያካትታሉ።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "ኢንኮተርምስ",
+      "question": "ለኢትዮጵያ ጭነቶች የትኞቹን ኢንኮተርምስ ትደግፋላችሁ?",
+      "answer": "በዋናነት የሀገር ውስጥ ትራንስፖርት፣ ጉምሩክ እና በጅቡቲ መርከብ መጫንን የምናስተዳድርበት FOB ጅቡቲ ውል እንሰራለን። እንዲሁም በአውሮፓ፣ ሰሜን አሜሪካ፣ ምስራቅ እስያ እና መካከለኛው ምስራቅ ላሉ ዋና ወደቦች CIF ዋጋ እንሰጣለን።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "የመላኪያ ጊዜ",
+      "question": "ከማጽደቅ እስከ ጭነት ድረስ ያለው መደበኛ የጊዜ ገደብ ስንት ነው?",
+      "answer": "ከናሙና ማጽደቅ እና ከውል ማረጋገጫ በኋላ ደረቅ መፍጨት፣ በቀለም መለየት፣ የኤክስፖርት ፍቃድ እና ወደ ጅቡቲ መጓጓዝ መርከብ ከመነሳቱ በፊት እንደ ወቅቱ የወደብ መርሃግብር ከ2 እስከ 4 ሳምንታት ይወስዳል።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "ሰነዶች",
+      "question": "ከእያንዳንዱ ጭነት ጋር የትኞቹ የኤክስፖርት ሰነዶች ይቀርባሉ?",
+      "answer": "እያንዳንዱ ጭነት የንግድ ደረሰኝ (Commercial Invoice)፣ የማሸጊያ ዝርዝር (Packing List)፣ የመርከብ ጭነት ሰነድ (Bill of Lading)፣ የመገኛ የምስክር ወረቀት፣ የእጽዋት ጤና የምስክር ወረቀት፣ የክብደትና ጥራት ሰነድ እና በጥያቄ የሎት ዱካ መከታተያ መዝገቦችን ያካትታል።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "ማሸጊያ",
+      "question": "የጥሬ ቡና ሎቶች ለባህር ጉዞ እንዴት ይታሸጋሉ?",
+      "answer": "ጥሬ ቡና እርጥበትንና መዓዛን ለመጠበቅ በምግብ ደረጃ ባላቸው 60 ኪ.ግ የጆንያ ከረጢቶች እና እንደ አማራጭ በውስጥ በአየር በተዘጋ ላስቲክ (GrainPro ወይም Ecotact) ይታሸጋል። ልዩ ማይክሮ-ሎቶች በ30 ኪ.ግ የቫኩም ካርቶኖች ሊታሸጉ ይችላሉ።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "የጥራት ጥያቄዎች",
+      "question": "ሲደርስ የክብደት ልዩነት ወይም የጥራት ጥያቄ እንዴት ይፈታል?",
+      "answer": "ሁሉም ሎቶች በጸደቀው ቅድመ-መላኪያ ናሙና እና በነጻ የወደብ ክብደት ቆጠራ ይላካሉ። ልዩነት ካጋጠመ ገዢዎች እቃው ከወረደ በ14 ቀናት ውስጥ የወደብ ፍተሻ ሪፖርትና ናሙና በማያያዝ ለኤክስፖርት ቢሯችን ያሳውቃሉ።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "ድብልቅ ኮንቴይነሮች",
+      "question": "በአንድ 20 ጫማ ኮንቴይነር ውስጥ የተለያዩ የኢትዮጵያ መገኛዎችን ወይም ደረጃዎችን መቀላቀል እንችላለን?",
+      "answer": "አዎ። ሎቶቹ ተመሳሳይ የመፍጨትና የጅቡቲ መላኪያ ቀን እስካላቸው ድረስ ገዢዎች ብዙ ጊዜ ከ2 እስከ 4 ሎቶችን በአንድ 20 ጫማ ኮንቴይነር ውስጥ ያጣምራሉ። እያንዳንዱ ሎት ለየብቻ ይታሸጋል እንዲሁም በማሸጊያ ዝርዝሩ ላይ ይጠቀሳል።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "የምርት ቀን መቁጠሪያ",
+      "question": "አዲስ የኢትዮጵያ የቡና ምርት ለትዕዛዝ መቼ ዝግጁ ይሆናል?",
+      "answer": "ዋናው የምርት መልቀሚያ ወቅት ከጥቅምት እስከ ጥር ይቆያል። የመጀመሪያዎቹ የታጠቡ አዲስ ምርት ናሙናዎች በጥር ይደርሳሉ፣ ያልታጠቡ ሎቶች በየካቲት ይከተላሉ እንዲሁም ከፍተኛው የኤክስፖርት ጭነት ከየካቲት እስከ ነሐሴ ይቀጥላል።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "የናሙና ክብደት",
+      "question": "ለቅምሻ እና ለመቁላት ሙከራ ምን ያህል ክብደት ያለው ናሙና ማዘዝ እንችላለን?",
+      "answer": "መደበኛ የግምገማ ናሙናዎች እንደ መቁያ ማሽንዎ መጠን በእያንዳንዱ ሎት ከ250 ግራም እስከ 1 ኪ.ግ ይደርሳሉ። ከአዲስ አበባ በፈጣን አየር ፖስታ የሚላክ ናሙና በተለምዶ ከ3 እስከ 5 የስራ ቀናት ውስጥ ይደርሳል።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "እርጥበት እና የውሃ እንቅስቃሴ",
+      "question": "የኤክስፖርት ሎቶችን ከማሸግዎ በፊት ምን ያህል የእርጥበት መጠን ይጠበቃል?",
+      "answer": "የኤክስፖርት ሎቶች ተፈጭተው በአየር የተስተካከለ የእርጥበት መጠናቸው ከ10.5% እስከ 11.5% መካከል እንዲሆን ተደርጎ ከመታሸጋቸው በፊት በአዲስ አበባ ላቦራቶሪያችን ይረጋገጣሉ።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "የEU የደን ጭፍጨፋ መረጃ",
+      "question": "ለአውሮፓ ህብረት አስመጪዎች ምን ዓይነት የጂኦሎኬሽን እና የዱካ መከታተያ ፋይሎችን ማቅረብ ትችላላችሁ?",
+      "answer": "የጣቢያ ደረጃ ካርታ በተመዘገበባቸው አካባቢዎች የአውሮፓ ገዢዎች የውስጥ የጥንቃቄ መዝገቦቻቸውን ማደራጀት እንዲችሉ የሎት አቅርቦት ማጠቃለያዎችን ከመጋጠሚያ ወይም ፖሊጎን ፋይሎች ጋር በጥያቄ ማዘጋጀት እንችላለን።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "የተቆላ አቅርቦት",
+      "question": "ከጥሬ ቡና ሎቶች ጎን ለጎን የተቆላና የተፈጨ የኢትዮጵያ ቡና ትልካላችሁ?",
+      "answer": "አዎ። በመገኛው የተቆላ ጭነት ለሚፈልጉ የጅምላ እና የግል መለያ አጋሮች በተስማማነው ዝቅተኛ መጠን መሰረት የቡድን መቁላት፣ የጋዝ ማስወጫ ከረጢቶችን እና የአየር ወይም የባህር መላኪያ እናቀናጃለን።"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "የወደፊት ውሎች",
+      "question": "ቆላፊዎች ደረቅ መፍጨት ከመጀመሩ በፊት የወደፊት ምደባዎችን አስቀድመው መያዝ ይችላሉ?",
+      "answer": "አዎ። አስመጪዎች በአዲስ አበባ መፍጨት ከተጠናቀቀ በኋላ በቅድመ-መላኪያ ናሙናው መጽደቅ ላይ ተመስርተው በመከር ወቅቱ መጀመሪያ ላይ የእጥበት ጣቢያ ምደባዎችን አስቀድመው መያዝ ይችላሉ።"
+    }
+  ],
+  "pages": {
+    "home": {
+      "metaTitle": "የኢትዮጵያ ጥሬ ቡና ላኪ | Buna Ridge",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "ከእርሻ እስከ ጅቡቲ ወደብ የታጠበ እና ያልታጠበ የኢትዮጵያ ጥሬ ቡና ላኪ። የአቅርቦት ናሙና እና የFOB ወይም CIF ዋጋ ይጠይቁ።",
+      "metaDescription__review": "REVIEW"
+    },
+    "about": {
+      "eyebrow": "የኩባንያ መገለጫ",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "ስለ የኤክስፖርት ድርጅታችን",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "በአዲስ አበባ የሚገኘውን Buna Ridge Coffee Export ይተዋወቁ። ዱካው የሚታወቅ የደጋ ግዢ፣ ደረቅ ወፍጮ፣ ቅምሻ እና የጅቡቲ ኮንቴይነር ጭነት።",
+      "metaDescription__review": "REVIEW",
+      "title": "ከኢትዮጵያ ደጋማ ስፍራዎች ግዢ፣ የተደራጀ ደረቅ ወፍጮ እና ግልጽ የኤክስፖርት አፈጻጸም።",
+      "title__review": "REVIEW",
+      "intro": "Buna Ridge Coffee Export በደቡብ እና ምዕራብ ኢትዮጵያ የሚገኙ የእጥበት ጣቢያዎችን ከዓለም አቀፍ ቆላፊዎች እና ጥሬ ቡና አስመጪዎች ጋር ያገናኛል። ከአዲስ አበባ በመነሳት ቡድናችን የቅምሻ ማረጋገጫ፣ በአየር የተዘጋ ማሸግ እና ወደ ጅቡቲ የኮንቴይነር መጫንን በግልጽ የንግድ ውሎች ያስተዳድራል።",
+      "intro__review": "REVIEW",
+      "storyEyebrow": "ታሪካችን",
+      "storyEyebrow__review": "REVIEW",
+      "storyHeading": "ከእጥበት ጣቢያ እስከ ጅቡቲ ወደብ በዱካ መከታተያ ላይ የተገነባ",
+      "storyHeading__review": "REVIEW",
+      "storyParagraphs": [
+        "በየዓመቱ ከጥቅምት እስከ ጥር ባለው የመከር ወቅት በሲዳሞ፣ ጉጂ፣ ይርጋጨፌ፣ ሊሙ፣ ካፋ፣ ጅማ፣ ሐረር እና ነቀምቴ ከሚገኙ አጋር የእጥበት ጣቢያዎችና የአነስተኛ ገበሬ ማህበራት ጋር በቀጥታ እንሰራለን።",
+        "በአዲስ አበባ የመፍጫና የቅምሻ ተቋማችን እያንዳንዱ ሎት የኤክስፖርት አቅርቦት ከመውጣቱ በፊት በግራቪቲ ይጸዳል፣ በቀለም ይለያል እንዲሁም ለእርጥበት መረጋጋትና የቅምሻ ነጥብ ይፈተሻል።",
+        "ለአንድ ገለልተኛ መቁያ ቤት አንድ 20 ጫማ ድብልቅ ኮንቴይነር ወይም ለአስመጪ የበርካታ ኮንቴይነር መርሃግብር በማዘጋጀት የኤክስፖርት ቢሯችን ትክክለኛ የወንፊት ቆጠራና ንጹህ የመላኪያ ሰነድ ያቀርባል።"
+      ],
+      "storyParagraphs__review": "REVIEW",
+      "asideEyebrow": "የኤክስፖርት አጠቃላይ ዕይታ (ናሙና)",
+      "asideEyebrow__review": "REVIEW",
+      "asideHeading": "የአሠራር ምሰሶዎች",
+      "asideHeading__review": "REVIEW",
+      "pillars": [
+        {
+          "_review": "REVIEW",
+          "label": "ዋና የኤክስፖርት መስመሮች",
+          "value": "አዲስ አበባ ደረቅ ወፍጮ እስከ ጅቡቲ ወደብ (የባቡር እና የመኪና ትራንስፖርት)"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "ዋና የቡና ዓይነቶች",
+          "value": "የታጠበና ያልታጠበ አረቢካ ደረጃ 1-5 እንዲሁም የጅምላ የተቆላ አቅርቦት"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "የናሙና ፖሊሲ",
+          "value": "ከውል በፊት የአቅርቦት ናሙና (250 ግ - 1 ኪ.ግ)፤ ከመጫን በፊት ቅድመ-መላኪያ ማረጋገጫ"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "መደበኛ ዝቅተኛ ትዕዛዝ",
+          "value": "1 x 20 ጫማ ኮንቴይነር (ወደ 19.2 ቶን / 320 x 60 ኪ.ግ ከረጢቶች)፣ ድብልቅ ምልክቶች ይደገፋሉ"
+        }
+      ],
+      "teamEyebrow": "የኤክስፖርት ቢሮ ቡድን (ምሳሌ)",
+      "teamEyebrow__review": "REVIEW",
+      "teamHeading": "ዋና የአሠራር አድራሻዎች",
+      "teamHeading__review": "REVIEW",
+      "teamIntro": "ግዢን፣ የጥራት ቁጥጥርን እና የሎጂስቲክስ ቅንጅትን የሚሸፍን የሙከራ ኤክስፖርት ድርጅታችን ምሳሌያዊ የስራ ድርሻ መዋቅር።",
+      "teamIntro__review": "REVIEW",
+      "teamMembers": [
+        {
+          "_review": "REVIEW",
+          "initials": "DA",
+          "name": "ዳዊት አበበ (ናሙና)",
+          "role": "የኤክስፖርት ማኔጂንግ ዳይሬክተር",
+          "focus": "የአቅራቢ ውሎችን፣ የአዲስ አበባ ደረቅ ወፍጮ መርሃግብርን እና የገዢ ምደባዎችን ይቆጣጠራል።"
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "MS",
+          "name": "መቅደስ ሰሎሞን (ናሙና)",
+          "role": "የጥራትና የቅምሻ ላቦራቶሪ ኃላፊ",
+          "focus": "የጥሬ ቡና ጉድለት ደረጃ አሰጣጥን፣ የእርጥበት ማረጋገጫን እና ቅድመ-መላኪያ ቅምሻን ትመራለች።"
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "TB",
+          "name": "ታደሰ በቀለ (ናሙና)",
+          "role": "የመገኛ ግዢ መሪ",
+          "focus": "በአጋር ደጋማ ጣቢያዎች የቡና ፍሬ መለየትና የማድረቂያ አልጋ መርሃግብሮችን ያቀናጃል።"
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "HG",
+          "name": "ሐና ግርማ (ናሙና)",
+          "role": "ሎጂስቲክስ እና የኤክስፖርት ሰነዶች",
+          "focus": "የጅቡቲ ወደብ ቦታ ማስያዝ፣ የጉምሩክ ማጽዳት፣ የእጽዋት ጤና እና የEUDR ፋይሎችን ታስተዳድራለች።"
+        }
+      ],
+      "bottomHeading": "መገኛዎችን፣ የደረጃ መስፈርቶችን እና ሰነዶችን ያስሱ",
+      "bottomHeading__review": "REVIEW",
+      "bottomBody": "የክልል ጣዕም መገለጫዎችን ይገምግሙ፣ የናሙና ተገዢነት ቅጾችን ይፈትሹ ወይም በቀጥታ ወደ የኤክስፖርት ዋጋ ጥያቄ ይሂዱ።",
+      "bottomBody__review": "REVIEW",
+      "originsLink": "የኢትዮጵያ መገኛዎች",
+      "originsLink__review": "REVIEW",
+      "trustLink": "እምነት እና ሰነዶች",
+      "trustLink__review": "REVIEW"
+    },
+    "greenCoffee": {
+      "eyebrow": "የኤክስፖርት አቅርቦት",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የኢትዮጵያ ጥሬ ቡና ደረጃዎች",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "የታጠበ ደረጃ 1-2 እና ያልታጠበ ደረጃ 1-5 የኢትዮጵያ ጥሬ ቡና መስፈርቶች፣ የGrainPro ላስቲኮች እና የጅምላ የተቆላ አቅርቦት።",
+      "metaDescription__review": "REVIEW",
+      "title": "የኢትዮጵያ ጥሬ ቡና ደረጃዎች እና የጅምላ የተቆላ አቅርቦት።",
+      "title__review": "REVIEW",
+      "intro": "በአዲስ አበባ የተፈጩ እና የተለዩ የታጠቡ ደረጃ 1-2 ሎቶችን በፀሐይ ከደረቁ ያልታጠቡ ደረጃ 1-5 ምደባዎች ጋር እንልካለን። ከጥሬ ቡና ኮንቴይነሮች ጎን ለጎን ለጅምላ እና ለግል መለያ አጋሮች በመገኛው የተቆላ ቡና እናዘጋጃለን።",
+      "intro__review": "REVIEW",
+      "matrixEyebrow": "የደረጃ ሰንጠረዥ (የናሙና መስፈርቶች)",
+      "matrixEyebrow__review": "REVIEW",
+      "matrixHeading": "የታጠበ እና ያልታጠበ አረቢካ የኤክስፖርት ደረጃዎች",
+      "matrixHeading__review": "REVIEW",
+      "matrixIntro": "እያንዳንዱ ሎት ከመጨረሻው የላቦራቶሪ እርጥበት ማረጋገጫና የናሙና ዝግጅት በፊት በቅድመ-ማጽጃ፣ በድንጋይ መለያ፣ በግራቪቲ ጠረጴዛ እና በኦፕቲካል የቀለም መለያ ያልፋል።",
+      "matrixIntro__review": "REVIEW",
+      "matrixCols": {
+        "grade": "ደረጃ እና ዓይነት",
+        "grade__review": "REVIEW",
+        "process": "አዘገጃጀት",
+        "process__review": "REVIEW",
+        "defects": "የጉድለት መለኪያ",
+        "defects__review": "REVIEW",
+        "screen": "ወንፊት",
+        "screen__review": "REVIEW",
+        "moisture": "እርጥበት",
+        "moisture__review": "REVIEW",
+        "application": "መደበኛ አጠቃቀም",
+        "application__review": "REVIEW"
+      },
+      "gradeRows": [
+        {
+          "_review": "REVIEW",
+          "grade": "ደረጃ 1 (የታጠበ)",
+          "process": "በእርጥብ የቦካ፣ የታጠበ፣ በአልጋ የደረቀ",
+          "defects": "በ300 ግ ከ 0 - 3 ጉድለቶች (የናሙና መለኪያ)",
+          "screen": "14 - 16",
+          "moisture": "10.5% - 11.4%",
+          "application": "ነጠላ-መገኛ ማጣሪያ እና አበባማ ኤስፕሬሶ"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "ደረጃ 1 (ያልታጠበ)",
+          "process": "ሙሉ ፍሬ ከ 18 - 24 ቀናት በአልጋ የደረቀ",
+          "defects": "በ300 ግ ከ 0 - 3 ጉድለቶች (የናሙና መለኪያ)",
+          "screen": "14 - 16",
+          "moisture": "10.4% - 11.3%",
+          "application": "ልዩ ፍራፍሬያማ ማጣሪያ እና ነጠላ-መገኛ"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "ደረጃ 2 (የታጠበ)",
+          "process": "በእርጥብ የቦካ እና በቦይ የታጠበ",
+          "defects": "በ300 ግ ከ 4 - 12 ጉድለቶች (የናሙና መለኪያ)",
+          "screen": "14 - 17",
+          "moisture": "10.5% - 11.5%",
+          "application": "ዕለታዊ የታጠበ ነጠላ-መገኛ እና ብሩህ የኤስፕሬሶ ድብልቆች"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "ደረጃ 3 እና 4 (ያልታጠበ)",
+          "process": "በፀሐይ የደረቀ፣ በቀለም የተለየና በግራቪቲ የጸዳ",
+          "defects": "በ300 ግ ከ 13 - 45 ጉድለቶች (የናሙና መለኪያ)",
+          "screen": "14 - 18",
+          "moisture": "10.5% - 11.8%",
+          "application": "የንግድ መቁላት፣ የሞካ እና የኤስፕሬሶ መሠረት ድብልቆች"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "ደረጃ 5 (ያልታጠበ)",
+          "process": "በፀሐይ የደረቀ የጅምላ ክልላዊ ቡና",
+          "defects": "በውሉ መጠን መሠረት የጸዳ 46+ ጉድለቶች",
+          "screen": "14+",
+          "moisture": "ከ 12.0% በታች",
+          "application": "ከፍተኛ መጠን ያለው የኢንዱስትሪ መቁላት እና ጥቁር ኤስፕሬሶ"
+        }
+      ],
+      "packagingEyebrow": "የማሸጊያ አማራጮች",
+      "packagingEyebrow__review": "REVIEW",
+      "packagingHeading": "የጥሬ ቡና ኤክስፖርት ከረጢቶች እና ላስቲኮች",
+      "packagingHeading__review": "REVIEW",
+      "packagingItems": [
+        {
+          "_review": "REVIEW",
+          "title": "60 ኪ.ግ የምግብ ደረጃ የጆንያ ከረጢቶች፡",
+          "text": "መደበኛ የኤክስፖርት ማሸጊያ (በአንድ 20 ጫማ ደረቅ ኮንቴይነር 320 ከረጢቶች / ~19.2 ሜትሪክ ቶን)።"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "GrainPro ወይም Ecotact በአየር የተዘጉ ላስቲኮች፡",
+          "text": "በባህር ጉዞ ወቅት እርጥበትን እና ትኩስነትን ለመጠበቅ በሁሉም ደረጃ 1 እና ደረጃ 2 ልዩ ሎቶች ላይ ይመከራል።"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "30 ኪ.ግ በአየር የታሸጉ ካርቶኖች፡",
+          "text": "ከፍተኛ የቅምሻ ነጥብ ላላቸው ማይክሮ-ሎቶች እና ለተከፋፈሉ ኮንቴይነሮች በጥያቄ ይገኛል።"
+        }
+      ],
+      "packagingLink": "የመርከብ ኮንቴይነሮችን እና ኢንኮተርምስን ይመልከቱ",
+      "packagingLink__review": "REVIEW",
+      "roastedEyebrow": "የተቆላና የተፈጨ የጅምላ አቅርቦት",
+      "roastedEyebrow__review": "REVIEW",
+      "roastedHeading": "በመገኛው የተቆላ የግል መለያ እና የሆቴል አቅርቦት",
+      "roastedHeading__review": "REVIEW",
+      "roastedIntro": "ከጥሬ አረቢካ ኮንቴይነሮች በተጨማሪ የአዲስ አበባ መቁያ መስመራችን ለሆቴል ቡድኖች፣ ቸርቻሪዎች እና አስመጪዎች ትኩስ የተቆላና የተፈጨ የኢትዮጵያ ነጠላ-መገኛ ቡና ያቀርባል።",
+      "roastedIntro__review": "REVIEW",
+      "roastedBullets": [
+        "እንደ ገዢ ናሙናዎች የተስተካከሉ ቀላል፣ መካከለኛ ወይም ባህላዊ ጥቁር የመቁላት ደረጃዎች።",
+        "በ250 ግ፣ 500 ግ እና 1 ኪ.ግ የጅምላ መጠኖች አንድ-አቅጣጫ የጋዝ ማስወጫ ከረጢቶች።",
+        "ለከፍተኛ ትኩስነት በአየር መላኪያ ወይም በLCL/FCL የባህር ጭነት ማጠቃለያ።"
+      ],
+      "roastedBullets__review": "REVIEW",
+      "roastedCta": "የጅምላ የተቆላ ቡና ዋጋ ይጠይቁ",
+      "roastedCta__review": "REVIEW",
+      "activeLotsEyebrow": "ንቁ የአቅርቦት ሰሌዳ (ናሙና)",
+      "activeLotsEyebrow__review": "REVIEW",
+      "activeLotsHeading": "ለቅምሻ ዝግጁ የሆኑ የናሙና ሎቶች",
+      "activeLotsHeading__review": "REVIEW",
+      "browseAllOrigins": "ሁሉንም 8 የኢትዮጵያ መገኛዎች ያስሱ",
+      "browseAllOrigins__review": "REVIEW",
+      "cropPrefix": "ምርት",
+      "cropPrefix__review": "REVIEW",
+      "cupPrefix": "ቅምሻ",
+      "cupPrefix__review": "REVIEW"
+    },
+    "origins": {
+      "eyebrow": "የቡና መገኛ ክልሎች",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የኢትዮጵያ ቡና መገኛዎች",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "ከይርጋጨፌ እና ጉጂ እስከ ሐረር እና ካፋ ያሉትን ስምንቱን የኢትዮጵያ ቡና መገኛዎች በከፍታ፣ በአዘገጃጀት እና በመከር ወቅት ያወዳድሩ።",
+      "metaDescription__review": "REVIEW",
+      "title": "የምናዘጋጃቸው እና የምንልካቸው የኢትዮጵያ ቡና መገኛዎች።",
+      "title__review": "REVIEW",
+      "intro": "ከስምንት ዋና ዋና የኢትዮጵያ አምራች ክልሎች ዱካው የሚታወቅ የታጠበና ያልታጠበ አረቢካ ጥሬ ቡና እናቀርባለን። ከዚህ በታች የቅምሻ መገለጫዎችን፣ የከፍታ ክልሎችን እና የመከር ወቅቶችን ይመልከቱ ወይም ሙሉ የሎት ዝርዝር ለማግኘት የየመገኛውን ገጽ ይክፈቱ።",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "ታኅሣሥ 1፣ 2026",
+      "lastUpdatedLabel__review": "REVIEW",
+      "directoryEyebrow": "የክልል ማውጫ",
+      "directoryEyebrow__review": "REVIEW",
+      "directoryHeading": "ሁሉንም ስምንት አምራች ዞኖች ያስሱ",
+      "directoryHeading__review": "REVIEW",
+      "tableEyebrow": "የንጽጽር ሰንጠረዥ (የናሙና መስፈርቶች)",
+      "tableEyebrow__review": "REVIEW",
+      "tableHeading": "የመገኛ ከፍታ፣ የወንፊት መጠን እና የምርት ወቅት",
+      "tableHeading__review": "REVIEW",
+      "tableCols": {
+        "origin": "መገኛ",
+        "origin__review": "REVIEW",
+        "altitude": "ከፍታ",
+        "altitude__review": "REVIEW",
+        "process": "አዘገጃጀት",
+        "process__review": "REVIEW",
+        "screen": "የወንፊት መጠን",
+        "screen__review": "REVIEW",
+        "harvest": "የምርት ወቅት",
+        "harvest__review": "REVIEW",
+        "profile": "መገለጫ",
+        "profile__review": "REVIEW"
+      },
+      "viewSpecSheet": "የዝርዝር መግለጫ ይመልከቱ",
+      "viewSpecSheet__review": "REVIEW",
+      "compareGradesCta": "የደረጃ 1-5 መስፈርቶችን ያወዳድሩ",
+      "compareGradesCta__review": "REVIEW",
+      "readJournalCta": "የመገኛ መጽሔትን ያንብቡ",
+      "readJournalCta__review": "REVIEW"
+    },
+    "originDetail": {
+      "eyebrow": "የመገኛ መገለጫ",
+      "eyebrow__review": "REVIEW",
+      "metaTitleFallback": "የክልል መገኛ መገለጫ",
+      "metaTitleFallback__review": "REVIEW",
+      "metaDescriptionFallback": "ለኢትዮጵያ ጥሬ ቡና ዝርዝር የመከር መርሃግብር፣ የዝርያ መገለጫ እና የኮንቴይነር ዝግጁነት።",
+      "metaDescriptionFallback__review": "REVIEW",
+      "titleSuffix": "ጥሬ ቡና",
+      "titleSuffix__review": "REVIEW",
+      "requestSampleBtn": "ናሙና ይጠይቁ",
+      "requestSampleBtn__review": "REVIEW",
+      "specSheetHeading": "የመገኛ ዝርዝር ሰንጠረዥ",
+      "specSheetHeading__review": "REVIEW",
+      "flavorNotesHeading": "የጣዕም መግለጫዎች",
+      "flavorNotesHeading__review": "REVIEW",
+      "flavorNotesIntroPrefix": "በሚገባ በተለዩ የ",
+      "flavorNotesIntroPrefix__review": "REVIEW",
+      "flavorNotesIntroSuffix": "ኤክስፖርት ሎቶች ውስጥ የሚታዩ መደበኛ የቅምሻ ባህሪያት፡",
+      "flavorNotesIntroSuffix__review": "REVIEW",
+      "faqHeadingSuffix": "የግዢ ጥያቄና መልስ",
+      "faqHeadingSuffix__review": "REVIEW",
+      "relatedOriginsHeading": "ተዛማጅ የኢትዮጵያ መገኛዎች",
+      "relatedOriginsHeading__review": "REVIEW",
+      "relatedNotesHeading": "ተዛማጅ የመስክ ማስታወሻዎች",
+      "relatedNotesHeading__review": "REVIEW"
+    },
+    "requestQuote": {
+      "eyebrow": "የንግድ ጥያቄ",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የኤክስፖርት ዋጋ ይጠይቁ",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "ለታጠቡና ያልታጠቡ የኢትዮጵያ ጥሬ ቡና ሎቶች፣ ድብልቅ ኮንቴይነሮች እና 60 ኪ.ግ ማሸጊያ FOB ጅቡቲ ወይም CIF ዋጋ ይጠይቁ።",
+      "metaDescription__review": "REVIEW",
+      "title": "FOB ወይም CIF የጥሬ ቡና ኤክስፖርት ዋጋ ይጠይቁ።",
+      "title__review": "REVIEW",
+      "intro": "የሚፈልጉትን የኢትዮጵያ መገኛ፣ የአዘገጃጀት ምርጫ፣ የሚገመተውን የኮንቴይነር መጠን እና መድረሻ ወደብ ያቅርቡ። የአዲስ አበባ የንግድ ቢሯችን ወቅታዊ የአቅርቦት ዝርዝርና የናሙና ሁኔታ ይልክልዎታል።",
+      "intro__review": "REVIEW",
+      "secondaryCta": "መጀመሪያ ናሙና ይፈልጋሉ? ናሙና ይዘዙ",
+      "secondaryCta__review": "REVIEW",
+      "checklistEyebrow": "የንግድ ቢሮ ማረጋገጫ ዝርዝር",
+      "checklistEyebrow__review": "REVIEW",
+      "checklistHeading": "በፍጥነት ዋጋ እንድንሰጥዎ የሚረዱ ነገሮች",
+      "checklistHeading__review": "REVIEW",
+      "checklistItems": [
+        {
+          "_review": "REVIEW",
+          "title": "ተመራጭ ኢንኮተርምስ፡",
+          "text": "FOB ጅቡቲ ወይም CIF እስከ መድረሻ ወደብዎ ይግለጹ።"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "የማሸጊያ መስፈርት፡",
+          "text": "መደበኛ 60 ኪ.ግ የጆንያ ከረጢቶች፣ የGrainPro/Ecotact ላስቲክ ወይም 30 ኪ.ግ ካርቶኖች።"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "ድብልቅ የኮንቴይነር ምልክቶች፡",
+          "text": "በአንድ 20 ጫማ ኮንቴይነር ውስጥ ከ2 እስከ 4 የኢትዮጵያ ደረጃዎችን ለማዋሃድ ካቀዱ ይጥቀሱ።"
+        }
+      ],
+      "directContactsHeading": "ቀጥተኛ የኤክስፖርት አድራሻዎች",
+      "directContactsHeading__review": "REVIEW",
+      "incotermsGuide": "የኢንኮተርምስ መመሪያ",
+      "incotermsGuide__review": "REVIEW",
+      "lotInquiryTemplate": "ለሎት {lotId} ({origin} {process}፣ {grade}፣ ምርት {cropYear}) የዋጋ ጥያቄ። እባክዎ የFOB ጅቡቲ አቅርቦት ዝርዝር ይላኩ።",
+      "lotInquiryTemplate__review": "REVIEW",
+      "lotRefInquiryTemplate": "የሎት ማጣቀሻ {lotRef}ን በተመለከተ የቀረበ ጥያቄ።",
+      "lotRefInquiryTemplate__review": "REVIEW",
+      "originMarketInquiryTemplate": "ወደ {market} ለሚላክ የ{originName} ጥሬ ቡና የዋጋ ጥያቄ።",
+      "originMarketInquiryTemplate__review": "REVIEW"
+    },
+    "sampleRequest": {
+      "eyebrow": "ቅድመ-ውል ግምገማ",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የጥሬ ቡና ናሙና ይጠይቁ",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "ከአዲስ አበባ ቅምሻ ላቦራቶሪያችን በDHL ወይም FedEx የሚላኩ 250 ግ እስከ 1 ኪ.ግ የታሸጉ የኢትዮጵያ ጥሬ ቡና ናሙናዎችን ይዘዙ።",
+      "metaDescription__review": "REVIEW",
+      "title": "ውል ከመፈረምዎ በፊት የጥሬ ቡና ናሙናዎችን ይዘዙ።",
+      "title__review": "REVIEW",
+      "intro": "የአዲስ አበባ የጥራት ላቦራቶሪያችን የመቁላት ቡድንዎ እርጥበትን፣ የወንፊት ወጥነትንና የቅምሻ መገለጫን በቀጥታ እንዲገመግም በአየር የታሸጉ 250 ግ እስከ 1 ኪ.ግ ናሙናዎችን በፈጣን አየር ፖስታ ይልካል።",
+      "intro__review": "REVIEW",
+      "cta": "ለኮንቴይነር ዋጋ ዝግጁ ነዎት? ዋጋ ይጠይቁ",
+      "cta__review": "REVIEW",
+      "howItWorksEyebrow": "የናሙና መላኪያ አሰራር",
+      "howItWorksEyebrow__review": "REVIEW",
+      "howItWorksHeading": "የአቅርቦት እና ቅድመ-መላኪያ ናሙና ውሎች",
+      "howItWorksHeading__review": "REVIEW",
+      "terms": [
+        {
+          "_review": "REVIEW",
+          "title": "መደበኛ የከረጢት መጠኖች (250 ግ - 1 ኪ.ግ)",
+          "text": "ለትናንሽ ናሙና መቁያዎች 250 ግ ወይም 300 ግ፣ ለሰፊ የቅምሻ ጠረጴዛዎችና የድራም ሙከራዎች ደግሞ 500 ግ እስከ 1 ኪ.ግ ይምረጡ።"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "ፈጣን የፖስታ መላኪያ",
+          "text": "ናሙናዎች በDHL Express ወይም FedEx Priority ከአዲስ አበባ ይነሳሉ (ከ3 እስከ 5 የስራ ቀናት አመላካች ጉዞ)። ገዢዎች የራሳቸውን የፖስታ መለያ ቁጥር መስጠት ይችላሉ።"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "የሎት ማቆያ ጊዜ",
+          "text": "ናሙናዎች በጉዞ ላይ እያሉ ምደባው ከመዘጋቱ በፊት ቀምሰው እንዲያረጋግጡ የኮንቴይነሩን ቀሪ ክምችት እናሳውቅዎታለን።"
+        }
+      ],
+      "compareGradesLink": "የጥሬ ቡና ደረጃዎችንና የጉድለት መስፈርቶችን ያወዳድሩ",
+      "compareGradesLink__review": "REVIEW",
+      "exploreOriginsLink": "የኢትዮጵያ መገኛዎችንና የመከር ወቅቶችን ያስሱ",
+      "exploreOriginsLink__review": "REVIEW"
+    },
+    "trust": {
+      "eyebrow": "ማረጋገጫ እና ጥራት",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የጥራት ቁጥጥር እና ሰነዶች",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "የኢትዮጵያ ጥሬ ቡና ኤክስፖርት ሰነዶችን ናሙና፣ የላቦራቶሪ እርጥበት ፍተሻዎችን፣ ቅድመ-መላኪያ ቅምሻን እና ባለአራት-ደረጃ ማረጋገጫን ይመልከቱ።",
+      "metaDescription__review": "REVIEW",
+      "title": "የጥራት ቁጥጥር፣ የዱካ መከታተያ መዝገቦች እና የናሙና ሰነዶች።",
+      "title__review": "REVIEW",
+      "intro": "እያንዳንዱ የሚላክ ኮንቴይነር ከንጹህ የቅምሻ ጥራት ጋር እኩል በተረጋገጠ ሰነድ ላይ ይመሰረታል። ከዚህ በታች ከመርከብ መነሳት በፊት ጥቅም ላይ ከሚውሉት አራት የማረጋገጫ ፍተሻዎች ጋር የንግድ ሰነድ ቅጾቻችንን ምሳሌዎች ይመልከቱ።",
+      "intro__review": "REVIEW",
+      "primaryCta": "የEU የደን ጭፍጨፋ ህግ ዝግጁነትን ይመልከቱ",
+      "primaryCta__review": "REVIEW",
+      "templatesEyebrow": "የናሙና ቅጾች",
+      "templatesEyebrow__review": "REVIEW",
+      "templatesHeading": "መደበኛ የኤክስፖርት ሰነድ ቅድመ-ዕይታዎች",
+      "templatesHeading__review": "REVIEW",
+      "templatesIntro": "ለማሳያ የቀረቡ ምሳሌያዊ የሰነድ ካርዶች። ውል የተገባባቸው ጭነቶች ከተያዘው ሎት ጋር የሚዛመዱ ልዩ የምስክር ወረቀቶችን ያገኛሉ።",
+      "templatesIntro__review": "REVIEW",
+      "verificationEyebrow": "የጥራት ማረጋገጫ",
+      "verificationEyebrow__review": "REVIEW",
+      "verificationHeading": "እያንዳንዱ ጭነት እንዴት እንደሚረጋገጥ",
+      "verificationHeading__review": "REVIEW",
+      "verificationSteps": [
+        {
+          "_review": "REVIEW",
+          "number": "01",
+          "title": "በመገኛው ቦታ የሎት ምዝገባ",
+          "description": "በአዲስ አበባ ከመፈጨታቸው በፊት የሸፈነና በፀሐይ የደረቀ ቡና በእጥበት ጣቢያ፣ በመከር ሳምንት እና በማድረቂያ አልጋ ቡድን ይመዘገባል።"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "02",
+          "title": "በደረቅ ወፍጮ አካላዊ ፍተሻ",
+          "description": "የእርጥበት ፍተሻ (10.5% - 11.5%)፣ የወንፊት ስርጭት ደረጃ እና የኦፕቲካል ቀለም መለየት ከተስማሙበት ደረጃ ጋር ተዛምደው ይመዘገባሉ።"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "03",
+          "title": "ድርብ የናሙና ማረጋገጫ",
+          "description": "ቆላፊዎች መጀመሪያ የአቅርቦት ናሙናውን ይገመግማሉ፣ በመቀጠልም ለኮንቴይነር መጫኛ ከተሸጉ ከረጢቶች የተወሰደ የታሸገ ቅድመ-መላኪያ ናሙና ይጸድቃል።"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "04",
+          "title": "ቅድመ-ጉዞ የሰነዶች ጥቅል",
+          "description": "የንግድ ደረሰኝ፣ የማሸጊያ ዝርዝር፣ የመገኛ የምስክር ወረቀት፣ የእጽዋት ጤና መዝገብ እና የወደብ ክብደት ፍተሻ ከመለቀቁ በፊት ይረጋገጣሉ።"
+        }
+      ],
+      "shippingLink": "የማጓጓዣ እና የሰነድ ዝርዝር",
+      "shippingLink__review": "REVIEW",
+      "eudrLink": "የEU የደን ጭፍጨፋ ህግ ዝግጁነት",
+      "eudrLink__review": "REVIEW"
+    },
+    "eudr": {
+      "eyebrow": "የደንብ ዝግጁነት",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የEU የደን ጭፍጨፋ ህግ ዝግጁነት",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "ለቡና ማስመጣት የEU የደን ጭፍጨፋ ህግጋትን ይረዱ እና Buna Ridge በጥያቄ የሚያዘጋጀውን የመገኛ ዱካ እና የጂኦሎኬሽን መረጃ ይመልከቱ።",
+      "metaDescription__review": "REVIEW",
+      "breadcrumbLabel": "የEU የደን ጭፍጨፋ ህግ ዝግጁነት",
+      "breadcrumbLabel__review": "REVIEW",
+      "title": "የEU የደን ጭፍጨፋ ህግጋት፡ ምን ይጠይቃሉ እና እኛ ምን መረጃ ማቅረብ እንችላለን።",
+      "title__review": "REVIEW",
+      "intro": "የአውሮፓ ህብረት የደን ጭፍጨፋ ደንብ ጥሬ ቡናን ወደ አውሮፓ ገበያ የሚያስገቡ አስመጪዎች ሎቶችን ከተመረቱበት ማሳ ጋር የሚያገናኝ የጥንቃቄ ሰነድ እንዲያደራጁ ይጠይቃል። Buna Ridge Coffee Export ገዢዎችን ለመደገፍ የተዋቀሩ የመገኛ መዝገቦችንና የጂኦሎኬሽን መረጃዎችን በጥያቄ ያዘጋጃል።",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "ታኅሣሥ 1፣ 2026",
+      "lastUpdatedLabel__review": "REVIEW",
+      "primaryCta": "የሎት ዱካ መከታተያን በዋጋ ጥያቄ ይወያዩ",
+      "primaryCta__review": "REVIEW",
+      "secondaryCta": "የናሙና ሰነዶችን ይመልከቱ",
+      "secondaryCta__review": "REVIEW",
+      "overviewEyebrow": "ግልጽ አጠቃላይ ዕይታ",
+      "overviewEyebrow__review": "REVIEW",
+      "overviewHeading": "የገዢ ሰነድ ፍላጎቶችን መረዳት",
+      "overviewHeading__review": "REVIEW",
+      "overviewParagraphs": [
+        "ወደ አውሮፓ ህብረት ለሚገባ ጥሬ ቡና ገዢዎች የጉምሩክ መግለጫ ከማቅረባቸው በፊት የምርት ሀገሩን፣ የማሳ ጂኦሎኬሽን መጋጠሚያዎችን (ወይም ከአራት ሄክታር በላይ ለሆኑ ማሳዎች ፖሊጎኖችን) እና የምርት ጊዜ መዝገቦችን መያዝ ይጠበቅባቸዋል።",
+        "በኢትዮጵያ የቡና ምርት በዋናነት ፍሬዎችን ለክልል የእጥበት ጣቢያዎች ከሚያቀርቡ በሚሊዮኖች ከሚቆጠሩ አነስተኛ ገበሬዎች ይገኛል። የካርታ ስራ ሽፋኑ እንደ ወረዳውና የምርት ዘመኑ ስለሚለያይ የመረጃ መገኘቱ በተመረጠው ጣቢያ ላይ ይወሰናል።",
+        "ያልተረጋገጠ አጠቃላይ ቃል ላለመግባት Buna Ridge በእያንዳንዱ የአቅርቦት ሰነድ ላይ የትኞቹ ሎቶች የተመዘገበ የመጋጠሚያ ፋይል እንዳላቸውና የትኞቹ መደበኛ የጣቢያ መከታተያ ብቻ እንዳላቸው አስቀድሞ በግልጽ ያሳውቃል።"
+      ],
+      "overviewParagraphs__review": "REVIEW",
+      "asideEyebrow": "የናሙና ወሰን ማሳሰቢያ",
+      "asideEyebrow__review": "REVIEW",
+      "asideHeading": "ጠቃሚ ማስገንዘቢያ",
+      "asideHeading__review": "REVIEW",
+      "asideBullets": [
+        "በዚህ ገጽ ላይ ያሉ ሁሉም መግለጫዎች የሙከራ አቅሞችን እና ምሳሌያዊ የኤክስፖርት ሂደቶችን ያሳያሉ።",
+        "Buna Ridge Coffee Export የሕግ አስተያየት ወይም የሶስተኛ ወገን የቁጥጥር ሰርተፊኬት አይሰጥም።",
+        "ያሉ የመጋጠሚያ ፋይሎች ውል ከመፈረሙ በፊት ለገዢ ማረጋገጫ ከተለዩ የሎት አቅርቦቶች ጋር ይጋራሉ።"
+      ],
+      "asideBullets__review": "REVIEW",
+      "tableHeading": "የዱካ መከታተያ መረጃ ዝርዝር ሰንጠረዥ",
+      "tableHeading__review": "REVIEW",
+      "tableCols": {
+        "element": "የመዝገብ አካል",
+        "element__review": "REVIEW",
+        "format": "የመረጃ ቅርጸት",
+        "format__review": "REVIEW",
+        "availability": "ተደራሽነት",
+        "availability__review": "REVIEW"
+      },
+      "dataRows": [
+        {
+          "_review": "REVIEW",
+          "field": "የመገኛ እና የአጋር ጣቢያ ማጠቃለያ",
+          "format": "የተዋቀረ የአቅርቦት ሰነድ + የደረሰኝ ሎት ምልክት",
+          "availability": "በሁሉም የተላኩ ሎቶች ላይ መደበኛ"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "የጂኦሎኬሽን መጋጠሚያ መዝገቦች",
+          "format": "የWGS84 መጋጠሚያ ነጥቦች ወይም የማሳ ፖሊጎኖች",
+          "availability": "የጣቢያ ካርታ በተመዘገበበት ቦታ በጥያቄ ይዘጋጃል"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "የሎት መለያየት ሂደት",
+          "format": "የእጥበት ጣቢያ የርክክብ መዝገቦች እና የወፍጮ ቁጥሮች",
+          "availability": "ለተለዩ ልዩ ሎቶች መደበኛ"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "የገዢ የጥንቃቄ ጥቅል",
+          "format": "የጭነት ዱካ መከታተያ ማጠቃለያ ጥቅል",
+          "availability": "በጥያቄ በእያንዳንዱ የኤክስፖርት ውል ይዘጋጃል"
+        }
+      ],
+      "browseOriginsLink": "የኢትዮጵያ መገኛዎችን ያስሱ",
+      "browseOriginsLink__review": "REVIEW",
+      "readJournalLink": "የመገኛ መጽሔትን ያንብቡ",
+      "readJournalLink__review": "REVIEW"
+    },
+    "shippingIncoterms": {
+      "eyebrow": "የኤክስፖርት ሎጂስቲክስ",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የማጓጓዣ እና ኢንኮተርምስ መመሪያ",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "የFOB ጅቡቲ እና CIF ጥሬ ቡና መላኪያ መመሪያ፣ የ20 ጫማ ኮንቴይነር አቅም፣ 60 ኪ.ግ ከረጢቶች፣ GrainPro ላስቲኮች እና የኤክስፖርት ሰነዶች።",
+      "metaDescription__review": "REVIEW",
+      "title": "FOB ጅቡቲ፣ CIF ውሎች፣ የኮንቴይነር ጭነቶች እና የኤክስፖርት ሰነዶች።",
+      "title__review": "REVIEW",
+      "intro": "ኢትዮጵያ የባህር በር ስለሌላት ሁሉም ማለት ይቻላል በኮንቴይነር የሚጫኑ የጥሬ ቡና ኤክስፖርቶች በጅቡቲ ወደብ በኩል ይወጣሉ። ውሎቻችንን በዋናነት በFOB ጅቡቲ ወይም በCIF መድረሻ ወደብ ውሎች እናዘጋጃለን።",
+      "intro__review": "REVIEW",
+      "fobEyebrow": "ዋና ኢንኮተርም",
+      "fobEyebrow__review": "REVIEW",
+      "fobHeading": "FOB ጅቡቲ",
+      "fobHeading__review": "REVIEW",
+      "fobBody": "Buna Ridge ደረቅ መፍጨትን፣ ማሸግን፣ የአዲስ አበባ ጉምሩክ ፍተሻን፣ ወደ ጅቡቲ የመሬት ትራንስፖርትን እና በገዢው በተመረጠው መርከብ ላይ መጫንን ይከፍላል። የባህር ጭነትና ኢንሹራንስ በአስመጪው በኩል ይሸፈናል።",
+      "fobBody__review": "REVIEW",
+      "cifEyebrow": "አማራጭ ኢንኮተርም",
+      "cifEyebrow__review": "REVIEW",
+      "cifHeading": "CIF መድረሻ ወደብ",
+      "cifHeading__review": "REVIEW",
+      "cifBody": "ሲጠየቅ የሎጂስቲክስ ቢሯችን በአውሮፓ፣ መካከለኛው ምስራቅ፣ እስያ ወይም ሰሜን አሜሪካ ላሉ ዋና ወደቦች የኮንቴይነር መርከብ ቦታና የባህር ኢንሹራንስ በማስያዝ የተሟላ ዋጋ ያቀርባል።",
+      "cifBody__review": "REVIEW",
+      "containersHeading": "የኮንቴይነር መጠኖች እና የከረጢት ዓይነቶች",
+      "containersHeading__review": "REVIEW",
+      "containerCols": {
+        "format": "ቅርጸት",
+        "format__review": "REVIEW",
+        "notes": "አቅም / ማስታወሻ",
+        "notes__review": "REVIEW"
+      },
+      "containerRows": [
+        {
+          "_review": "REVIEW",
+          "format": "20 ጫማ ደረቅ ኮንቴይነር (FCL)",
+          "notes": "መደበኛ የቡና ኮንቴይነር፡ 320 x 60 ኪ.ግ ከረጢቶች (~19.2 ሜትሪክ ቶን)"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "40 ጫማ ደረቅ ኮንቴይነር",
+          "notes": "በመንገድ ክብደት ገደብ ምክንያት በኢትዮጵያ የመሬት ትራንስፖርት ብዙ ጊዜ እንደ ሁለት 20 ጫማ FCL ይያዛል"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "60 ኪ.ግ ጆንያ + በአየር የተዘጋ ላስቲክ",
+          "notes": "የምግብ ደረጃ ያለው የጆንያ ከረጢት ከአማራጭ GrainPro ወይም Ecotact የውስጥ መከላከያ ጋር"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "30 ኪ.ግ የቫኩም ካርቶኖች",
+          "notes": "ለማይክሮ-ሎቶች በጠንካራ ካርቶን ውስጥ ሁለት 15 ኪ.ግ የቫኩም እሽጎች"
+        }
+      ],
+      "docsHeading": "መደበኛ የኤክስፖርት ሰነድ ስብስብ",
+      "docsHeading__review": "REVIEW",
+      "docsIntro": "መርከቡ ሲነሳ የተቃኙ ቅጂዎች በኢሜይል ይላካሉ፣ በመቀጠልም ዋና ሰነዶች በፖስታ ወይም በL/C እና CAD ውሎች ለባንክ ይቀርባሉ፡",
+      "docsIntro__review": "REVIEW",
+      "exportDocs": [
+        "የንግድ ደረሰኝ (Commercial Invoice) እና ፕሮፎርማ ውል",
+        "ዝርዝር የማሸጊያ ዝርዝር (በሎት ምልክት እና በከረጢት ብዛት)",
+        "ንጹህ የመርከብ ጭነት ሰነድ (Bill of Lading ወይም Sea Waybill)",
+        "የመገኛ የምስክር ወረቀት (Certificate of Origin)",
+        "መርከብ ከመነሳቱ በፊት የተሰጠ የእጽዋት ጤና የምስክር ወረቀት",
+        "የጅቡቲ / ቅድመ-መላኪያ ፍተሻ የክብደት እና የጥራት የምስክር ወረቀት",
+        "በጥያቄ የሎት ዱካ መከታተያ ማጠቃለያ እና አማራጭ የጂኦሎኬሽን ፋይሎች"
+      ],
+      "exportDocs__review": "REVIEW",
+      "timelineHeading": "አመላካች የመላኪያ የጊዜ ሰሌዳ",
+      "timelineHeading__review": "REVIEW",
+      "timelineIntro": "ትክክለኛው የጉዞ ቀናት በወቅታዊ የምርት መጠን፣ በደረቅ ወፍጮ ወረፋ እና በቀይ ባህር መርከብ መርሃግብሮች ላይ ይመሰረታሉ።",
+      "timelineIntro__review": "REVIEW",
+      "timelineCols": {
+        "milestone": "ዋና ደረጃ",
+        "milestone__review": "REVIEW",
+        "window": "አመላካች ጊዜ",
+        "window__review": "REVIEW",
+        "notes": "የአሠራር ማስታወሻ",
+        "notes__review": "REVIEW"
+      },
+      "timelineRows": [
+        {
+          "_review": "REVIEW",
+          "stage": "የአቅርቦት ናሙና ቅምሻ እና የገዢ ማጽደቅ",
+          "duration": "ቀናት 1 - 10 (አመላካች)",
+          "notes": "በፈጣን ፖስታ ጉዞ እና በመቁያ ቤቱ የቅምሻ ፕሮግራም ላይ ይወሰናል።"
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "የሽያጭ ውል እና የክፍያ መሳሪያ ዝግጅት",
+          "duration": "ቀናት 11 - 15 (አመላካች)",
+          "notes": "L/C መክፈት ወይም የተስማማበት ቅድመ ክፍያ መረጋገጥ።"
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "ደረቅ መፍጨት፣ በቀለም መለየት እና ማሸግ",
+          "duration": "7 - 12 ቀናት (አመላካች)",
+          "notes": "ከረጢቶች ከተለጠፉና ከታሸጉ በኋላ ቅድመ-መላኪያ ናሙና ይወሰዳል።"
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "የጉምሩክ ማጽዳት እና ወደ ጅቡቲ መጓጓዝ",
+          "duration": "5 - 8 ቀናት (አመላካች)",
+          "notes": "የአዲስ አበባ የኤክስፖርት ፍተሻ እና የባቡር/የጭነት መኪና ጉዞ።"
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "በመርከብ መጫን እና ዋና ሰነዶችን በፖስታ መላክ",
+          "duration": "ከወደብ ግቢ በኋላ 3 - 5 ቀናት (አመላካች)",
+          "notes": "የባህር ጉዞ ጊዜ እንደ መድረሻ ወደብ እና የመርከብ መስመር ይለያያል።"
+        }
+      ],
+      "primaryCta": "የጭነት እና የቡና ዋጋ ይጠይቁ",
+      "primaryCta__review": "REVIEW",
+      "docsLink": "የናሙና ሰነዶችን ይመልከቱ",
+      "docsLink__review": "REVIEW",
+      "faqLink": "የገዢዎች ጥያቄና መልስ ያንብቡ",
+      "faqLink__review": "REVIEW"
+    },
+    "faq": {
+      "eyebrow": "የአስመጪዎች ማጣቀሻ",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የአስመጪዎች እና ቆላፊዎች ጥያቄና መልስ",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "ስለ ዝቅተኛ ትዕዛዝ፣ ድብልቅ ኮንቴይነሮች፣ ናሙናዎች፣ FOB ጅቡቲ፣ የኤክስፖርት ሰነዶች እና የእርጥበት መጠን 15 የገዢ ጥያቄዎች መልስ።",
+      "metaDescription__review": "REVIEW",
+      "title": "የአስመጪዎች እና ቆላፊዎች በተደጋጋሚ የሚጠየቁ ጥያቄዎች።",
+      "title__review": "REVIEW",
+      "intro": "ዝቅተኛ የኮንቴይነር መጠንን፣ ድብልቅ ሎት ትዕዛዞችን እና የጥሬ ቡና ናሙና መላኪያን የሚሸፍኑ 15 ተግባራዊ የግዢ መልሶችን ያንብቡ። ኢንኮተርምስን፣ የኤክስፖርት ሰነዶችን እና የጥራት ጥያቄ አፈታትንም እንዘረዝራለን።",
+      "intro__review": "REVIEW",
+      "contactBtn": "የአዲስ አበባ ቢሮን ያግኙ",
+      "contactBtn__review": "REVIEW",
+      "shippingLink": "ማጓጓዣ እና ኢንኮተርምስ",
+      "shippingLink__review": "REVIEW",
+      "eudrLink": "የEU የደን ጭፍጨፋ ዝግጁነት",
+      "eudrLink__review": "REVIEW"
+    },
+    "blog": {
+      "eyebrow": "የመገኛ መጽሔት",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የመስክ ማስታወሻዎች እና የቡና መጽሔት",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "ከአዲስ አበባ ስለ ኢትዮጵያ ቡና ደረጃ አሰጣጥ፣ የታጠበ እና ያልታጠበ አዘገጃጀት እና ቀጥተኛ የኮንቴይነር ግዢ የመስክ መረጃዎች።",
+      "metaDescription__review": "REVIEW",
+      "title": "የመስክ ማስታወሻዎች፣ የደረጃ መስፈርቶች እና የገዢ መመሪያዎች።",
+      "title__review": "REVIEW",
+      "intro": "የጉድለት ደረጃ አሰጣጥን፣ የአዘገጃጀት ዘዴዎችን እና ወቅታዊ የትዕዛዝ ጊዜያትን የሚሸፍኑ ከአዲስ አበባ ቅምሻ ላቦራቶሪያችን እና የኤክስፖርት ሎጂስቲክስ ቢሯችን የቀረቡ ቴክኒካዊ ማብራሪያዎች።",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "ታኅሣሥ 1፣ 2026",
+      "lastUpdatedLabel__review": "REVIEW",
+      "latestHeading": "የቅርብ ጊዜ የግዢ ማብራሪያዎች",
+      "latestHeading__review": "REVIEW",
+      "featuredOriginsHeading": "ተለይተው የቀረቡ የኢትዮጵያ መገኛዎች",
+      "featuredOriginsHeading__review": "REVIEW"
+    },
+    "blogDetail": {
+      "eyebrow": "የመጽሔት ጽሑፍ",
+      "eyebrow__review": "REVIEW",
+      "metaTitleFallback": "የኤክስፖርት ማብራሪያ",
+      "metaTitleFallback__review": "REVIEW",
+      "metaDescriptionFallback": "ከአዲስ አበባ የቡና ኤክስፖርት ቢሯችን የመስክ ምልከታዎች እና ተግባራዊ የግዢ መመሪያዎች።",
+      "metaDescriptionFallback__review": "REVIEW",
+      "relatedNotesHeading": "ተዛማጅ የመስክ ማስታወሻዎች",
+      "relatedNotesHeading__review": "REVIEW",
+      "relatedOriginsHeading": "ተዛማጅ የኢትዮጵያ መገኛዎች",
+      "relatedOriginsHeading__review": "REVIEW",
+      "readBriefing": "ማብራሪያውን ያንብቡ",
+      "readBriefing__review": "REVIEW"
+    },
+    "contact": {
+      "eyebrow": "አዲስ አበባ ቢሮ",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የኤክስፖርት ቢሮን ያግኙ",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "ለአዲስ ምርት ምደባ፣ ለቅምሻ ናሙና እና ለዋጋ ጥያቄ በአዲስ አበባ Buna Ridge Coffee Exportን በስልክ፣ በኢሜይል ወይም በዋትስአፕ ያግኙ።",
+      "metaDescription__review": "REVIEW",
+      "title": "ከአዲስ አበባ የኤክስፖርት ቢሯችን ጋር በቀጥታ ይነጋገሩ።",
+      "title__review": "REVIEW",
+      "intro": "የአዲስ ምርት የኢትዮጵያ ምደባዎችን ለማስያዝ፣ በፖስታ የሚላኩ የጥሬ ቡና ናሙናዎችን ለማዘጋጀት ወይም በጅቡቲ የመርከብ መጫኛ ጊዜያትን ለማረጋገጥ የአዲስ አበባ የንግድ ቡድናችንን ያግኙ።",
+      "intro__review": "REVIEW",
+      "secondaryCta": "ማጓጓዣ እና ኢንኮተርምስ",
+      "secondaryCta__review": "REVIEW",
+      "hqEyebrow": "አዲስ አበባ ዋና መሥሪያ ቤት (ሙከራ)",
+      "hqEyebrow__review": "REVIEW",
+      "hqHeading": "ቀጥተኛ የመገናኛ መስመሮች",
+      "hqHeading__review": "REVIEW",
+      "officeLabel": "የኤክስፖርት ቢሮ እና የቅምሻ ላቦራቶሪ",
+      "officeLabel__review": "REVIEW",
+      "officePrefix": "ቦሌ ክፍለ ከተማ፣",
+      "officePrefix__review": "REVIEW",
+      "phoneLabel": "ስልክ",
+      "phoneLabel__review": "REVIEW",
+      "emailLabel": "የንግድ ቢሮ ኢሜይል",
+      "emailLabel__review": "REVIEW",
+      "hoursLabel": "የስራ ሰዓት (EAT / UTC+3)",
+      "hoursLabel__review": "REVIEW",
+      "whatsappBtn": "በዋትስአፕ መልዕክት ይላኩ",
+      "whatsappBtn__review": "REVIEW",
+      "faqLink": "የገዢዎች ጥያቄና መልስ",
+      "faqLink__review": "REVIEW"
+    },
+    "privacy": {
+      "eyebrow": "ሕጋዊ ማሳሰቢያ",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የግላዊነት ፖሊሲ",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "Buna Ridge Coffee Export የንግድ RFQ ዝርዝሮችን፣ የጥሬ ቡና ናሙና አድራሻዎችን እና ጥያቄዎችን እንዴት እንደሚይዝ የሚገልጽ የግላዊነት ማሳሰቢያ።",
+      "metaDescription__review": "REVIEW",
+      "title": "ለንግድ እና ለናሙና ጥያቄዎች የግላዊነት ፖሊሲ።",
+      "title__review": "REVIEW",
+      "intro": "Buna Ridge Coffee Export የአስመጪዎችን፣ የቆላፊዎችን እና የአጋሮችን የመገናኛ መረጃ ምስጢራዊነት ያከብራል። ይህ ማሳሰቢያ በዚህ የማሳያ ድረ-ገጽ ላይ በዋጋ እና በናሙና መጠየቂያ ቅጾች የሚሰበሰቡ መረጃዎችን ይገልጻል።",
+      "intro__review": "REVIEW",
+      "cta": "የኤክስፖርት ቢሮን ያግኙ",
+      "cta__review": "REVIEW",
+      "sections": [
+        {
+          "_review": "REVIEW",
+          "heading": "1. የሚያስገቡት መረጃ",
+          "body": "የዋጋ ጥያቄ ወይም የጥሬ ቡና ናሙና መጠየቂያ ቅጽ ሲሞሉ ስምዎን፣ የመቁያ ቤት ወይም የኩባንያ ስም፣ የስራ ኢሜይል፣ መድረሻ ሀገር፣ የፖስታ አድራሻ እና የሎት ምርጫን ያስገባሉ።"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "2. የጥያቄ መረጃን እንዴት እንደምንጠቀም",
+          "body": "የቀረቡ መረጃዎች የቡና ዋጋ አቅርቦቶችን ለማዘጋጀት፣ ከአዲስ አበባ የናሙና ፖስታ መላኪያ ለማመቻቸት እና ለንግድ ግንኙነት ምላሽ ለመስጠት ብቻ ያገለግላሉ። ለሶስተኛ ወገን አንሸጥም ወይም አናከፋፍልም።"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "3. የማሳያ አካባቢ ማሳሰቢያ",
+          "body": "Buna Ridge Coffee Export ለንግድ ግምገማ የናሙና ሎት ሰነዶች እና የቅጽ አገልግሎቶች ያሉት እንደ ማሳያ የላኪ ድረ-ገጽ ቀርቧል።"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "4. የመድረስ እና የመሰረዝ ጥያቄዎች",
+          "body": "አስመጪዎች ወይም አጋሮች በማንኛውም ጊዜ ወደ info@bunaridge.example በመጻፍ የጥያቄ መረጃቸውን ማሻሻል ወይም መሰረዝ ይችላሉ።"
+        }
+      ],
+      "termsLink": "የንግድ ውሎች",
+      "termsLink__review": "REVIEW"
+    },
+    "terms": {
+      "eyebrow": "ሕጋዊ ማሳሰቢያ",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "የንግድ እና የአጠቃቀም ውሎች",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "የንግድ ውሎች፣ አስገዳጅ ያልሆኑ የሎት ማሳሰቢያዎች፣ የቅድመ-መላኪያ ናሙና ቅድሚያ እና ለጥሬ ቡና አቅርቦቶች የጊዜ ሁኔታዎች።",
+      "metaDescription__review": "REVIEW",
+      "title": "የንግድ ውሎች እና የማሳያ ድረ-ገጽ አጠቃቀም።",
+      "title__review": "REVIEW",
+      "intro": "በዚህ ድረ-ገጽ ላይ የሚታዩት ሁሉም የቡና መግለጫዎች፣ የሎት ዝግጁነት ሰንጠረዦች እና አመላካች የመላኪያ መርሃግብሮች እንደ መጀመሪያ የንግድ መረጃ ያገለግላሉ። እያንዳንዱን የጥሬ ቡና ግብይት የሚገዙት የተፈረሙ የሽያጭ ውሎች ናቸው።",
+      "intro__review": "REVIEW",
+      "cta": "ማጓጓዣ እና ኢንኮተርምስ ይመልከቱ",
+      "cta__review": "REVIEW",
+      "sections": [
+        {
+          "_review": "REVIEW",
+          "heading": "1. አመላካች አቅርቦቶች እና ዝግጁነት",
+          "body": "ወቅታዊ የሎት ሰንጠረዦች እና የምርት መርሃግብሮች በውል መፈረም ወቅት የመጨረሻ ማረጋገጫ የሚያስፈልጋቸው ናቸው። በድረ-ገጽ የዋጋ ጥያቄ መላክ የተፈረመ ፕሮፎርማ ውል እስካልተሰጠ ድረስ አስገዳጅ ዋጋ አይፈጥርም።"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "2. ናሙናዎች እና የውል ቅድሚያ",
+          "body": "የአቅርቦት ናሙናዎች ለሎት መረጣ ይረዳሉ፣ ከደረቅ ወፍጮ በኋላ የሚወሰዱ ቅድመ-መላኪያ ናሙናዎች ግን በጅቡቲ ወደብ ከመጫን በፊት የመጨረሻውን ጥራት ያጸድቃሉ። የጽሑፍ የኤክስፖርት ውሎች ከአጠቃላይ የድረ-ገጽ ማጠቃለያዎች ይቀድማሉ።"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "3. የጊዜ ሰሌዳ እና ሎጂስቲክስ",
+          "body": "በድረ-ገጹ ላይ የሚታዩ የመፍጨት፣ የመጓጓዣ እና የባህር ጉዞ ጊዜያት ሁሉ አመላካች ናቸው። ትክክለኛው መርሃግብር በወቅታዊ ጉምሩክ፣ በመንገድ ትራፊክ እና በጅቡቲ ወደብ የመርከብ ቦታ ላይ ይመሰረታል።"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "4. የናሙና የምርት ስም ማሳሰቢያ",
+          "body": "Buna Ridge Coffee Export ለማሳያ ዓላማ የተፈጠረ ልብ ወለድ የላኪ ስም ነው። የሰነድ ቅድመ-ዕይታዎች የናሙና ምልክት የያዙ ሲሆኑ ይፋዊ ፈቃዶችን አይወክሉም።"
+        }
+      ],
+      "privacyLink": "የግላዊነት ፖሊሲ",
+      "privacyLink__review": "REVIEW",
+      "contactLink": "ያግኙን",
+      "contactLink__review": "REVIEW"
+    },
+    "notFound": {
+      "title": "ገጹ አልተገኘም",
+      "title__review": "REVIEW",
+      "description": "የተጠየቀው ገጽ በዚህ የኤክስፖርት መግቢያ ላይ ሊገኝ አልቻለም።",
+      "description__review": "REVIEW",
+      "returnHome": "ወደ መነሻ ይመለሱ",
+      "returnHome__review": "REVIEW"
+    }
+  },
+  "about": {
+    "sectionAriaLabel": "ስለ ቡና ሪጅ የቡና ላኪ",
+    "sectionAriaLabel__review": "REVIEW",
+    "intro": {
+      "eyebrow": "ስለ እኛ",
+      "eyebrow__review": "REVIEW",
+      "heading": "ከኢትዮጵያ ደጋማ አካባቢዎች እስከ እርስዎ መቆያ ድረስ፡ ዱካው የሚታወቅ፣ የተመረመረ፣ በሰዓቱ የሚደርስ።",
+      "heading__review": "REVIEW",
+      "scrollPrompt": "ለማሰስ ወደ ታች ያንሸራትቱ",
+      "scrollPrompt__review": "REVIEW"
+    },
+    "cards": [
+      {
+        "_review": "REVIEW",
+        "eyebrow": "ማን ነን",
+        "title": "በኢትዮጵያ ቡና ውስጥ ሥር የሰደደ",
+        "text": "በኢትዮጵያ ምርጥ የቡና አብቃይ አካባቢዎች የሚገኙ አጋር እርሻዎችና የማጠቢያ ጣቢያዎች።",
+        "alt": "በኢትዮጵያ ደጋማ አካባቢዎች ከፍ ያሉ የቡና ማድረቂያ አልጋዎች"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "የምንሰራው",
+        "title": "ጥሬ ቡና፣ በእያንዳንዱ ሎት",
+        "text": "የታጠበ እና ያልታጠበ አረቢካ፣ ከሙሉ መለኪያዎች ጋር በተናጠል ሎት የሚቀርብ።",
+        "alt": "በተናጠል ሎት የተለዩና የተመረመሩ የኢትዮጵያ ጥሬ ቡና ፍሬዎች"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "አሰራራችን",
+        "title": "ከውል በፊት ናሙና",
+        "text": "እያንዳንዱ ሎት በካፒንግ ተመዝኖ ደረጃ ይወጣለታል። መጀመሪያ ናሙናውን ያጸድቃሉ።",
+        "alt": "ከውል በፊት ለማጽደቅ የተዘጋጁ የቡና ናሙና ቆላና የካፒንግ ማንኪያዎች"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "ቃል ኪዳናችን",
+        "title": "ግልጽ፣ የተሰነደ፣ በሰዓቱ",
+        "text": "ቀጥተኛ መልስ፣ የተሟሉ የኤክስፖርት ሰነዶች እና በተባለው ሰዓት የሚላኩ ጭነቶች።",
+        "alt": "ለመርከብ ጭነት የተዘጋጁ 60 ኪሎ ግራም የጆንያ ጥሬ ቡና ጆንያዎች"
+      }
+    ],
+    "navProgressAria": "የክፍል ካርድ ሂደት",
+    "navProgressAria__review": "REVIEW",
+    "jumpToCardLabel": "ወደ ካርድ ይዝለሉ",
+    "jumpToCardLabel__review": "REVIEW",
+    "outro": {
+      "heading": "ቀጣዩን ሎትዎን አብረን እንፈልግ።",
+      "heading__review": "REVIEW",
+      "buttonLabel": "ዋጋ ይጠይቁ",
+      "buttonLabel__review": "REVIEW"
+    }
+  },
+  "services": {
+    "sectionLabel": "የምናቀርበው",
+    "sectionLabel__review": "REVIEW",
+    "previewAriaLabel": "ቀጣይ የአገልግሎት ዝርዝር",
+    "previewAriaLabel__review": "REVIEW",
+    "prevAriaLabel": "ቀዳሚ አገልግሎት",
+    "prevAriaLabel__review": "REVIEW",
+    "nextAriaLabel": "ቀጣይ አገልግሎት",
+    "nextAriaLabel__review": "REVIEW",
+    "progressAriaLabel": "እስከ ቀጣዩ አገልግሎት ድረስ ያለው ጊዜ",
+    "progressAriaLabel__review": "REVIEW",
+    "switchToPrefix": "ቀይር ወደ",
+    "switchToPrefix__review": "REVIEW",
+    "services": [
+      {
+        "_review": "REVIEW",
+        "eyebrow": "አገልግሎት 01",
+        "title": "የጥሬ ቡና ኤክስፖርት",
+        "text": "የታጠበና ያልታጠበ አረቢካ ሎቶች፣ በ60 ኪ.ግ የጆንያ ከረጢቶች የታሸገ፣ FOB።",
+        "buttonLabel": "ዝርዝር ይመልከቱ",
+        "alt": "በ60 ኪ.ግ የጆንያ ከረጢት የታሸጉ የኢትዮጵያ ጥሬ ቡና ሎቶች"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "አገልግሎት 02",
+        "title": "ልዩ ማይክሮ-ሎቶች",
+        "text": "ለልዩ ቡና ቆላፊዎች የቅምሻ መግለጫ ያላቸው ዱካቸው የሚታወቅ አነስተኛ ሎቶች።",
+        "buttonLabel": "ዝርዝር ይመልከቱ",
+        "alt": "ከደጋማ መገኛዎች የመጡ ልዩ የኢትዮጵያ ማይክሮ-ሎቶች"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "አገልግሎት 03",
+        "title": "የተቆላና የተፈጨ አቅርቦት",
+        "text": "ለጅምላ ሽያጭ እና ለግል መለያ (private label) የተቆላና የተፈጨ ቡና።",
+        "buttonLabel": "ዝርዝር ይመልከቱ",
+        "alt": "ለጅምላ ገዢዎች የሚቀርብ የተቆላና የተፈጨ የኢትዮጵያ ቡና"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "አገልግሎት 04",
+        "title": "የግል መለያ እና ማሸጊያ",
+        "text": "የእርስዎ ብራንድ፣ የእኛ ማሸጊያ፡ ብጁ ከረጢቶች፣ የውስጥ መሸፈኛ እና መለያዎች።",
+        "buttonLabel": "ዝርዝር ይመልከቱ",
+        "alt": "ብጁ የቡና ማሸጊያ ከረጢቶች፣ መሸፈኛዎች እና የግል መለያ"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "አገልግሎት 05",
+        "title": "መላክ እና የኤክስፖርት ሰነዶች",
+        "text": "የኮንቴይነር መጫን፣ የኤክስፖርት ሰነዶች እና ክትትል ሁሉም ለእርስዎ ይከናወናሉ።",
+        "buttonLabel": "ዝርዝር ይመልከቱ",
+        "alt": "የቡና ኮንቴይነር መጫን፣ የኤክስፖርት ሰነዶች እና የመላኪያ ክትትል"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "አገልግሎት 06",
+        "title": "ጥራት እና ዱካ መከታተያ",
+        "text": "ሊያረጋግጡት የሚችሉት የቅምሻ ፍተሻ፣ ደረጃ አሰጣጥ እና የሎት መዝገቦች።",
+        "buttonLabel": "ዝርዝር ይመልከቱ",
+        "alt": "የጥሬ ቡና ቅምሻ፣ አካላዊ ደረጃ አሰጣጥ እና የተረጋገጡ የሎት መዝገቦች"
+      }
+    ]
+  }
+}

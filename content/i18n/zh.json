@@ -1,0 +1,2118 @@
+{
+  "_reviewNotice": "REVIEW — 所有翻译文本均已标注 REVIEW，供母语审校人员后续核查。",
+  "meta": {
+    "titleSuffix": "Buna Ridge Coffee Export",
+    "titleSuffix__review": "REVIEW",
+    "siteName": "Buna Ridge Coffee Export",
+    "siteName__review": "REVIEW",
+    "tagline": "埃塞俄比亚高海拔生豆直供全球烘焙商与咖啡进口商。",
+    "tagline__review": "REVIEW",
+    "siteDescription": "Buna Ridge Coffee Export 从亚的斯亚贝巴向全球进口商与烘焙商供应可追溯的水洗与日晒埃塞俄比亚咖啡生豆批次。",
+    "siteDescription__review": "REVIEW",
+    "demoNotice": "演示概念站 — 示例数据",
+    "demoNotice__review": "REVIEW",
+    "address": "埃塞俄比亚亚的斯亚贝巴",
+    "address__review": "REVIEW",
+    "hoursValue": "周一至周五 08:30 - 17:30 EAT · 周六 09:00 - 13:00 EAT",
+    "hoursValue__review": "REVIEW"
+  },
+  "header": {
+    "skipToContent": "跳至正文内容",
+    "skipToContent__review": "REVIEW",
+    "primaryNavLabel": "主导航",
+    "primaryNavLabel__review": "REVIEW",
+    "languageSwitcherLabel": "语言选择",
+    "languageSwitcherLabel__review": "REVIEW",
+    "openMenuLabel": "打开导航菜单",
+    "openMenuLabel__review": "REVIEW",
+    "closeMenuLabel": "关闭导航菜单",
+    "closeMenuLabel__review": "REVIEW",
+    "requestQuoteCta": "索取报价",
+    "requestQuoteCta__review": "REVIEW",
+    "logoAlt": "Buna Ridge Coffee Export — 埃塞俄比亚咖啡出口商标识",
+    "logoAlt__review": "REVIEW",
+    "nav": {
+      "home": "首页",
+      "home__review": "REVIEW",
+      "about": "关于我们",
+      "about__review": "REVIEW",
+      "products": "产品",
+      "products__review": "REVIEW",
+      "origins": "产区",
+      "origins__review": "REVIEW",
+      "trust": "品控合规",
+      "trust__review": "REVIEW",
+      "blog": "产地日志",
+      "blog__review": "REVIEW",
+      "contact": "联系我们",
+      "contact__review": "REVIEW"
+    }
+  },
+  "footer": {
+    "companyColumnTitle": "公司介绍",
+    "companyColumnTitle__review": "REVIEW",
+    "sourcingColumnTitle": "咖啡与物流",
+    "sourcingColumnTitle__review": "REVIEW",
+    "complianceColumnTitle": "品控与条款",
+    "complianceColumnTitle__review": "REVIEW",
+    "contactHeading": "出口业务部",
+    "contactHeading__review": "REVIEW",
+    "languagesHeading": "语言切换",
+    "languagesHeading__review": "REVIEW",
+    "whatsappLabel": "WhatsApp 出口专线",
+    "whatsappLabel__review": "REVIEW",
+    "links": {
+      "home": "首页",
+      "home__review": "REVIEW",
+      "about": "关于 Buna Ridge",
+      "about__review": "REVIEW",
+      "greenCoffee": "咖啡生豆批次",
+      "greenCoffee__review": "REVIEW",
+      "origins": "埃塞俄比亚产区",
+      "origins__review": "REVIEW",
+      "requestQuote": "索取报价",
+      "requestQuote__review": "REVIEW",
+      "sampleRequest": "申请生豆样品",
+      "sampleRequest__review": "REVIEW",
+      "trust": "品控与可追溯性",
+      "trust__review": "REVIEW",
+      "eudr": "EUDR 合规准备",
+      "eudr__review": "REVIEW",
+      "shippingIncoterms": "船运与贸易术语",
+      "shippingIncoterms__review": "REVIEW",
+      "faq": "进口商常见问题",
+      "faq__review": "REVIEW",
+      "blog": "产地日志",
+      "blog__review": "REVIEW",
+      "contact": "联系我们",
+      "contact__review": "REVIEW",
+      "privacy": "隐私政策",
+      "privacy__review": "REVIEW",
+      "terms": "贸易条款",
+      "terms__review": "REVIEW"
+    },
+    "copyright": "Buna Ridge Coffee Export. 保留所有权利。",
+    "copyright__review": "REVIEW"
+  },
+  "common": {
+    "homeLabel": "首页",
+    "homeLabel__review": "REVIEW",
+    "breadcrumbLabel": "面包屑导航",
+    "breadcrumbLabel__review": "REVIEW",
+    "requestQuoteCta": "索取报价",
+    "requestQuoteCta__review": "REVIEW",
+    "requestSampleCta": "订购生豆样品",
+    "requestSampleCta__review": "REVIEW",
+    "backToOrigins": "查看全部产区",
+    "backToOrigins__review": "REVIEW",
+    "backToBlog": "返回产地日志",
+    "backToBlog__review": "REVIEW",
+    "relatedLinksHeading": "探索相关页面",
+    "relatedLinksHeading__review": "REVIEW",
+    "lastUpdatedLabel": "最后更新：",
+    "lastUpdatedLabel__review": "REVIEW",
+    "viewDetails": "查看详情",
+    "viewDetails__review": "REVIEW",
+    "readArticle": "阅读文章",
+    "readArticle__review": "REVIEW",
+    "explorePrefix": "浏览",
+    "explorePrefix__review": "REVIEW",
+    "orderSample": "申请样品",
+    "orderSample__review": "REVIEW",
+    "quoteAction": "询价",
+    "quoteAction__review": "REVIEW",
+    "whatsappDesk": "WhatsApp 业务台",
+    "whatsappDesk__review": "REVIEW",
+    "requiredNotice": "带 * 为必填项",
+    "requiredNotice__review": "REVIEW",
+    "englishNotice": "产地日志文章正文以英文发布，页面导航与产区概览已显示为您选择的语言。",
+    "englishNotice__review": "REVIEW"
+  },
+  "home": {
+    "eyebrow": "埃塞俄比亚咖啡生豆出口",
+    "eyebrow__review": "REVIEW",
+    "title": "埃塞俄比亚咖啡，从庄园到港口全程可追溯。",
+    "title__review": "REVIEW",
+    "subtitle": "来自西达摩、古吉、耶加雪菲等产区的水洗与日晒批次。数日内寄出样品，按约定条款准时发运。",
+    "subtitle__review": "REVIEW",
+    "primaryCta": "索取报价",
+    "primaryCta__review": "REVIEW",
+    "secondaryCta": "申请样品",
+    "secondaryCta__review": "REVIEW",
+    "seeLotsLink": "查看当前批次",
+    "seeLotsLink__review": "REVIEW",
+    "posterAlt": "埃塞俄比亚咖啡生豆采收与出口备货",
+    "posterAlt__review": "REVIEW",
+    "trustStripLabel": "出口资质与贸易保障",
+    "trustStripLabel__review": "REVIEW",
+    "trustItems": {
+      "licensed": "持牌出口商（示例）",
+      "licensed__review": "REVIEW",
+      "traceability": "批次级溯源记录",
+      "traceability__review": "REVIEW",
+      "samples": "签约前先寄样品",
+      "samples__review": "REVIEW",
+      "fobTerms": "FOB 贸易条款",
+      "fobTerms__review": "REVIEW",
+      "exportDocs": "含全套出口单证",
+      "exportDocs__review": "REVIEW",
+      "multiLanguage": "支持 5 种语言",
+      "multiLanguage__review": "REVIEW"
+    },
+    "stackingAbout": {
+      "sectionAriaLabel": "关于 Buna Ridge Coffee Export",
+      "sectionAriaLabel__review": "REVIEW",
+      "scrollPrompt": "向下滚动浏览",
+      "scrollPrompt__review": "REVIEW",
+      "navProgressAria": "卡片导航进度",
+      "navProgressAria__review": "REVIEW",
+      "jumpToCardLabel": "跳转至卡片",
+      "jumpToCardLabel__review": "REVIEW",
+      "intro": {
+        "eyebrow": "关于我们",
+        "eyebrow__review": "REVIEW",
+        "heading": "从埃塞俄比亚高地直达您的烘焙工坊：可追溯、经检测、准时交付。",
+        "heading__review": "REVIEW"
+      },
+      "cards": [
+        {
+          "_review": "REVIEW",
+          "eyebrow": "我们是谁",
+          "title": "深耕埃塞俄比亚产区",
+          "text": "我们与埃塞俄比亚主要咖啡产区的合作农场与水洗站直接协作，为全球进口商和烘焙商提供稳定货源。",
+          "alt": "展现埃塞俄比亚咖啡高海拔产区的地形等高线图"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "主营业务",
+          "title": "按批次供应优质生豆",
+          "text": "严选西达摩、古吉、耶加雪菲、吉玛与利姆的水洗及日晒阿拉比卡，按独立批次出货并附完整规格表。",
+          "alt": "呈现埃塞俄比亚生豆分批次规格管理的结构化网格图"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "合作流程",
+          "title": "先验样，后签约",
+          "text": "每个批次在报价前均完成杯测与物理分级。由您先确认样品风味，再敲定合同条款与船期。",
+          "alt": "展示船前杯测与品质分级的同心圆评估示意图"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "服务承诺",
+          "title": "透明、准时、单证齐全",
+          "text": "信息坦诚、库存真实、出口文件完备，确保您的货柜按约定周期安全抵达。",
+          "alt": "体现埃塞俄比亚标准集装箱单证发运的几何线条图"
+        }
+      ],
+      "outro": {
+        "heading": "让我们为您采购下一批优质生豆。",
+        "heading__review": "REVIEW",
+        "buttonLabel": "索取报价",
+        "buttonLabel__review": "REVIEW"
+      }
+    },
+    "servicesSlider": {
+      "sectionLabel": "供应服务",
+      "sectionLabel__review": "REVIEW",
+      "previewAriaLabel": "核心服务预览",
+      "previewAriaLabel__review": "REVIEW",
+      "prevAriaLabel": "上一项服务",
+      "prevAriaLabel__review": "REVIEW",
+      "nextAriaLabel": "下一项服务",
+      "nextAriaLabel__review": "REVIEW",
+      "switchToPrefix": "切换至",
+      "switchToPrefix__review": "REVIEW",
+      "services": [
+        {
+          "_review": "REVIEW",
+          "eyebrow": "服务 01",
+          "title": "咖啡生豆出口",
+          "text": "水洗与日晒阿拉比卡批次，60 公斤食品级麻袋包装，FOB 报价。",
+          "buttonLabel": "查看详情",
+          "alt": "60公斤麻袋包装的埃塞俄比亚水洗与日晒咖啡生豆"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "服务 02",
+          "title": "精品微批次",
+          "text": "面向精品烘焙商的独立可追溯微批次，附详细杯测风味记录。",
+          "buttonLabel": "查看详情",
+          "alt": "来自埃塞俄比亚高地水洗站的可追溯精品微批次咖啡"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "服务 03",
+          "title": "熟豆与研磨咖啡批发",
+          "text": "为酒店餐饮、批发商及自有品牌提供原产地烘焙与代工包装。",
+          "buttonLabel": "查看详情",
+          "alt": "面向批发渠道的埃塞俄比亚原产地烘焙咖啡"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "服务 04",
+          "title": "包装与国际海运",
+          "text": "防潮内袋包装、全套出口清关单证及吉布提港装柜全程统筹。",
+          "buttonLabel": "查看详情",
+          "alt": "咖啡出口包装、船运文件准备及集装箱装运作业"
+        },
+        {
+          "_review": "REVIEW",
+          "eyebrow": "服务 05",
+          "title": "品控与溯源管理",
+          "text": "标准化杯测评分、目数筛选与可核验的批次流转档案。",
+          "buttonLabel": "查看详情",
+          "alt": "生豆实验室杯测、缺陷筛选与可核验批次记录"
+        }
+      ]
+    },
+    "processHeadingBand": {
+      "eyebrow": "出口流程",
+      "eyebrow__review": "REVIEW",
+      "heading": "每一袋咖啡，从庄园到港口全程跟进。",
+      "heading__review": "REVIEW",
+      "subtitle": "采购、分级、包装与海运，每一步都有完整单证记录。",
+      "subtitle__review": "REVIEW"
+    },
+    "videoBand": {
+      "ariaLabel": "从高原产地直达港口",
+      "ariaLabel__review": "REVIEW",
+      "posterAlt": "埃塞俄比亚咖啡加工及通往港口物流通道",
+      "posterAlt__review": "REVIEW",
+      "headline": "从高地直达您的港口。",
+      "headline__review": "REVIEW",
+      "ctaLabel": "了解采购流程",
+      "ctaLabel__review": "REVIEW"
+    },
+    "originsExplorer": {
+      "eyebrow": "核心产区",
+      "eyebrow__review": "REVIEW",
+      "heading": "我们供应的埃塞俄比亚产区",
+      "heading__review": "REVIEW",
+      "allProfilesLink": "查看全部产区档案",
+      "allProfilesLink__review": "REVIEW",
+      "viewOriginCta": "查看产区",
+      "viewOriginCta__review": "REVIEW",
+      "prevOriginAria": "上一个产区",
+      "prevOriginAria__review": "REVIEW",
+      "nextOriginAria": "下一个产区",
+      "nextOriginAria__review": "REVIEW",
+      "ringAriaLabel": "埃塞俄比亚咖啡产区 3D 旋转环",
+      "ringAriaLabel__review": "REVIEW",
+      "mapAriaLabel": "埃塞俄比亚咖啡产区地图",
+      "mapAriaLabel__review": "REVIEW",
+      "focusOriginPrefix": "切换至",
+      "focusOriginPrefix__review": "REVIEW",
+      "pauseRotationAria": "暂停旋转",
+      "pauseRotationAria__review": "REVIEW",
+      "playRotationAria": "继续旋转",
+      "playRotationAria__review": "REVIEW",
+      "dragHint": "拖动、点击地图标注或使用方向键旋转",
+      "dragHint__review": "REVIEW",
+      "regionNames": {
+        "_review": "REVIEW",
+        "sidamo": "西达摩",
+        "guji": "古吉",
+        "yirgacheffe": "耶加雪菲",
+        "jimma": "吉玛",
+        "limu": "利姆",
+        "harrar": "哈拉尔",
+        "kaffa": "卡法",
+        "nekemte": "内凯姆特"
+      }
+    },
+    "currentLots": {
+      "eyebrow": "现货与期货供应",
+      "eyebrow__review": "REVIEW",
+      "heading": "当前在售批次",
+      "heading__review": "REVIEW",
+      "sampleNotice": "以下为演示示例数据。",
+      "sampleNotice__review": "REVIEW",
+      "originLabel": "产区",
+      "originLabel__review": "REVIEW",
+      "allOriginsOption": "全部产区",
+      "allOriginsOption__review": "REVIEW",
+      "processLabel": "处理法",
+      "processLabel__review": "REVIEW",
+      "filterGroupAria": "按处理法筛选批次",
+      "filterGroupAria__review": "REVIEW",
+      "processAll": "全部处理法",
+      "processAll__review": "REVIEW",
+      "processWashed": "水洗",
+      "processWashed__review": "REVIEW",
+      "processNatural": "日晒",
+      "processNatural__review": "REVIEW",
+      "resetFilters": "重置筛选",
+      "resetFilters__review": "REVIEW",
+      "emptyState": "暂无符合当前产区与处理法条件的示例批次。",
+      "emptyState__review": "REVIEW",
+      "showAllLots": "显示全部批次",
+      "showAllLots__review": "REVIEW",
+      "moqDefault": "1 x 20尺标准柜（约 19.2 吨，320 袋 x 60 公斤）",
+      "moqDefault__review": "REVIEW",
+      "columns": {
+        "origin": "产区",
+        "origin__review": "REVIEW",
+        "process": "处理法",
+        "process__review": "REVIEW",
+        "grade": "等级",
+        "grade__review": "REVIEW",
+        "cropYear": "产季",
+        "cropYear__review": "REVIEW",
+        "cupScore": "杯测分",
+        "cupScore__review": "REVIEW",
+        "moq": "起订量",
+        "moq__review": "REVIEW",
+        "status": "库存状态",
+        "status__review": "REVIEW",
+        "actions": "操作",
+        "actions__review": "REVIEW"
+      },
+      "statusLabels": {
+        "available": "现货可订",
+        "available__review": "REVIEW",
+        "limited": "余量有限",
+        "limited__review": "REVIEW",
+        "sold_out": "已售罄",
+        "sold_out__review": "REVIEW"
+      },
+      "processLabels": {
+        "Washed": "水洗",
+        "Washed__review": "REVIEW",
+        "Natural": "日晒",
+        "Natural__review": "REVIEW"
+      },
+      "requestSample": "申请样品",
+      "requestSample__review": "REVIEW",
+      "getQuote": "获取报价",
+      "getQuote__review": "REVIEW"
+    },
+    "processSection": {
+      "eyebrow": "出口流程",
+      "eyebrow__review": "REVIEW",
+      "heading": "订单采购流程",
+      "heading__review": "REVIEW",
+      "intro": "以下为参考周期，实际排期视采收季进度、干处理厂排班及吉布提港舱位情况而定。",
+      "intro__review": "REVIEW",
+      "steps": [
+        {
+          "_review": "REVIEW",
+          "number": "01",
+          "title": "提交需求",
+          "description": "告知目标产区、处理方式、生豆等级、货柜数量及目的港。",
+          "timing": "第 1 天（参考）"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "02",
+          "title": "寄送样品",
+          "description": "亚的斯亚贝巴杯测室通过国际快递发出 300 克真空包装生豆样品。",
+          "timing": "第 2 - 5 天（参考）"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "03",
+          "title": "杯测确认",
+          "description": "贵司完成烘培杯测后确认批次配额，我们随即安排干厂精加工。",
+          "timing": "第 6 - 10 天（参考）"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "04",
+          "title": "签约条款",
+          "description": "双方确认单价、FOB 吉布提或 CIF 条款、袋型规格及付款方式。",
+          "timing": "第 11 - 14 天（参考）"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "05",
+          "title": "精磨与单证",
+          "description": "完成去壳色选、60 公斤分装以及植物检疫、原产地证等出口报关。",
+          "timing": "第 3 - 4 周（参考）"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "06",
+          "title": "装船追踪",
+          "description": "货物于吉布提港装船离港，第一时间寄出正本提单与物流动态。",
+          "timing": "第 5 周起海运（参考）"
+        }
+      ]
+    },
+    "trustCompliance": {
+      "eyebrow": "品控与单证",
+      "eyebrow__review": "REVIEW",
+      "heading": "合规文件与质量保障",
+      "heading__review": "REVIEW",
+      "intro": "以下为展示出口清关文件结构的示例模板预览，供贸易流程参考。",
+      "intro__review": "REVIEW",
+      "sampleWatermark": "示例",
+      "sampleWatermark__review": "REVIEW",
+      "eudrEyebrow": "溯源合规准备（示例）",
+      "eudrEyebrow__review": "REVIEW",
+      "eudrHeading": "欧盟零毁林法规 (EUDR) 支持",
+      "eudrHeading__review": "REVIEW",
+      "eudrText": "可应欧洲进口商要求，随批次提供种植地地理坐标及产地追溯记录模板。以上仅为流程示例，具体数据以签订合同时的批次为准。",
+      "eudrText__review": "REVIEW",
+      "eudrCta": "查看地理坐标说明",
+      "eudrCta__review": "REVIEW",
+      "docs": [
+        {
+          "_review": "REVIEW",
+          "title": "出口经营许可",
+          "docCode": "模板-01",
+          "summary": "用于出口资质展示的商业出口商备案文件示例。",
+          "lines": [
+            "出口商名称：Buna Ridge Coffee Export",
+            "出口商品：阿拉比卡咖啡生豆",
+            "状态：示例档案"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "质量检验证书",
+          "docCode": "模板-02",
+          "summary": "随出口报价附带的生豆等级、筛网分布及瑕疵统计摘要。",
+          "lines": [
+            "批次编号：示例批次",
+            "水分检测：已记录",
+            "杯测报告：已附"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "有机认证范围",
+          "docCode": "模板-03",
+          "summary": "适用于合规小农水洗站的批次级有机溯源范围示例。",
+          "lines": [
+            "覆盖范围：合作水洗站",
+            "产季年份：当季新豆",
+            "核验形式：示例副本"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "可持续采购声明",
+          "docCode": "模板-04",
+          "summary": "合作社源头采购与水洗站分批追溯的通用文件格式。",
+          "lines": [
+            "区域：高地小农产区",
+            "追溯方式：独立分批管理",
+            "文件类型：示例"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "加工设施备案",
+          "docCode": "模板-05",
+          "summary": "亚的斯亚贝巴干处理厂及出口仓库备案文件样式。",
+          "lines": [
+            "设施：亚的斯亚贝巴加工厂",
+            "仓储条件：防潮内袋封装",
+            "检验状态：示例预览"
+          ]
+        },
+        {
+          "_review": "REVIEW",
+          "title": "实验室品质报告",
+          "docCode": "模板-06",
+          "summary": "包含杯测分数、水分含量与瑕疵计数的标准实验报告表。",
+          "lines": [
+            "筛网规格：14 - 16 目",
+            "瑕疵计数：已登记",
+            "烘焙测试：示例记录"
+          ]
+        }
+      ]
+    },
+    "marketsSection": {
+      "eyebrow": "核心出口通道",
+      "eyebrow__review": "REVIEW",
+      "heading": "我们服务的全球市场",
+      "heading__review": "REVIEW",
+      "requestQuoteLabel": "索取报价",
+      "requestQuoteLabel__review": "REVIEW",
+      "items": [
+        {
+          "_review": "REVIEW",
+          "queryName": "Germany",
+          "name": "德国",
+          "summary": "可追溯的水洗及日晒精品批次，配备符合欧盟核查需求的地理信息文件。"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Saudi Arabia",
+          "name": "沙特阿拉伯",
+          "summary": "适合传统阿拉伯咖啡与精品烘焙商的哈拉尔、西达摩和吉玛稳定大宗货源。"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "China",
+          "name": "中国",
+          "summary": "果香浓郁的古吉与耶加雪菲生豆，标配防潮内袋保障远洋海运风味稳定。"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "UAE",
+          "name": "阿联酋",
+          "summary": "经红海直航杰贝阿里港，服务中东区域分销商及精品独立烘焙品牌。"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "USA",
+          "name": "美国",
+          "summary": "G1 与 G2 级整柜供应，支持 FOB 吉布提或 CIF 美国主要目的港报价。"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Belgium",
+          "name": "比利时",
+          "summary": "直达安特卫普港，高效配合欧洲大型进口商与集货分拨中心。"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "Japan",
+          "name": "日本",
+          "summary": "严格筛目分级、低瑕疵率的高海拔水洗与日晒生豆，适配精细手冲烘焙。"
+        },
+        {
+          "_review": "REVIEW",
+          "queryName": "South Korea",
+          "name": "韩国",
+          "summary": "花香清透的水洗耶加雪菲与甜感突出的日晒古吉，服务连锁及精品咖啡馆。"
+        }
+      ]
+    },
+    "buyerFaq": {
+      "eyebrow": "采购指南",
+      "eyebrow__review": "REVIEW",
+      "heading": "买家常见问题",
+      "heading__review": "REVIEW"
+    },
+    "insights": {
+      "eyebrow": "产地日志",
+      "eyebrow__review": "REVIEW",
+      "heading": "咖啡生豆采购观察",
+      "heading__review": "REVIEW",
+      "allArticlesLink": "查看全部文章",
+      "allArticlesLink__review": "REVIEW",
+      "readArticle": "阅读全文",
+      "readArticle__review": "REVIEW"
+    },
+    "contactSection": {
+      "eyebrow": "直连出口业务部",
+      "eyebrow__review": "REVIEW",
+      "heading": "告诉我们您的采购需求。",
+      "heading__review": "REVIEW",
+      "intro": "请告知意向产区、货柜数量及装船窗口。亚的斯亚贝巴团队将及时回复报价清单及寄样方案。",
+      "intro__review": "REVIEW",
+      "officeLabel": "办公地址",
+      "officeLabel__review": "REVIEW",
+      "telephoneLabel": "联系电话",
+      "telephoneLabel__review": "REVIEW",
+      "emailLabel": "业务邮箱",
+      "emailLabel__review": "REVIEW",
+      "whatsappCta": "WhatsApp 在线咨询",
+      "whatsappCta__review": "REVIEW"
+    }
+  },
+  "forms": {
+    "rfq": {
+      "heading": "出口报价单请求 (RFQ)",
+      "heading__review": "REVIEW",
+      "stepPrefix": "步骤",
+      "stepPrefix__review": "REVIEW",
+      "stepOf": "/ 共 3 步",
+      "stepOf__review": "REVIEW",
+      "steps": ["1. 联系信息", "2. 采购需求", "3. 补充说明"],
+      "steps__review": "REVIEW",
+      "nameLabel": "您的姓名 *",
+      "nameLabel__review": "REVIEW",
+      "companyLabel": "公司 / 烘焙商名称 *",
+      "companyLabel__review": "REVIEW",
+      "emailLabel": "工作邮箱 *",
+      "emailLabel__review": "REVIEW",
+      "phoneLabel": "电话 / WhatsApp（选填）",
+      "phoneLabel__review": "REVIEW",
+      "countryLabel": "目的国家 / 地区 *",
+      "countryLabel__review": "REVIEW",
+      "originLabel": "目标产区 *",
+      "originLabel__review": "REVIEW",
+      "mixedOriginOption": "拼柜 / 多产区组合",
+      "mixedOriginOption__review": "REVIEW",
+      "processLabel": "处理法偏好 *",
+      "processLabel__review": "REVIEW",
+      "processOptions": {
+        "washed": "水洗",
+        "washed__review": "REVIEW",
+        "natural": "日晒",
+        "natural__review": "REVIEW",
+        "both": "水洗与日晒兼需",
+        "both__review": "REVIEW",
+        "roasted": "原产地熟豆批发",
+        "roasted__review": "REVIEW"
+      },
+      "volumeLabel": "预计采购量 *",
+      "volumeLabel__review": "REVIEW",
+      "volumeOptions": {
+        "oneContainer": "1 x 20尺标准柜（约 19.2 吨）",
+        "oneContainer__review": "REVIEW",
+        "twoToFive": "2 - 5 x 20尺标准柜",
+        "twoToFive__review": "REVIEW",
+        "sixPlus": "6 柜及以上 / 年度远期计划",
+        "sixPlus__review": "REVIEW",
+        "sampleFirst": "需先寄样评估",
+        "sampleFirst__review": "REVIEW"
+      },
+      "shipmentLabel": "目标装船周期 *",
+      "shipmentLabel__review": "REVIEW",
+      "shipmentOptions": {
+        "spot": "即期 / 现货报价",
+        "spot__review": "REVIEW",
+        "next30_60": "未来 30 - 60 天",
+        "next30_60__review": "REVIEW",
+        "q1_q2": "新产季货源 (Q1 - Q2)",
+        "q1_q2__review": "REVIEW",
+        "q3_q4": "远期排期 (Q3 - Q4)",
+        "q3_q4__review": "REVIEW"
+      },
+      "messageLabel": "具体等级、贸易术语或备注（选填）",
+      "messageLabel__review": "REVIEW",
+      "messagePlaceholder": "期望等级、筛目、FOB 吉布提或 CIF 目的港、是否需 GrainPro 内袋等...",
+      "messagePlaceholder__review": "REVIEW",
+      "consentLabel": "我同意 Buna Ridge Coffee Export 保存并使用上述联系信息，以回复本次报价咨询。",
+      "consentLabel__review": "REVIEW",
+      "backBtn": "上一步",
+      "backBtn__review": "REVIEW",
+      "continueBtn": "下一步",
+      "continueBtn__review": "REVIEW",
+      "submitBtn": "提交报价请求",
+      "submitBtn__review": "REVIEW",
+      "submittingBtn": "正在发送...",
+      "submittingBtn__review": "REVIEW",
+      "submittedHeading": "已收到您的询价",
+      "submittedHeading__review": "REVIEW",
+      "submittedPrefix": "感谢您，",
+      "submittedPrefix__review": "REVIEW",
+      "submittedMiddle": "关于",
+      "submittedMiddle__review": "REVIEW",
+      "submittedSuffix": "的询价请求已发送至我们亚的斯亚贝巴出口团队。",
+      "submittedSuffix__review": "REVIEW",
+      "submitAnotherBtn": "继续提交新询价",
+      "submitAnotherBtn__review": "REVIEW",
+      "errors": {
+        "name": "请输入您的真实姓名。",
+        "name__review": "REVIEW",
+        "company": "请输入您的公司或烘焙品牌名称。",
+        "company__review": "REVIEW",
+        "email": "请输入有效的企业电子邮箱。",
+        "email__review": "REVIEW",
+        "country": "请填写目的国家或地区。",
+        "country__review": "REVIEW",
+        "origin": "请选择目标产区。",
+        "origin__review": "REVIEW",
+        "process": "请选择处理法。",
+        "process__review": "REVIEW",
+        "volume": "请选择预计采购规模。",
+        "volume__review": "REVIEW",
+        "targetShipment": "请选择目标船期。",
+        "targetShipment__review": "REVIEW",
+        "message": "备注内容请控制在 2,000 字以内。",
+        "message__review": "REVIEW",
+        "consent": "请勾选同意条款以便出口团队与您联系。",
+        "consent__review": "REVIEW",
+        "submitFailed": "提交失败，请检查所填内容。",
+        "submitFailed__review": "REVIEW",
+        "networkError": "网络提交异常，请重试或通过 WhatsApp 联系我们。",
+        "networkError__review": "REVIEW"
+      }
+    },
+    "sample": {
+      "heading": "咖啡生豆样品申请",
+      "heading__review": "REVIEW",
+      "subtitle": "由亚的斯亚贝巴实验室寄出 250 克至 1 公斤真空评估样品。",
+      "subtitle__review": "REVIEW",
+      "lotLabel": "选择批次或埃塞俄比亚产区 *",
+      "lotLabel__review": "REVIEW",
+      "freshOfferSuffix": "当季报价样品",
+      "freshOfferSuffix__review": "REVIEW",
+      "multipleLotsLabel": "多个批次 / 混合样品包（请在下方注明）",
+      "multipleLotsLabel__review": "REVIEW",
+      "quantityLabel": "样品克重（250g - 1kg）*",
+      "quantityLabel__review": "REVIEW",
+      "quantities": [
+        { "_review": "REVIEW", "value": "250g", "label": "250 克（小型样豆烘焙机）" },
+        { "_review": "REVIEW", "value": "300g", "label": "300 克（标准真空袋）" },
+        { "_review": "REVIEW", "value": "500g", "label": "500 克（多轮杯测及曲线测试）" },
+        { "_review": "REVIEW", "value": "1kg", "label": "1 公斤（滚筒小样机试烘）" }
+      ],
+      "courierLabel": "首选国际快递 *",
+      "courierLabel__review": "REVIEW",
+      "couriers": [
+        "DHL Express（埃塞出口部代发）",
+        "FedEx International Priority",
+        "使用买家自有 DHL / FedEx 账号"
+      ],
+      "couriers__review": "REVIEW",
+      "nameLabel": "收件人姓名 *",
+      "nameLabel__review": "REVIEW",
+      "companyLabel": "公司 / 烘焙商 *",
+      "companyLabel__review": "REVIEW",
+      "emailLabel": "工作邮箱 *",
+      "emailLabel__review": "REVIEW",
+      "phoneLabel": "电话 / WhatsApp（选填）",
+      "phoneLabel__review": "REVIEW",
+      "countryLabel": "目的国家（选填）",
+      "countryLabel__review": "REVIEW",
+      "addressLabel": "详细快递收件地址与联系方式 *",
+      "addressLabel__review": "REVIEW",
+      "addressPlaceholder": "请填写街道地址、邮编、城市、国家及清关联系电话",
+      "addressPlaceholder__review": "REVIEW",
+      "notesLabel": "快递账号或加寄产区说明（选填）",
+      "notesLabel__review": "REVIEW",
+      "notesPlaceholder": "选填 DHL/FedEx 到付账号或其他需合并寄送的批次",
+      "notesPlaceholder__review": "REVIEW",
+      "consentLabel": "我确认上述信息用于商业品控评估，并同意 Buna Ridge Coffee Export 就寄样事宜与我联系。",
+      "consentLabel__review": "REVIEW",
+      "submitBtn": "提交寄样申请",
+      "submitBtn__review": "REVIEW",
+      "submittingBtn": "正在提交...",
+      "submittingBtn__review": "REVIEW",
+      "submittedHeading": "样品申请已登记",
+      "submittedHeading__review": "REVIEW",
+      "submittedPrefix": "感谢您，",
+      "submittedPrefix__review": "REVIEW",
+      "submittedMiddle": "申请的",
+      "submittedMiddle__review": "REVIEW",
+      "submittedVia": "（渠道：",
+      "submittedVia__review": "REVIEW",
+      "submittedSuffix": "）已分配至杯测实验室安排制样。",
+      "submittedSuffix__review": "REVIEW",
+      "submitAnotherBtn": "继续申请其他样品",
+      "submitAnotherBtn__review": "REVIEW",
+      "errors": {
+        "lot": "请选择需要评估的批次或产区。",
+        "lot__review": "REVIEW",
+        "quantity": "请选择 250g 至 1kg 之间的样品规格。",
+        "quantity__review": "REVIEW",
+        "courier": "请选择快递方式。",
+        "courier__review": "REVIEW",
+        "name": "请输入收件人姓名。",
+        "name__review": "REVIEW",
+        "company": "请输入公司或烘焙工坊名称。",
+        "company__review": "REVIEW",
+        "email": "请输入有效的工作邮箱。",
+        "email__review": "REVIEW",
+        "address": "请填写完整的快递收件地址。",
+        "address__review": "REVIEW",
+        "consent": "请确认寄样沟通授权。",
+        "consent__review": "REVIEW",
+        "submitFailed": "申请提交失败，请核对填写内容。",
+        "submitFailed__review": "REVIEW",
+        "networkError": "网络请求失败，请稍后重试或通过 WhatsApp 联系。",
+        "networkError__review": "REVIEW"
+      }
+    }
+  },
+  "origins": {
+    "specLabels": {
+      "specColumn": "技术指标",
+      "specColumn__review": "REVIEW",
+      "valueColumn": "标准出口规格",
+      "valueColumn__review": "REVIEW",
+      "altitude": "种植海拔",
+      "altitude__review": "REVIEW",
+      "process": "处理方式",
+      "process__review": "REVIEW",
+      "typicalGrade": "常见等级",
+      "typicalGrade__review": "REVIEW",
+      "screenSize": "筛网目数",
+      "screenSize__review": "REVIEW",
+      "moisture": "水分含量",
+      "moisture__review": "REVIEW",
+      "harvestSeason": "采收季节",
+      "harvestSeason__review": "REVIEW",
+      "packaging": "出口包装",
+      "packaging__review": "REVIEW"
+    },
+    "items": {
+      "sidamo": {
+        "_review": "REVIEW",
+        "name": "西达摩 (Sidamo)",
+        "region": "南部高原西达玛大区",
+        "oneLineFlavor": "成熟浆果、辛香可可与明亮柠檬酸质。",
+        "altitude": "1,750 - 2,200 米",
+        "process": "水洗 & 日晒",
+        "lastUpdatedLabel": "2026年12月1日",
+        "summary": "生长于埃塞俄比亚南部肥沃火山土带，西达摩咖啡兼顾醇厚甜感与活泼浆果风味，适合手冲与意式拼配。来自本萨、达勒等微产区的咖啡分站加工，确保豆径均匀与杯感纯净。",
+        "specs": {
+          "altitude": "1,750 - 2,200 米",
+          "process": "水洗 & 日晒",
+          "typicalGrade": "G1、G2（水洗）；G1、G3、G4（日晒）",
+          "screenSize": "14 - 16 目",
+          "moisture": "10.5% - 11.5%",
+          "harvestSeason": "11月 - 次年1月",
+          "packaging": "60公斤麻袋配 GrainPro 或 Ecotact 内袋"
+        },
+        "flavorNotes": ["黑莓果酱", "甜柠檬", "牛奶巧克力", "蔗糖甜感", "红茶尾韵"],
+        "faqs": [
+          {
+            "question": "西达摩哪些子产区出产最高分的水洗批次？",
+            "answer": "本萨 (Bensa) 与博纳祖里亚 (Bona Zuria) 海拔超过两千米的站点因昼夜温差显著，稳定产出花香与柑橘调突出的 G1 水洗批次。"
+          },
+          {
+            "question": "西达摩日晒是否同时提供 G1 精品与 G4 商业级？",
+            "answer": "是的。我们既供应手选 G1 日晒精品豆，也提供高性价比、清洁度稳定的 G4 商用拼配批次。"
+          },
+          {
+            "question": "新产季首批西达摩货柜何时可从吉布提离港？",
+            "answer": "早批水洗批次于一月下旬完成干厂精磨，通常二月起即可安排首批 FOB 装运。"
+          }
+        ]
+      },
+      "guji": {
+        "_review": "REVIEW",
+        "name": "古吉 (Guji)",
+        "region": "奥罗米亚州古吉地区",
+        "oneLineFlavor": "核果桃香、茉莉花韵与糖浆感佛手柑。",
+        "altitude": "1,900 - 2,280 米",
+        "process": "水洗、日晒 & 厌氧",
+        "lastUpdatedLabel": "2026年12月1日",
+        "summary": "古吉毗邻西达摩与耶加雪菲，拥有浓密原始森林荫蔽、红壤土质与晚熟原生豆种。罕贝拉、乌拉嘎和夏奇索批次以白桃、花香与绵长甜感著称。",
+        "specs": {
+          "altitude": "1,900 - 2,280 米",
+          "process": "水洗、日晒与特殊发酵",
+          "typicalGrade": "G1、G2",
+          "screenSize": "14 - 16 目",
+          "moisture": "10.4% - 11.3%",
+          "harvestSeason": "11月 - 次年2月",
+          "packaging": "60公斤防潮内袋麻袋（微批次可选30公斤真空纸箱）"
+        },
+        "flavorNotes": ["白桃", "茉莉花", "佛手柑", "蜂巢甜感", "小橘子"],
+        "faqs": [
+          {
+            "question": "古吉日晒整果在高架床上通常晾晒多久？",
+            "answer": "在罕贝拉与乌拉嘎海拔两千米以上地区，红果在高架网床上人工定时翻晒约 18 至 24 天以保持风味洁净。"
+          },
+          {
+            "question": "能否预订单一水洗站的古吉微批次？",
+            "answer": "可以。我们支持将夏奇索或科查合作站的当日微批次拼装在 20 尺货柜中发运。"
+          },
+          {
+            "question": "水洗与日晒古吉的风味差异是什么？",
+            "answer": "水洗古吉凸显茉莉花茶与清脆核果，日晒古吉则呈现饱满芒果、草莓干与浓郁可可感。"
+          }
+        ]
+      },
+      "yirgacheffe": {
+        "_review": "REVIEW",
+        "name": "耶加雪菲 (Yirgacheffe)",
+        "region": "南部盖德奥地区",
+        "oneLineFlavor": "白花幽香、伯爵茶感与清新黄柠檬。",
+        "altitude": "1,850 - 2,220 米",
+        "process": "水洗 & 日晒",
+        "lastUpdatedLabel": "2026年12月1日",
+        "summary": "耶加雪菲是埃塞俄比亚标志性的水洗精品产区，以优雅茉莉花香和清澈茶感享誉全球。产自盖德布与科契尔荫栽产区的每一批豆子出口前均经严格比重分选。",
+        "specs": {
+          "altitude": "1,850 - 2,220 米",
+          "process": "水洗 & 日晒",
+          "typicalGrade": "G1、G2",
+          "screenSize": "14 - 15 目",
+          "moisture": "10.5% - 11.4%",
+          "harvestSeason": "10月 - 次年1月",
+          "packaging": "60公斤麻袋配防潮内袋"
+        },
+        "flavorNotes": ["茉莉花", "佛手柑", "迈耶柠檬", "杏桃", "乌龙茶"],
+        "faqs": [
+          {
+            "question": "为何耶加雪菲豆粒通常略小于利姆或吉玛？",
+            "answer": "盖德奥高海拔荫栽的原生种成长缓慢，果实紧实，筛目多为 14-15 目且香气极为集中。"
+          },
+          {
+            "question": "是否可单独指定科契尔 (Kochere) 或盖德布 (Gedeb)？",
+            "answer": "可以。在现货或期货订单中，我们会在样品与提单上明确标注具体子产区及水洗站。"
+          },
+          {
+            "question": "发货前是否测试耶加雪菲的水活度？",
+            "answer": "所有 G1 批次在防潮封袋前均检测含水率（低于 11.5%）与水活度，保障海运后香气依旧鲜活。"
+          }
+        ]
+      },
+      "jimma": {
+        "_review": "REVIEW",
+        "name": "吉玛 (Jimma)",
+        "region": "西南部吉玛地区",
+        "oneLineFlavor": "烤杏仁、黑巧克力与柔和无花果干。",
+        "altitude": "1,500 - 1,950 米",
+        "process": "日晒 & 水洗",
+        "lastUpdatedLabel": "2026年12月1日",
+        "summary": "吉玛是埃塞俄比亚最大的西部森林咖啡产带，以稳定大宗货源和醇厚体脂感著称。格拉与戈马的日晒豆呈低酸黑巧调性，深受意式拼配市场青睐。",
+        "specs": {
+          "altitude": "1,500 - 1,950 米",
+          "process": "日晒（主流）& 水洗",
+          "typicalGrade": "G4、G5（日晒）；G2（水洗）",
+          "screenSize": "14 - 17 目",
+          "moisture": "10.8% - 11.8%",
+          "harvestSeason": "10月 - 12月",
+          "packaging": "60公斤标准麻袋（可选配防潮内袋）"
+        },
+        "flavorNotes": ["黑巧克力", "烤杏仁", "无花果干", "焦糖", "柔和香料"],
+        "faqs": [
+          {
+            "question": "为什么商业烘焙商常选择吉玛 G4 和 G5？",
+            "answer": "吉玛供货量大、醇厚度饱满且 FOB 成本优势明显，非常适合担任拼配底座豆。"
+          },
+          {
+            "question": "吉玛产区也有水洗咖啡吗？",
+            "answer": "有的。戈马与格拉的部分站点的水洗批次具有柔和核果与坚果甜感。"
+          },
+          {
+            "question": "吉玛 G4 出口的瑕疵控制标准是什么？",
+            "answer": "所有 G4 出口批次均在亚的斯亚贝巴加工厂经机器除尘与光学色选处理，去除主要风味瑕疵。"
+          }
+        ]
+      },
+      "limu": {
+        "_review": "REVIEW",
+        "name": "利姆 (Limu)",
+        "region": "奥罗米亚州利姆科萨",
+        "oneLineFlavor": "甜香料、红葡萄与圆润可可平衡感。",
+        "altitude": "1,550 - 1,980 米",
+        "process": "水洗",
+        "lastUpdatedLabel": "2026年12月1日",
+        "summary": "生长于西南半森林生态区，利姆主要采用水洗工艺，呈干净果酸与温和酒韵复杂度，其平衡甜度恰好衔接高酸南部豆与醇厚西部豆。",
+        "specs": {
+          "altitude": "1,550 - 1,980 米",
+          "process": "水洗",
+          "typicalGrade": "G1、G2",
+          "screenSize": "15 - 17 目",
+          "moisture": "10.5% - 11.5%",
+          "harvestSeason": "11月 - 次年1月",
+          "packaging": "60公斤麻袋配 GrainPro 或 Ecotact 内袋"
+        },
+        "flavorNotes": ["红葡萄", "豆蔻香料", "牛奶巧克力", "橙皮", "红糖"],
+        "faqs": [
+          {
+            "question": "为什么利姆绝大多数以水洗工艺出口？",
+            "answer": "利姆科萨高山溪流充沛，十分适合传统水洗发酵，生豆外观一致且口感干净。"
+          },
+          {
+            "question": "利姆 G2 作为单品意式表现如何？",
+            "answer": "由于兼具中高醇厚度与柔和可可果酸，在单品浓缩萃取时均衡度极佳。"
+          },
+          {
+            "question": "利姆可以与耶加雪菲拼装同一个货柜吗？",
+            "answer": "可以，两者加工周期接近，十分方便组合成 20 尺混合柜。"
+          }
+        ]
+      },
+      "harrar": {
+        "_review": "REVIEW",
+        "name": "哈拉尔 (Harrar)",
+        "region": "东部高地哈拉尔盖",
+        "oneLineFlavor": "野生蓝莓、黑可可与温暖豆蔻香。",
+        "altitude": "1,500 - 2,100 米",
+        "process": "日晒",
+        "lastUpdatedLabel": "2026年12月1日",
+        "summary": "哈拉尔生长于埃塞东部干燥山地梯田，拥有古老的日晒制豆传统。修长的长豆与短豆在高原烈日下晒干，凝结出招牌野莓干香与浓稠摩卡口感。",
+        "specs": {
+          "altitude": "1,500 - 2,100 米",
+          "process": "日晒（传统干燥）",
+          "typicalGrade": "G3、G4、G1 精品",
+          "screenSize": "14 - 18 目（长豆 & 短豆）",
+          "moisture": "10.0% - 11.2%",
+          "harvestSeason": "10月 - 次年1月",
+          "packaging": "60公斤麻袋配防潮内袋"
+        },
+        "flavorNotes": ["野生蓝莓", "黑可可", "小豆蔻", "椰枣干", "红酒韵"],
+        "faqs": [
+          {
+            "question": "哈拉尔 Longberry（长豆）与 Shortberry（短豆）有何区别？",
+            "answer": "长豆颗粒修长美观，传统市场认可度高；短豆紧实饱满，果香往往更加凝练。"
+          },
+          {
+            "question": "为何哈拉尔生豆色泽常带有金黄琥珀调？",
+            "answer": "东部干燥气候与充分日照使日晒豆呈现特有的温暖金绿色，区别于水洗豆的蓝绿色。"
+          },
+          {
+            "question": "如何把控日晒哈拉尔的瑕疵率？",
+            "answer": "所有出口批次在出货前均在亚的斯亚贝巴通过比重台、色选机与人工手选桌三道筛选。"
+          }
+        ]
+      },
+      "kaffa": {
+        "_review": "REVIEW",
+        "name": "卡法 (Kaffa)",
+        "region": "西南部卡法生物圈保护区",
+        "oneLineFlavor": "森林野蜜、罗望子与黑李子甜韵。",
+        "altitude": "1,650 - 2,100 米",
+        "process": "日晒 & 水洗",
+        "lastUpdatedLabel": "2026年12月1日",
+        "summary": "卡法被公认为阿拉比卡咖啡的植物学发源地，云雾林荫下保留着丰富的野生及半森林古树种质。邦加与金博合作社精细采摘熟果，风味富有野蜜与黑李层次。",
+        "specs": {
+          "altitude": "1,650 - 2,100 米",
+          "process": "日晒 & 水洗",
+          "typicalGrade": "G1、G2（水洗）；G1、G3（日晒）",
+          "screenSize": "14 - 16 目",
+          "moisture": "10.6% - 11.5%",
+          "harvestSeason": "11月 - 次年1月",
+          "packaging": "60公斤麻袋配 GrainPro 或 Ecotact 内袋"
+        },
+        "flavorNotes": ["森林野蜜", "黑李子", "罗望子", "可可碎", "草本甜香"],
+        "faqs": [
+          {
+            "question": "卡法批次是否采自野生森林咖啡树？",
+            "answer": "主要产自生物圈保护区周边的半森林及小农生态林园，沿袭自然零化肥管理。"
+          },
+          {
+            "question": "欧洲买家采购卡法森林豆可获得哪些溯源文档？",
+            "answer": "我们可按需整理种植组 GPS 多边形坐标与合作社收购清单，配合欧盟尽职调查档案。"
+          },
+          {
+            "question": "哪种烘焙曲线最适合卡法日晒微批次？",
+            "answer": "建议采用中浅至中度发展烘焙，充分放大李子与花蜜甜感并柔化草本尾韵。"
+          }
+        ]
+      },
+      "nekemte": {
+        "_review": "REVIEW",
+        "name": "内凯姆特 (Nekemte)",
+        "region": "西奥罗米亚东沃莱加地区",
+        "oneLineFlavor": "烤榛果、橘皮与干净可可底韵。",
+        "altitude": "1,600 - 2,050 米",
+        "process": "日晒 & 水洗",
+        "lastUpdatedLabel": "2026年12月1日",
+        "summary": "源自埃塞西部沃莱加起伏丘陵，内凯姆特兼顾明亮果味与扎实巧克力架构。豆形大且均匀，兼具柑橘酸香与坚果厚感，适用于手冲及奶咖拼配。",
+        "specs": {
+          "altitude": "1,600 - 2,050 米",
+          "process": "日晒 & 水洗",
+          "typicalGrade": "G1、G3、G4（日晒）；G2（水洗）",
+          "screenSize": "15 - 18 目",
+          "moisture": "10.5% - 11.5%",
+          "harvestSeason": "11月 - 次年2月",
+          "packaging": "60公斤麻袋配可选防潮内袋"
+        },
+        "flavorNotes": ["柑橘皮", "烤榛果", "纯可可", "熟杏果", "糖蜜"],
+        "faqs": [
+          {
+            "question": "日晒内凯姆特与哈拉尔风味有何不同？",
+            "answer": "二者均具备大颗粒长豆优势，但内凯姆特往往体现更爽脆的柑橘与烤榛果感，哈拉尔则偏浓郁野生浆果。"
+          },
+          {
+            "question": "是否有大目数内凯姆特适应铸铁滚筒烘焙？",
+            "answer": "是的。沃莱加产区豆粒常达 15-18 目，在滚筒烘焙机中受热非常均匀。"
+          },
+          {
+            "question": "买家最早何时可申请当季内凯姆特样品？",
+            "answer": "每年一月中旬起，亚的斯亚贝巴杯测室通常陆续备妥新产季报价样豆。"
+          }
+        ]
+      }
+    }
+  },
+  "faqItems": [
+    {
+      "_review": "REVIEW",
+      "topic": "起订量",
+      "question": "咖啡生豆出口的最小起订量是多少？",
+      "answer": "标准出口起订量为 1 个 20 尺干货集装箱，约 19.2 吨（320 袋 x 60 公斤）。同产季窗口内的多个等级或产区可按需求混装在同一柜内。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "样品流程",
+      "question": "报价样品与船前样如何配合执行？",
+      "answer": "签约前我们从亚的斯亚贝巴快递 300 克真空报价样品供烘焙评审；签约批次完成干厂精选装袋后，再从成品货堆抽取封存船前样供最终放行确认。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "付款方式",
+      "question": "出口合同支持哪些结算条件？",
+      "answer": "常用方式包括即期不可撤销信用证 (L/C at sight)、成熟买家适用的付款交单 (CAD)，或合同约定的预付定金加见提单扫描件付清余款。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "贸易术语",
+      "question": "埃塞俄比亚出口支持哪些国际贸易术语？",
+      "answer": "主要按 FOB 吉布提成交，由我方负责内陆运输、出口清关与港口装船；亦可应需求提供运至欧、美、亚洲及中东主要港口的 CIF 报价。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "交付周期",
+      "question": "从确认样品到实际装船通常需要多久？",
+      "answer": "样豆核准与签约后，干厂加工、色选、报关及陆运至吉布提港一般耗时 2 至 4 周，具体取决于产季排产与船公司舱位。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "出口单证",
+      "question": "每票货物随附哪些清关单证？",
+      "answer": "完整文件套包括商业发票、装箱单、海运提单、原产地证、植物检疫证书、重量与品质检验证书以及按需附带的批次溯源表。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "包装规格",
+      "question": "远洋运输采用何种包装保护生豆品质？",
+      "answer": "采用 60 公斤食品级黄麻袋，并可选配 GrainPro 或 Ecotact 高阻隔防潮内袋锁定水分与香气；精品微批次亦支持 30 公斤真空纸箱。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "品质争议",
+      "question": "若到港后出现重量或品质差异如何处理？",
+      "answer": "所有货柜均凭核准船前样及第三方港口公证称重出运。若到港存在异常，买方须于卸货后 14 天内凭港口检验报告及留样联系我方协商解决。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "拼柜方案",
+      "question": "能否在一个 20 尺柜中混装不同产区或等级？",
+      "answer": "可以。客户常在单柜中组合 2 至 4 个批次，只要磨厂交期吻合，各批次均独立刷唛、分装并在装箱单上逐一列明。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "产季日历",
+      "question": "新产季埃塞俄比亚咖啡何时开放预订？",
+      "answer": "主采收期为每年 10 月至次年 1 月。首批水洗新豆样品通常 1 月发出，日晒批次于 2 月跟进，主发运期延续至 8 月。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "样品克重",
+      "question": "申请测评样品可选择哪些规格重量？",
+      "answer": "单批次样品可在 250 克至 1 公斤之间选择以匹配不同样豆烘焙机，国际快递从亚的斯亚贝巴出发通常 3 至 5 个工作日送达。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "水分指标",
+      "question": "出口生豆装袋前的目标含水率是多少？",
+      "answer": "全部出口批次经过精磨与静置，实验室校准含水率严格控制在 10.5% 至 11.5% 之间后方才封装。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "EUDR 数据",
+      "question": "针对欧盟买家能提供哪些溯源与坐标文件？",
+      "answer": "对于已完成站点测绘的批次，我们可按需整理交付记录及 WGS84 地理坐标或多边形参考文件，协助进口商建档。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "熟豆供应",
+      "question": "除生豆外，是否也供应埃塞原产地烘焙熟豆？",
+      "answer": "是的。面向酒店及自有品牌客户，我们按协议最低批次量提供定制烘焙、单向排气阀袋包装及空海运发货。"
+    },
+    {
+      "_review": "REVIEW",
+      "topic": "远期锁定",
+      "question": "能否在干处理加工完成前提前锁定水洗站配额？",
+      "answer": "可以。进口商可在采收季早期预订合作水洗站份额，并以加工完成后的船前样作为最终品质验收基准。"
+    }
+  ],
+  "pages": {
+    "home": {
+      "metaTitle": "埃塞俄比亚咖啡生豆出口商 | Buna Ridge",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "从高地庄园到吉布提港的埃塞俄比亚水洗与日晒咖啡生豆出口商。欢迎申请样品及 FOB/CIF 货柜报价。",
+      "metaDescription__review": "REVIEW"
+    },
+    "about": {
+      "eyebrow": "公司简介",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "关于我们的出口团队",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "了解位于亚的斯亚贝巴的 Buna Ridge Coffee Export：高地可追溯采购、干厂精加工、实验室杯测与吉布提装柜发运。",
+      "metaDescription__review": "REVIEW",
+      "title": "深耕高地直采、严谨干厂加工与稳健出口执行。",
+      "title__review": "REVIEW",
+      "intro": "Buna Ridge Coffee Export 将埃塞俄比亚南部和西部的优质水洗站与全球烘焙商及进口商紧密连接。立足亚的斯亚贝巴，我们统筹实验室品控、防潮包装与吉布提港口装船交付。",
+      "intro__review": "REVIEW",
+      "storyEyebrow": "品牌故事",
+      "storyEyebrow__review": "REVIEW",
+      "storyHeading": "从水洗站到吉布提港的全程溯源体系",
+      "storyHeading__review": "REVIEW",
+      "storyParagraphs": [
+        "每年十月至次年一月采收季期间，我们直接与西达摩、古吉、耶加雪菲、利姆、卡法、吉玛、哈拉尔和内凯姆特的合作水洗站及小农合作社展开协同。带壳豆与日晒干果按站点与采收批次登记编号后运往内陆加工。",
+        "在亚的斯亚贝巴干处理厂及杯测实验室，每批咖啡均经比重去石、光学色选、水分稳定检测与多轮杯测。客户先确认真空报价样，再于装柜前核对大货船前样。",
+        "无论是独立精品烘焙馆的单柜拼箱，还是大型进口商的多柜远期计划，我们始终坚守准确的筛目规格、合规清晰的船务单证与及时顺畅的进度沟通。"
+      ],
+      "storyParagraphs__review": "REVIEW",
+      "asideEyebrow": "业务概览（示例）",
+      "asideEyebrow__review": "REVIEW",
+      "asideHeading": "核心运营支柱",
+      "asideHeading__review": "REVIEW",
+      "pillars": [
+        {
+          "_review": "REVIEW",
+          "label": "主力出口通道",
+          "value": "亚的斯亚贝巴干处理厂至吉布提港（铁路及公路联运）"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "核心供应品类",
+          "value": "水洗与日晒阿拉比卡 G1-G5 生豆及批发熟豆方案"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "样品准则",
+          "value": "签约前寄送 250g - 1kg 报价样；装柜前抽检船前样"
+        },
+        {
+          "_review": "REVIEW",
+          "label": "标准起订量",
+          "value": "1 x 20尺标准柜（约 19.2 吨 / 320 袋），支持多批次拼柜"
+        }
+      ],
+      "teamEyebrow": "出口业务团队（占位示例）",
+      "teamEyebrow__review": "REVIEW",
+      "teamHeading": "关键岗位分工",
+      "teamHeading__review": "REVIEW",
+      "teamIntro": "以下示例角色结构展示我们涵盖产区采购、实验室品控与船务单证的出口协同分工。",
+      "teamIntro__review": "REVIEW",
+      "teamMembers": [
+        {
+          "_review": "REVIEW",
+          "initials": "DA",
+          "name": "Dawit Abebe（示例）",
+          "role": "出口业务董事总经理",
+          "focus": "统筹供应商合约、亚的斯亚贝巴干厂排期及全球买家配额分配。"
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "MS",
+          "name": "Mekdes Solomon（示例）",
+          "role": "品质与杯测实验室主管",
+          "focus": "主理生豆瑕疵分级、水分水活度校验及装船前盲测评审。"
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "TB",
+          "name": "Tadesse Bekele（示例）",
+          "role": "产区源头采购负责人",
+          "focus": "驻场协调高地水洗站鲜果分选与高架床晾晒排期。"
+        },
+        {
+          "_review": "REVIEW",
+          "initials": "HG",
+          "name": "Hanna Girma（示例）",
+          "role": "国际物流与出口单证专员",
+          "focus": "管理吉布提港订舱、报关放行、植检证书及 EUDR 归档材料。"
+        }
+      ],
+      "bottomHeading": "深入了解产区规格、评级体系与单证流程",
+      "bottomHeading__review": "REVIEW",
+      "bottomBody": "浏览各产区风味档案、查阅合规文件示例或直接索取出口报价。",
+      "bottomBody__review": "REVIEW",
+      "originsLink": "埃塞俄比亚产区",
+      "originsLink__review": "REVIEW",
+      "trustLink": "品控与文件",
+      "trustLink__review": "REVIEW"
+    },
+    "greenCoffee": {
+      "eyebrow": "出口产品矩阵",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "埃塞俄比亚咖啡生豆分级",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "详述埃塞俄比亚 G1-G2 水洗与 G1-G5 日晒生豆标准、防潮内袋包装及原产地批发熟豆供应。",
+      "metaDescription__review": "REVIEW",
+      "title": "埃塞俄比亚生豆分级标准与批发烘焙供应。",
+      "title__review": "REVIEW",
+      "intro": "我们供应经亚的斯亚贝巴精加工筛选的 G1-G2 水洗生豆及 G1-G5 日晒批次，同时为批发商与自有品牌客户提供原产地烘焙的整豆与研磨咖啡产品。",
+      "intro__review": "REVIEW",
+      "matrixEyebrow": "等级规格矩阵（示例）",
+      "matrixEyebrow__review": "REVIEW",
+      "matrixHeading": "水洗与日晒阿拉比卡出口等级",
+      "matrixHeading__review": "REVIEW",
+      "matrixIntro": "所有批次在最终水分检测及取样前，均须经过预清理、去石机、重力分选桌及光学色选机处理。",
+      "matrixIntro__review": "REVIEW",
+      "matrixCols": {
+        "grade": "等级与类型",
+        "grade__review": "REVIEW",
+        "process": "加工方式",
+        "process__review": "REVIEW",
+        "defects": "瑕疵参考标准",
+        "defects__review": "REVIEW",
+        "screen": "筛网目数",
+        "screen__review": "REVIEW",
+        "moisture": "水分",
+        "moisture__review": "REVIEW",
+        "application": "典型用途",
+        "application__review": "REVIEW"
+      },
+      "gradeRows": [
+        {
+          "_review": "REVIEW",
+          "grade": "Grade 1（水洗）",
+          "process": "水洗发酵、清泉洗涤、高架床晾晒",
+          "defects": "每 300 克 0 - 3 个瑕疵（示例基准）",
+          "screen": "14 - 16",
+          "moisture": "10.5% - 11.4%",
+          "application": "单品手冲精品及花香意式浓缩"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "Grade 1（日晒）",
+          "process": "全果于高架床自然干燥 18 - 24 天",
+          "defects": "每 300 克 0 - 3 个瑕疵（示例基准）",
+          "screen": "14 - 16",
+          "moisture": "10.4% - 11.3%",
+          "application": "果香奔放的精品手冲及单品"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "Grade 2（水洗）",
+          "process": "水洗发酵及分级水槽清洗",
+          "defects": "每 300 克 4 - 12 个瑕疵（示例基准）",
+          "screen": "14 - 17",
+          "moisture": "10.5% - 11.5%",
+          "application": "日常口粮单品及明亮感意式拼配"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "Grade 3 & 4（日晒）",
+          "process": "晒干咖啡果、色选及重力筛净",
+          "defects": "每 300 克 13 - 45 个瑕疵（示例基准）",
+          "screen": "14 - 18",
+          "moisture": "10.5% - 11.8%",
+          "application": "商业烘焙、摩卡及浓缩基础豆"
+        },
+        {
+          "_review": "REVIEW",
+          "grade": "Grade 5（日晒）",
+          "process": "产区大宗日晒干果原料筛选",
+          "defects": "46+ 瑕疵按合同公差清理",
+          "screen": "14+",
+          "moisture": "低于 12.0%",
+          "application": "大规模工业烘焙及深烘拼配"
+        }
+      ],
+      "packagingEyebrow": "包装方案",
+      "packagingEyebrow__review": "REVIEW",
+      "packagingHeading": "生豆出口麻袋与防潮内袋",
+      "packagingHeading__review": "REVIEW",
+      "packagingItems": [
+        {
+          "_review": "REVIEW",
+          "title": "60 公斤食品级黄麻袋：",
+          "text": "标准整柜出口装（每 20 尺柜装 320 袋 / 约 19.2 吨）。"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "GrainPro 或 Ecotact 防潮内袋：",
+          "text": "强烈推荐所有 G1 与 G2 水洗及日晒精品批次采用，有效锁定含水率并阻隔海运异味。"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "30 公斤真空密封纸箱：",
+          "text": "适用于高分微批次与拆分拼柜订单的真空防护方案。"
+        }
+      ],
+      "packagingLink": "查阅集装箱载重与贸易术语",
+      "packagingLink__review": "REVIEW",
+      "roastedEyebrow": "熟豆与研磨批发",
+      "roastedEyebrow__review": "REVIEW",
+      "roastedHeading": "原产地烘焙贴牌与餐饮渠道供应",
+      "roastedHeading__review": "REVIEW",
+      "roastedIntro": "除整柜生豆外，我们在亚的斯亚贝巴配备的烘焙产线亦向酒店餐饮、零售商及区域渠道提供新鲜烘焙整豆与研磨单品。",
+      "roastedIntro__review": "REVIEW",
+      "roastedBullets": [
+        "支持按买家来样校准浅度、中度或传统深烘曲线。",
+        "提供 250 克、500 克及 1 公斤单向排气阀袋批发规格。",
+        "支持空运鲜配及海运拼箱或整柜发运。"
+      ],
+      "roastedBullets__review": "REVIEW",
+      "roastedCta": "索取熟豆批发报价",
+      "roastedCta__review": "REVIEW",
+      "activeLotsEyebrow": "在售现货板（示例）",
+      "activeLotsEyebrow__review": "REVIEW",
+      "activeLotsHeading": "可供杯测的精选示例批次",
+      "activeLotsHeading__review": "REVIEW",
+      "browseAllOrigins": "浏览全部 8 个埃塞产区",
+      "browseAllOrigins__review": "REVIEW",
+      "cropPrefix": "产季",
+      "cropPrefix__review": "REVIEW",
+      "cupPrefix": "杯测",
+      "cupPrefix__review": "REVIEW"
+    },
+    "origins": {
+      "eyebrow": "主要产区",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "埃塞俄比亚咖啡产区指南",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "按海拔、处理法、采收窗口与风味对比耶加雪菲、古吉、西达摩、哈拉尔、卡法等八大埃塞产区。",
+      "metaDescription__review": "REVIEW",
+      "title": "我们长期收购与出口的埃塞俄比亚产区。",
+      "title__review": "REVIEW",
+      "intro": "我们从埃塞俄比亚八大核心产区直采可追溯水洗及日晒阿拉比卡咖啡，涵盖高海拔花香型盖德奥与古吉，以及日晒哈拉尔和森林卡法。可查阅下表对比或点击产区详情页查看完整技术参数。",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "2026年12月1日",
+      "lastUpdatedLabel__review": "REVIEW",
+      "directoryEyebrow": "产区目录",
+      "directoryEyebrow__review": "REVIEW",
+      "directoryHeading": "探索八大主要生产带",
+      "directoryHeading__review": "REVIEW",
+      "tableEyebrow": "规格对比表（示例参数）",
+      "tableEyebrow__review": "REVIEW",
+      "tableHeading": "各产区海拔、目数与采收档期",
+      "tableHeading__review": "REVIEW",
+      "tableCols": {
+        "origin": "产区",
+        "origin__review": "REVIEW",
+        "altitude": "海拔范围",
+        "altitude__review": "REVIEW",
+        "process": "处理法",
+        "process__review": "REVIEW",
+        "screen": "筛网目数",
+        "screen__review": "REVIEW",
+        "harvest": "采收窗口",
+        "harvest__review": "REVIEW",
+        "profile": "详情",
+        "profile__review": "REVIEW"
+      },
+      "viewSpecSheet": "查看规格表",
+      "viewSpecSheet__review": "REVIEW",
+      "compareGradesCta": "对比 G1-G5 分级",
+      "compareGradesCta__review": "REVIEW",
+      "readJournalCta": "阅读产地日志",
+      "readJournalCta__review": "REVIEW"
+    },
+    "originDetail": {
+      "eyebrow": "产区详情",
+      "eyebrow__review": "REVIEW",
+      "metaTitleFallback": "产区规格档案",
+      "metaTitleFallback__review": "REVIEW",
+      "metaDescriptionFallback": "埃塞俄比亚产区详细采收季节、处理法规格与出口装柜指南。",
+      "metaDescriptionFallback__review": "REVIEW",
+      "titleSuffix": "咖啡生豆",
+      "titleSuffix__review": "REVIEW",
+      "requestSampleBtn": "申请样品",
+      "requestSampleBtn__review": "REVIEW",
+      "specSheetHeading": "产区规格表",
+      "specSheetHeading__review": "REVIEW",
+      "flavorNotesHeading": "典型风味特征",
+      "flavorNotesHeading__review": "REVIEW",
+      "flavorNotesIntroPrefix": "经分选后的优质",
+      "flavorNotesIntroPrefix__review": "REVIEW",
+      "flavorNotesIntroSuffix": "出口批次常见杯测特征：",
+      "flavorNotesIntroSuffix__review": "REVIEW",
+      "faqHeadingSuffix": "采购问答",
+      "faqHeadingSuffix__review": "REVIEW",
+      "relatedOriginsHeading": "相关埃塞俄比亚产区",
+      "relatedOriginsHeading__review": "REVIEW",
+      "relatedNotesHeading": "相关产地报告",
+      "relatedNotesHeading__review": "REVIEW"
+    },
+    "requestQuote": {
+      "eyebrow": "商务询价",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "索取出口报价单",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "索取埃塞俄比亚水洗与日晒咖啡生豆 FOB 吉布提或 CIF 目的港整柜及拼柜报价。",
+      "metaDescription__review": "REVIEW",
+      "title": "索取咖啡生豆 FOB 或 CIF 出口报价。",
+      "title__review": "REVIEW",
+      "intro": "请告知意向埃塞俄比亚产区、处理工艺、预计货柜数与目的港，我们的亚的斯亚贝巴商务团队将提供最新报价单及寄样日程。",
+      "intro__review": "REVIEW",
+      "secondaryCta": "想先评估杯测表现？立即申请样品",
+      "secondaryCta__review": "REVIEW",
+      "checklistEyebrow": "询价提示清单",
+      "checklistEyebrow__review": "REVIEW",
+      "checklistHeading": "提供以下信息可加快报价效率",
+      "checklistHeading__review": "REVIEW",
+      "checklistItems": [
+        {
+          "_review": "REVIEW",
+          "title": "贸易术语偏好：",
+          "text": "请标明需要 FOB 吉布提价格还是 CIF 至贵方目的港价格。"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "包装要求：",
+          "text": "标准 60 公斤麻袋、内置 GrainPro/Ecotact 防潮袋或 30 公斤真空纸箱。"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "混柜批次需求：",
+          "text": "若计划在单个 20 尺柜中拼装 2 至 4 款等级或产区，请在备注中说明。"
+        }
+      ],
+      "directContactsHeading": "出口业务直线",
+      "directContactsHeading__review": "REVIEW",
+      "incotermsGuide": "贸易术语说明",
+      "incotermsGuide__review": "REVIEW",
+      "lotInquiryTemplate": "关于批次 {lotId}（{origin} {process}，{grade}，产季 {cropYear}）的询价，请发送 FOB 吉布提报价详情。",
+      "lotInquiryTemplate__review": "REVIEW",
+      "lotRefInquiryTemplate": "关于批次编号 {lotRef} 的询价。",
+      "lotRefInquiryTemplate__review": "REVIEW",
+      "originMarketInquiryTemplate": "拟发往 {market} 市场的 {originName} 咖啡生豆采购咨询。",
+      "originMarketInquiryTemplate__review": "REVIEW"
+    },
+    "sampleRequest": {
+      "eyebrow": "装前品质评估",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "申请咖啡生豆样品",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "通过 DHL 或 FedEx 从亚的斯亚贝巴杯测室订购 250g 至 1kg 真空埃塞俄比亚咖啡生豆报价样品。",
+      "metaDescription__review": "REVIEW",
+      "title": "签约前提前申请生豆报价样品。",
+      "title__review": "REVIEW",
+      "intro": "我们的亚的斯亚贝巴质检实验室提供 250 克至 1 公斤真空袋装生豆快递寄样，方便贵司测试含水率、筛网均匀度与烘焙风味。签约确认后另备大货船前样。",
+      "intro__review": "REVIEW",
+      "cta": "已准备好下单？立即索取货柜报价",
+      "cta__review": "REVIEW",
+      "howItWorksEyebrow": "寄样运作流程",
+      "howItWorksEyebrow__review": "REVIEW",
+      "howItWorksHeading": "报价样与船前样规则说明",
+      "howItWorksHeading__review": "REVIEW",
+      "terms": [
+        {
+          "_review": "REVIEW",
+          "title": "标准样品重量（250 g - 1 kg）",
+          "text": "250 g 或 300 g 适合桌面小样机；500 g 至 1 kg 适合多轮杯测及鼓式烘焙曲线研发。"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "国际特快空运寄达",
+          "text": "通过 DHL Express 或 FedEx Priority 自亚的斯亚贝巴寄出（参考 3-5 个工作日送达），也可提供买方快递账号。"
+        },
+        {
+          "_review": "REVIEW",
+          "title": "批次余量同步沟通",
+          "text": "样品运输期间我们会同步更新实时可售余量，确保您在完成杯测后及时锁货。"
+        }
+      ],
+      "compareGradesLink": "对比生豆分级与瑕疵标准",
+      "compareGradesLink__review": "REVIEW",
+      "exploreOriginsLink": "探索埃塞俄比亚产区与产季时间表",
+      "exploreOriginsLink__review": "REVIEW"
+    },
+    "trust": {
+      "eyebrow": "品控与核验",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "质量控制与出口文件",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "查阅埃塞俄比亚咖啡出口示例文件模板、水分检验流程、船前杯测与四步品控核验体系。",
+      "metaDescription__review": "REVIEW",
+      "title": "质量控制、可追溯记录与文件示例。",
+      "title__review": "REVIEW",
+      "intro": "稳定的整柜交付既依赖洁净杯感，也离不开经得起核验的贸易单据。以下展示了标准出口文档模板示意图以及发船前的四项质检节点。",
+      "intro__review": "REVIEW",
+      "primaryCta": "查阅欧盟零毁林合规说明",
+      "primaryCta__review": "REVIEW",
+      "templatesEyebrow": "文档模板",
+      "templatesEyebrow__review": "REVIEW",
+      "templatesHeading": "标准出口文件样式预览",
+      "templatesHeading__review": "REVIEW",
+      "templatesIntro": "用于演示展示的通用文档版式，实际签约出货均随附对应批次的正式正本文件。",
+      "templatesIntro__review": "REVIEW",
+      "verificationEyebrow": "质检流程",
+      "verificationEyebrow__review": "REVIEW",
+      "verificationHeading": "每票货柜的四大把关环节",
+      "verificationHeading__review": "REVIEW",
+      "verificationSteps": [
+        {
+          "_review": "REVIEW",
+          "number": "01",
+          "title": "源头批次打标登记",
+          "description": "羊皮纸咖啡与日晒干果在运抵亚的斯亚贝巴前，按水洗站、采收周次与晾晒床位分别编号。"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "02",
+          "title": "干厂物理指标检测",
+          "description": "水分（10.5% - 11.5%）、筛目分布及光学色选参数逐项对照合同分级标准登记。"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "03",
+          "title": "双阶段样品盲测核验",
+          "description": "先由烘焙商核可报价样，成袋封口后再抽取大货船前样复核方允许离港。"
+        },
+        {
+          "_review": "REVIEW",
+          "number": "04",
+          "title": "离港前单证全检",
+          "description": "逐一核对发票、装箱单、原产地证、植物检疫证及独立港口称重单据。"
+        }
+      ],
+      "shippingLink": "海运单证与装箱清单",
+      "shippingLink__review": "REVIEW",
+      "eudrLink": "EUDR 合规数据准备",
+      "eudrLink__review": "REVIEW"
+    },
+    "eudr": {
+      "eyebrow": "法规准备",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "欧盟零毁林法规 EUDR 支持",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "了解欧盟咖啡进口零毁林法规核心要求及 Buna Ridge 可按需准备的原产地追溯与地理坐标文件。",
+      "metaDescription__review": "REVIEW",
+      "breadcrumbLabel": "EUDR 准备度",
+      "breadcrumbLabel__review": "REVIEW",
+      "title": "欧盟零毁林法规：监管要求与我们可提供的溯源数据。",
+      "title__review": "REVIEW",
+      "intro": "欧盟零毁林法规要求进入欧盟市场的咖啡进口商建立将生豆批次关联至种植地块的尽职调查档案。Buna Ridge Coffee Export 可应买家要求随订单提供结构化产地记录及地理坐标数据。",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "2026年12月1日",
+      "lastUpdatedLabel__review": "REVIEW",
+      "primaryCta": "在询价中沟通溯源需求",
+      "primaryCta__review": "REVIEW",
+      "secondaryCta": "查看示例文件",
+      "secondaryCta__review": "REVIEW",
+      "overviewEyebrow": "清晰说明",
+      "overviewEyebrow__review": "REVIEW",
+      "overviewHeading": "理解欧盟买家的档案需求",
+      "overviewHeading__review": "REVIEW",
+      "overviewParagraphs": [
+        "针对进入欧盟的咖啡生豆货物，进口商通常须在提交清关尽职声明前保留生产国别、地块地理坐标（超过四公顷的地块须提供多边形边界）以及采收时间信息。",
+        "在埃塞俄比亚，咖啡主要由数百万小农将鲜果交付给区域水洗站完成初加工。各地区及合作社的数字测绘覆盖程度不尽相同，具体数据完整度取决于所选水洗站与批次。",
+        "为保持充分透明，我们会在每份正式报价单中列明哪些批次附带已核验坐标文件，哪些批次仅提供常规水洗站溯源凭证。最终的合规申报责任归属于进口方。"
+      ],
+      "overviewParagraphs__review": "REVIEW",
+      "asideEyebrow": "演示范围提示",
+      "asideEyebrow__review": "REVIEW",
+      "asideHeading": "重要背景说明",
+      "asideHeading__review": "REVIEW",
+      "asideBullets": [
+        "本页所列流程与数据格式均用于展示示范能力。",
+        "Buna Ridge Coffee Export 不出具法律意见书或替代第三方官方合规认证。",
+        "实际可用地理坐标数据将在报价阶段一并提供给买方核查。"
+      ],
+      "asideBullets__review": "REVIEW",
+      "tableHeading": "溯源数据交付规格表",
+      "tableHeading__review": "REVIEW",
+      "tableCols": {
+        "element": "数据要素",
+        "element__review": "REVIEW",
+        "format": "文件格式",
+        "format__review": "REVIEW",
+        "availability": "提供情况",
+        "availability__review": "REVIEW"
+      },
+      "dataRows": [
+        {
+          "_review": "REVIEW",
+          "field": "产区与合作站点摘要",
+          "format": "结构化报价表 + 发票批次唛头",
+          "availability": "出口批次标配提供"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "地理坐标数据记录",
+          "format": "WGS84 坐标点或地块多边形数据",
+          "availability": "已测绘站点可按需随单整理"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "分批隔离流转凭证",
+          "format": "水洗站收果台账及加工厂批号",
+          "availability": "独立精品批次常规配备"
+        },
+        {
+          "_review": "REVIEW",
+          "field": "买家尽职调查打包文件",
+          "format": "单票出运溯源摘要数据包",
+          "availability": "按出口合同需求逐票汇总"
+        }
+      ],
+      "browseOriginsLink": "浏览埃塞产区",
+      "browseOriginsLink__review": "REVIEW",
+      "readJournalLink": "阅读产地日志",
+      "readJournalLink__review": "REVIEW"
+    },
+    "shippingIncoterms": {
+      "eyebrow": "出口物流",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "海运与贸易术语指南",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "FOB 吉布提与 CIF 咖啡海运条款、20尺柜装载量、60公斤麻袋、GrainPro 内袋与全套出口单证说明。",
+      "metaDescription__review": "REVIEW",
+      "title": "FOB 吉布提、CIF 条款、集装箱装载与出口单证。",
+      "title__review": "REVIEW",
+      "intro": "由于埃塞俄比亚为内陆国家，几乎全部集装箱咖啡生豆均经由吉布提港出海。我们主要依据 FOB 吉布提或 CIF 目的港签订出口合约，妥善统筹陆运、清关与全套装船单据。",
+      "intro__review": "REVIEW",
+      "fobEyebrow": "主力贸易术语",
+      "fobEyebrow__review": "REVIEW",
+      "fobHeading": "FOB 吉布提",
+      "fobHeading__review": "REVIEW",
+      "fobBody": "Buna Ridge 承担亚的斯亚贝巴加工分选、麻袋包装、海关查验、至吉布提港铁路或卡车内陆运费及吊装上船费用；海运费及海运保险由买方负责指定船东。",
+      "fobBody__review": "REVIEW",
+      "cifEyebrow": "可选贸易术语",
+      "cifEyebrow__review": "REVIEW",
+      "cifHeading": "CIF 目的港",
+      "cifHeading__review": "REVIEW",
+      "cifBody": "如有需要，我们的船务部亦可安排海运舱位及海洋运输保险至欧洲、中东、东亚及北美主要目的港，为您出具含运费的一口价合同。",
+      "cifBody__review": "REVIEW",
+      "containersHeading": "集装箱规格与包装形式",
+      "containersHeading__review": "REVIEW",
+      "containerCols": {
+        "format": "规格类型",
+        "format__review": "REVIEW",
+        "notes": "装载量 / 说明",
+        "notes__review": "REVIEW"
+      },
+      "containerRows": [
+        {
+          "_review": "REVIEW",
+          "format": "20 尺标准干货柜 (FCL)",
+          "notes": "标准咖啡柜型：320 袋 x 60 公斤（约 19.2 吨）"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "40 尺干货柜",
+          "notes": "受公路限重约束，通常拆分为两个 20 尺柜发运"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "60 公斤麻袋 + 防潮内袋",
+          "notes": "食品级麻袋，可选配 GrainPro 或 Ecotact 阻隔内袋"
+        },
+        {
+          "_review": "REVIEW",
+          "format": "30 公斤真空纸箱",
+          "notes": "每箱含两块 15 公斤真空砖包，适合高价值微批次"
+        }
+      ],
+      "docsHeading": "标准出口单证清单",
+      "docsHeading__review": "REVIEW",
+      "docsIntro": "货物离港后即通过邮件发送全套扫描件，并按 L/C 或 CAD 条款快递正本或交单行：",
+      "docsIntro__review": "REVIEW",
+      "exportDocs": [
+        "商业发票与形式合同",
+        "详细装箱单（逐一列明唛头批号及袋数）",
+        "清洁已装船海运提单 (B/L 或海运单)",
+        "原产地证书",
+        "装船前签发的植物检疫证书",
+        "吉布提港 / 装前公证重量及品质证书",
+        "按需附带的批次溯源摘要及地理坐标文件"
+      ],
+      "exportDocs__review": "REVIEW",
+      "timelineHeading": "发运节点参考周期",
+      "timelineHeading__review": "REVIEW",
+      "timelineIntro": "实际在途天数取决于产季货量、干厂排班及红海航线船期调整。",
+      "timelineIntro__review": "REVIEW",
+      "timelineCols": {
+        "milestone": "核心节点",
+        "milestone__review": "REVIEW",
+        "window": "参考耗时",
+        "window__review": "REVIEW",
+        "notes": "操作说明",
+        "notes__review": "REVIEW"
+      },
+      "timelineRows": [
+        {
+          "_review": "REVIEW",
+          "stage": "报价样杯测与买家确认",
+          "duration": "第 1 - 10 天（参考）",
+          "notes": "视国际快递速度及烘焙团队杯测安排而定。"
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "签署合同与信用证/定金落实",
+          "duration": "第 11 - 15 天（参考）",
+          "notes": "开立信用证或确认合同预付款到账。"
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "干磨色选、防潮装袋",
+          "duration": "7 - 12 天（参考）",
+          "notes": "刷唛封袋后抽取船前确认样。"
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "出口清关与内陆至吉布提运输",
+          "duration": "5 - 8 天（参考）",
+          "notes": "亚的斯亚贝巴商检放行及铁路/卡车发运。"
+        },
+        {
+          "_review": "REVIEW",
+          "stage": "装船出海与正本单证寄送",
+          "duration": "集港后 3 - 5 天（参考）",
+          "notes": "具体航程视目的港与承运船司而定。"
+        }
+      ],
+      "primaryCta": "索取运费与咖啡报价",
+      "primaryCta__review": "REVIEW",
+      "docsLink": "查看单证模板示例",
+      "docsLink__review": "REVIEW",
+      "faqLink": "阅读买家常见问题",
+      "faqLink__review": "REVIEW"
+    },
+    "faq": {
+      "eyebrow": "采购指南",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "进口商与烘焙商常见问题",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "解答 15 个核心采购问题：起订量、拼柜、样品寄送、FOB 吉布提条款、单证与含水率控制标准。",
+      "metaDescription__review": "REVIEW",
+      "title": "进口商与烘焙商常见问题解答。",
+      "title__review": "REVIEW",
+      "intro": "为您梳理 15 项核心贸易问题，涵盖最小起订量、多产区拼柜方案与生豆寄样周期，同时详解贸易术语、出口文件、水分把控与到港争议处理机制。",
+      "intro__review": "REVIEW",
+      "contactBtn": "联系亚的斯亚贝巴业务台",
+      "contactBtn__review": "REVIEW",
+      "shippingLink": "船运与贸易术语",
+      "shippingLink__review": "REVIEW",
+      "eudrLink": "欧盟零毁林合规",
+      "eudrLink__review": "REVIEW"
+    },
+    "blog": {
+      "eyebrow": "产地日志",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "产地简报与咖啡采购日志",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "分享埃塞俄比亚生豆评级制度、水洗与日晒对比以及从亚的斯亚贝巴直采整柜的实务指南。",
+      "metaDescription__review": "REVIEW",
+      "title": "产地见闻、分级规范与买手采购实务。",
+      "title__review": "REVIEW",
+      "intro": "来自我们亚的斯亚贝巴杯测室及物流部门的专题简报，解析瑕疵评级、处理工艺与产季订舱窗口，为国际买手提供务实参考。",
+      "intro__review": "REVIEW",
+      "lastUpdatedLabel": "2026年12月1日",
+      "lastUpdatedLabel__review": "REVIEW",
+      "latestHeading": "最新采购技术简报",
+      "latestHeading__review": "REVIEW",
+      "featuredOriginsHeading": "精选埃塞俄比亚产区",
+      "featuredOriginsHeading__review": "REVIEW"
+    },
+    "blogDetail": {
+      "eyebrow": "日志文章",
+      "eyebrow__review": "REVIEW",
+      "metaTitleFallback": "出口专题简报",
+      "metaTitleFallback__review": "REVIEW",
+      "metaDescriptionFallback": "亚的斯亚贝巴咖啡出口业务部的产区实务观察与采购指导。",
+      "metaDescriptionFallback__review": "REVIEW",
+      "relatedNotesHeading": "相关产地简报",
+      "relatedNotesHeading__review": "REVIEW",
+      "relatedOriginsHeading": "关联埃塞俄比亚产区",
+      "relatedOriginsHeading__review": "REVIEW",
+      "readBriefing": "阅读简报",
+      "readBriefing__review": "REVIEW"
+    },
+    "contact": {
+      "eyebrow": "亚的斯亚贝巴总部",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "联系出口业务台",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "通过电话、邮件或 WhatsApp 联系亚的斯亚贝巴 Buna Ridge Coffee Export，获取新产季货单、样品与报价。",
+      "metaDescription__review": "REVIEW",
+      "title": "直连亚的斯亚贝巴出口商务团队。",
+      "title__review": "REVIEW",
+      "intro": "无论是预订新产季配额、安排快递寄样，还是查询经由吉布提的船期，您均可随时通过邮件、电话或 WhatsApp 与我们沟通。",
+      "intro__review": "REVIEW",
+      "secondaryCta": "船运与贸易术语",
+      "secondaryCta__review": "REVIEW",
+      "hqEyebrow": "亚的斯亚贝巴总部（演示）",
+      "hqEyebrow__review": "REVIEW",
+      "hqHeading": "直连联系方式",
+      "hqHeading__review": "REVIEW",
+      "officeLabel": "出口办公室与杯测室",
+      "officeLabel__review": "REVIEW",
+      "officePrefix": "Bole 行政区，",
+      "officePrefix__review": "REVIEW",
+      "phoneLabel": "联系电话",
+      "phoneLabel__review": "REVIEW",
+      "emailLabel": "贸易部邮箱",
+      "emailLabel__review": "REVIEW",
+      "hoursLabel": "办公时间 (EAT / UTC+3)",
+      "hoursLabel__review": "REVIEW",
+      "whatsappBtn": "WhatsApp 沟通",
+      "whatsappBtn__review": "REVIEW",
+      "faqLink": "买家 FAQ",
+      "faqLink__review": "REVIEW"
+    },
+    "privacy": {
+      "eyebrow": "法律声明",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "隐私政策",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "关于 Buna Ridge Coffee Export 如何妥善处理商业询价信息、寄样快递地址与联络记录的隐私声明。",
+      "metaDescription__review": "REVIEW",
+      "title": "商业询价与样品申请隐私政策。",
+      "title__review": "REVIEW",
+      "intro": "Buna Ridge Coffee Export 重视进口商、烘焙商与合作伙伴的联系隐私。本说明概述本演示网站收集询价及寄样信息的方式与用途。",
+      "intro__review": "REVIEW",
+      "cta": "联系出口业务部",
+      "cta__review": "REVIEW",
+      "sections": [
+        {
+          "_review": "REVIEW",
+          "heading": "1. 您提交的信息",
+          "body": "填写报价或生豆寄样表单时，您提供姓名、公司名称、工作邮箱、目的国、收件地址及意向批次等商业信息。"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "2. 信息用途",
+          "body": "所提交信息仅用于编制生豆报价、安排亚的斯亚贝巴寄样快递、协调货运文件及回复商务沟通，绝不向第三方营销机构出售买家资料。"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "3. 演示环境提示",
+          "body": "Buna Ridge Coffee Export 本站系面向咖啡贸易流程展示的示例出口网站。"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "4. 查询与删除请求",
+          "body": "进口商或合作方如欲更新或移除联络记录，请随时致信 info@bunaridge.example。"
+        }
+      ],
+      "termsLink": "贸易条款",
+      "termsLink__review": "REVIEW"
+    },
+    "terms": {
+      "eyebrow": "法律声明",
+      "eyebrow__review": "REVIEW",
+      "metaTitle": "贸易与使用条款",
+      "metaTitle__review": "REVIEW",
+      "metaDescription": "咖啡生豆参考货单免责说明、船前样验收优先效力及交期预估条款。",
+      "metaDescription__review": "REVIEW",
+      "title": "贸易条款与演示网站使用说明。",
+      "title__review": "REVIEW",
+      "intro": "本站所有咖啡介绍、现货示例表与发运周期均为参考性质的商业前置信息。实际大宗实物交割一律以双方签署的正式贸易合同为准。",
+      "intro__review": "REVIEW",
+      "cta": "查看船运与术语",
+      "cta__review": "REVIEW",
+      "sections": [
+        {
+          "_review": "REVIEW",
+          "heading": "1. 参考报价与库存",
+          "body": "货单数量与杯测参数均为产季代表性示例，在线提交报价申请不构成锁定锁价承诺，具体以正式加签形式发票为准。"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "2. 样品与合同效力",
+          "body": "报价样用于选品参考，干厂加工完成封袋后抽取的船前样构成装船前最终质量验收基准。"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "3. 排期与物流免责",
+          "body": "站内标注的加工、内陆运输及船期均为参考周期，实际以商检进度、公路通行及吉布提港船公司排期为准。"
+        },
+        {
+          "_review": "REVIEW",
+          "heading": "4. 示例品牌声明",
+          "body": "Buna Ridge Coffee Export 为演示出口流程而设立的虚构示范品牌，文档预览均带示例水印。"
+        }
+      ],
+      "privacyLink": "隐私政策",
+      "privacyLink__review": "REVIEW",
+      "contactLink": "联系我们",
+      "contactLink__review": "REVIEW"
+    },
+    "notFound": {
+      "title": "页面未找到",
+      "title__review": "REVIEW",
+      "description": "未能在此出口门户中找到您访问的页面。",
+      "description__review": "REVIEW",
+      "returnHome": "返回首页",
+      "returnHome__review": "REVIEW"
+    }
+  },
+  "about": {
+    "sectionAriaLabel": "关于 Buna Ridge Coffee Export",
+    "sectionAriaLabel__review": "REVIEW",
+    "intro": {
+      "eyebrow": "关于我们",
+      "eyebrow__review": "REVIEW",
+      "heading": "从埃塞俄比亚高原直抵您的烘焙厂：可追溯、经检测、准时交付。",
+      "heading__review": "REVIEW",
+      "scrollPrompt": "向下滚动探索",
+      "scrollPrompt__review": "REVIEW"
+    },
+    "cards": [
+      {
+        "_review": "REVIEW",
+        "eyebrow": "我们是谁",
+        "title": "深耕埃塞俄比亚咖啡产区",
+        "text": "与埃塞俄比亚优质产区的合作庄园及水洗站深度协作。",
+        "alt": "埃塞俄比亚高原水洗站高架干燥床"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "我们的业务",
+        "title": "按单批次甄选生豆",
+        "text": "水洗与日晒阿拉比卡咖啡豆，按独立批次提供完整参数规格。",
+        "alt": "经逐批分选与检验的埃塞俄比亚咖啡生豆"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "合作方式",
+        "title": "先审样，再签约",
+        "text": "每一批次均经杯测与分级，需经您确认样品后方可下单。",
+        "alt": "供签约前确认用的样品烘焙豆与杯测勺"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "我们的承诺",
+        "title": "清晰透明、单证齐全、按期发运",
+        "text": "坦诚沟通报价，出口单证完备，严格按约定船期发运。",
+        "alt": "准备装船出口的60公斤麻袋包装咖啡生豆"
+      }
+    ],
+    "navProgressAria": "卡片浏览进度",
+    "navProgressAria__review": "REVIEW",
+    "jumpToCardLabel": "跳转至卡片",
+    "jumpToCardLabel__review": "REVIEW",
+    "outro": {
+      "heading": "一起锁定您的下一批生豆。",
+      "heading__review": "REVIEW",
+      "buttonLabel": "索取报价",
+      "buttonLabel__review": "REVIEW"
+    }
+  },
+  "services": {
+    "sectionLabel": "供应服务",
+    "sectionLabel__review": "REVIEW",
+    "previewAriaLabel": "后续服务列表",
+    "previewAriaLabel__review": "REVIEW",
+    "prevAriaLabel": "上一项服务",
+    "prevAriaLabel__review": "REVIEW",
+    "nextAriaLabel": "下一项服务",
+    "nextAriaLabel__review": "REVIEW",
+    "progressAriaLabel": "距下一项服务的倒计时",
+    "progressAriaLabel__review": "REVIEW",
+    "switchToPrefix": "切换至",
+    "switchToPrefix__review": "REVIEW",
+    "services": [
+      {
+        "_review": "REVIEW",
+        "eyebrow": "服务 01",
+        "title": "咖啡生豆出口",
+        "text": "水洗与日晒阿拉比卡批次，60 公斤食品级麻袋包装，FOB 报价。",
+        "buttonLabel": "查看详情",
+        "alt": "60公斤麻袋包装的埃塞俄比亚水洗与日晒咖啡生豆"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "服务 02",
+        "title": "精品微批次",
+        "text": "面向精品烘焙商的独立可追溯微批次，附详细杯测风味记录。",
+        "buttonLabel": "查看详情",
+        "alt": "来自埃塞俄比亚高地水洗站的可追溯精品微批次咖啡"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "服务 03",
+        "title": "熟豆与研磨咖啡批发",
+        "text": "为酒店餐饮、批发商及自有品牌提供原产地烘焙与代工包装。",
+        "buttonLabel": "查看详情",
+        "alt": "面向批发渠道的埃塞俄比亚原产地烘焙咖啡"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "服务 04",
+        "title": "自有品牌与定制包装",
+        "text": "您的品牌，我们封装：定制包装袋、内衬袋及标签印制。",
+        "buttonLabel": "查看详情",
+        "alt": "自有品牌咖啡定制包装袋、内衬袋及贴标服务"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "服务 05",
+        "title": "船运与出口单证",
+        "text": "集装箱装柜、全套出口单证与物流追踪，全程为您妥善办理。",
+        "buttonLabel": "查看详情",
+        "alt": "咖啡集装箱装柜、出口单证准备及航运追踪"
+      },
+      {
+        "_review": "REVIEW",
+        "eyebrow": "服务 06",
+        "title": "品控与溯源管理",
+        "text": "标准化杯测评分、目数筛选与可核验的批次流转档案。",
+        "buttonLabel": "查看详情",
+        "alt": "生豆实验室杯测、缺陷筛选与可核验批次记录"
+      }
+    ]
+  }
+}
